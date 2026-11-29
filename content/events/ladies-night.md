@@ -16,7 +16,7 @@ hero_position: "center 45%"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
 featured: true
 tags: [holiday, shopping]
-lastUpdated: "2026-11-28"
+lastUpdated: "2026-11-29"
 ---
 
 Ladies’ Night returns to Downtown Zionsville this December for an evening of holiday shopping, dining, and seasonal specials at local businesses. The annual event is part of Christmas in the Village.
@@ -46,9 +46,9 @@ Ladies’ Night returns to Downtown Zionsville this December for an evening of h
 The 2026 Ladies’ Night features 30 participating locations, including clothing boutiques, jewelry stores, art galleries, specialty food shops, and restaurants. Hours may vary among participating businesses. Downtown Zionsville is part of a designated outdoor refreshment area (DORA), where adults 21 and older may carry alcoholic beverages purchased from participating businesses. See the [Downtown DORA guide](/articles/dora).
 
 <figure class="my-8">
-  <img src="/images/events/ladies-night-zionsville-main-street-evening.webp" alt="Tree-lined Main Street in downtown Zionsville with warmly lit storefronts and streetlamps at dusk." class="rounded-lg shadow-sm w-full h-auto" />
+  <img src="/images/events/ladies-night-zionsville-black-dog-books-christmas-lights.webp" alt="Black Dog Books decorated with Christmas lights along Main Street in downtown Zionsville during Christmas in the Village." class="rounded-lg shadow-sm w-full h-auto" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Illuminated storefronts and streetlamps create a welcoming atmosphere along Main Street in the evening. © ZionsvilleIndiana.com
+    Christmas lights illuminate the porch and garden of Black Dog Books on Main Street. © ZionsvilleIndiana.com
   </figcaption>
 </figure>
 
@@ -92,9 +92,9 @@ The Zionsville Chamber of Commerce has announced the following participating loc
 </div>
 
 <figure class="my-8">
-  <img src="/images/events/ladies-night-zionsville-friendly-tavern-at-dusk.webp" alt="The Friendly Tavern and neighboring buildings along Main Street in downtown Zionsville at dusk." class="rounded-lg shadow-sm w-full h-auto" />
+  <img src="/images/events/ladies-night-zionsville-duo-boutique-parade-night.webp" alt="Duo Boutique’s Christmas window display featuring holiday fashions, colorful painted Christmas trees and decorative stars in downtown Zionsville." class="rounded-lg shadow-sm w-full h-auto" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Restaurants and shops line the brick-paved streets of Zionsville’s historic Village. © ZionsvilleIndiana.com
+    Duo Boutique showcases holiday fashions in its Christmas window display on Main Street. © ZionsvilleIndiana.com
   </figcaption>
 </figure>
 

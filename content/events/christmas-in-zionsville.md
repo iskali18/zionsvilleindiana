@@ -1,8 +1,8 @@
 ---
 title: "Christmas in Zionsville"
-description: "A season of holiday events across Zionsville from late November through Christmas Eve, including the Holiday Parade and Tree Lighting, Santa visits, holiday markets, concerts, three Nutcracker productions and church Christmas events."
+description: "A season of holiday events across Zionsville from late November through Christmas Eve, including Santa visits, holiday markets, concerts, three Nutcracker productions and church Christmas events."
 metaTitle: "Christmas in Zionsville 2026: Holiday Events & Activities"
-metaDescription: "Find 2026 Christmas events in Zionsville — the Holiday Parade, Santa visits, holiday markets, concerts, The Nutcracker, shopping nights and family events."
+metaDescription: "Find 2026 Christmas events in Zionsville — Santa visits, holiday markets, concerts, The Nutcracker, shopping nights and family events."
 eventType: annual
 schemaType: WebPage
 startDate: "2026-11-28"
@@ -14,12 +14,10 @@ hero_position: "center 70%"
 photoCredit: "© ZionsvilleIndiana.com"
 featured: true
 tags: [holiday, family, shopping, concerts]
-lastUpdated: "2026-11-28"
+lastUpdated: "2026-11-29"
 faqs:
   - q: "When do Christmas events start in Zionsville in 2026?"
-    a: "Christmas in Zionsville begins Saturday, November 28 with the Holiday Parade and Tree Lighting, and continues through Christmas Eve."
-  - q: "When is the Zionsville Holiday Parade and Tree Lighting?"
-    a: "The Holiday Parade and Tree Lighting takes place Saturday, November 28, 2026, from 5:00 to 6:30 p.m. in downtown Zionsville."
+    a: "Christmas in Zionsville runs from Saturday, November 28 through Christmas Eve."
   - q: "When can I see Santa in Zionsville?"
     a: "Santa and Mrs. Claus are scheduled at the Santa House at Cedar and Main on Sunday, November 29 and on the weekends of December 5–6, 12–13 and 19–20, from 11:00 a.m. to 3:00 p.m."
   - q: "What Christmas events are on December 5 in Zionsville?"
@@ -27,7 +25,7 @@ faqs:
   - q: "Are there Nutcracker performances in Zionsville in 2026?"
     a: "Yes. Village Dance Studio presents Nutcracker Short & Suite on December 6, Central Indiana Dance Ensemble performs The Nutcracker December 11–13, and Metropolitan Youth Ballet follows December 18–20. All three productions are at the STAR Bank Performing Arts Center, and tickets for each are sold through the company’s own ticket page."
   - q: "Are Christmas events in Zionsville free?"
-    a: "The calendar includes both free and ticketed events. The Holiday Parade and Tree Lighting, Santa House Selfies, Ladies’ Night, the Christmas Crawl, Lincoln Lights, the Luminary Walk at Elm Street Green, and the Winter Solstice Hike are free to attend. The Holiday Home Tour, Tri Kappa Santa Breakfast, Jingle in the Park, Christmas on the Farm at Traders Point Creamery, all three Nutcracker productions, An Afternoon with Santa and Back to Bethlehem are ticketed."
+    a: "The calendar includes both free and ticketed events. Santa House Selfies, Ladies’ Night, the Christmas Crawl, Lincoln Lights, the Luminary Walk at Elm Street Green, and the Winter Solstice Hike are free to attend. The Holiday Home Tour, Tri Kappa Santa Breakfast, Jingle in the Park, Christmas on the Farm at Traders Point Creamery, all three Nutcracker productions, An Afternoon with Santa and Back to Bethlehem are ticketed."
   - q: "Where do Christmas events in Zionsville take place?"
     a: "Christmas in the Village events are held downtown along Main Street and the surrounding Village streets. The ZCHS holiday concerts and all three Nutcracker productions are at the STAR Bank Performing Arts Center on Mulberry Street, the Teeny Tiny Art Market is at SullivanMunce Cultural Center, An Afternoon with Santa is at Traders Point Creamery, and church events are at their own venues."
   - q: "Who organizes Christmas in the Village?"
@@ -40,7 +38,6 @@ Christmas in Zionsville runs from late November through Christmas Eve. The seaso
 
 ## Quick Facts
 
-- **The season opens Saturday, November 28** with the Holiday Parade and Tree Lighting, 5:00–6:30 p.m.
 - **Santa is at the Santa House on seven dates**, all Saturdays and Sundays, 11:00 a.m.–3:00 p.m.
 - **Zionsville Community High School presents orchestra, band and choral holiday concerts** at the STAR Bank Performing Arts Center in early December.
 - **Three Nutcracker productions play the STAR Bank PAC** on consecutive December weekends.
@@ -53,6 +50,13 @@ Christmas in Zionsville runs from late November through Christmas Eve. The seaso
 
 The Zionsville Chamber of Commerce’s Christmas in the Village program begins Thanksgiving weekend and continues through Christmas Eve, with events along Main Street and the surrounding Village streets.
 
+<figure class="my-8">
+  <img src="/images/events/town-tree-bender-square.webp" alt="Zionsville’s illuminated town Christmas tree at Main and Pine Streets, with Bender Square decorated in holiday lights across the street." class="rounded-lg shadow-sm w-full h-auto" />
+  <figcaption class="text-xs text-stone-500 italic mt-2">
+    Visitors gather around the town Christmas tree following the 2026 Holiday Parade and Tree Lighting, with the illuminated Bender Square building in the background. © ZionsvilleIndiana.com
+  </figcaption>
+</figure>
+
 ### Small Business Weekend
 
 **Friday, November 27 – Sunday, November 29, 2026 · Downtown Zionsville**
@@ -62,23 +66,6 @@ The Zionsville Chamber of Commerce hosts Small Business Weekend the weekend afte
 Shoppers who buy locally during the weekend receive a free tote bag while supplies last.
 
 See the [Small Business Weekend page](https://zionsvillechamberofcommerce.growthzoneapp.com/ap/CloudFile/Download/PY0Ae6xp).
-
-[↑ Back to schedule](#schedule)
-
-### Holiday Parade & Tree Lighting
-
-<figure class="md:float-right md:ml-6 md:mb-4 md:w-80 mb-4">
-  <img src="/images/events/christmas-in-zionsville-santa-carriage.webp" alt="Santa Claus and Mrs. Claus waving from a horse-drawn carriage during the holiday parade along brick Main Street in Zionsville, Indiana." class="rounded-lg shadow-sm" />
-  <figcaption class="text-xs text-stone-500 italic mt-2">
-    Santa Claus and Mrs. Claus riding down Main Street in a horse-drawn carriage during the annual Zionsville holiday parade. © ZionsvilleIndiana.com
-  </figcaption>
-</figure>
-
-**Saturday, November 28, 2026 · 5:00–6:30 p.m.**
-
-The annual Holiday Parade and Tree Lighting marks the official opening weekend of the Christmas in the Village season. The parade travels along Main Street before concluding with the traditional lighting of the town tree.
-
-[See the complete 2026 Zionsville Christmas Parade & Tree Lighting guide](/events/christmas-in-the-village-parade-and-tree-lighting)
 
 [↑ Back to schedule](#schedule)
 
@@ -93,7 +80,7 @@ The annual Holiday Parade and Tree Lighting marks the official opening weekend o
   </figcaption>
 </figure>
 
-Santa and Mrs. Claus will be available for photos following the Holiday Parade and Tree Lighting on November 28 until 8:00 p.m. Regular visits at the Santa House at Cedar and Main Streets begin on Sunday, November 29, and continue on weekends through December 20. Families take their own photos using a phone or camera, with Chamber volunteers available to help.
+Visits at the Santa House at Cedar and Main Streets begin on Sunday, November 29, and continue on weekends through December 20. Families take their own photos using a phone or camera, with Chamber volunteers available to help.
 
 See the [Santa House Selfies guide](/events/selfies-with-santa).
 
@@ -142,13 +129,6 @@ See the [Vintage Village Carriage Rides guide](/events/vintage-village-carriage-
 **Thursday, December 10, 2026 · 5:00–9:00 p.m.**
 
 Ladies’ Night is an evening shopping and dining event hosted by the Zionsville Chamber of Commerce as part of Christmas in the Village. Participating businesses offer Ladies’ Night specials, and visitors can stop at [Downtown Zionsville restaurants](/articles/downtown-zionsville-restaurants) for an appetizer, dinner, or dessert.
-
-<figure class="md:float-right md:ml-6 md:mb-4 md:w-72 mb-4">
-  <img src="/images/events/christmas-in-zionsville-town-tree.webp" alt="The official Zionsville town Christmas tree illuminated with warm lights and red and gold ornaments following the annual holiday parade." class="rounded-lg shadow-sm" />
-  <figcaption class="text-xs text-stone-500 italic mt-2">
-    Zionsville’s official town Christmas tree, lit each year at the conclusion of the annual holiday parade. © ZionsvilleIndiana.com
-  </figcaption>
-</figure>
 
 See the [Ladies’ Night guide](/events/ladies-night).
 
@@ -214,9 +194,9 @@ Zionsville hosts three separate productions of *The Nutcracker* at the STAR Bank
 
 | Production | Performances |
 | --- | --- |
-| **Village Dance Studio** | Sun, Dec. 6 · 1 PM and 4 PM |
-| **Central Indiana Dance Ensemble** | Fri, Dec. 11 · 7:30 PM<br>Sat, Dec. 12 · 2 PM and 7:30 PM<br>Sun, Dec. 13 · 2 PM |
-| **Metropolitan Youth Ballet** | Fri, Dec. 18 · 7:30 PM<br>Sat, Dec. 19 · 2 PM and 7:30 PM<br>Sun, Dec. 20 · 2 PM |
+| **Village Dance Studio** | Sun, Dec. 6 · 1:00 and 4:00 p.m. |
+| **Central Indiana Dance Ensemble** | Fri, Dec. 11 · 7:30 p.m.<br>Sat, Dec. 12 · 2:00 and 7:30 p.m.<br>Sun, Dec. 13 · 2:00 p.m. |
+| **Metropolitan Youth Ballet** | Fri, Dec. 18 · 7:30 p.m.<br>Sat, Dec. 19 · 2:00 and 7:30 p.m.<br>Sun, Dec. 20 · 2:00 p.m. |
 
 **Village Dance Studio** presents *Nutcracker Short & Suite*, a shorter adaptation that pairs classical ballet excerpts with jazz, modern, tap, and hip-hop.
 
@@ -381,8 +361,6 @@ See the [Back to Bethlehem event page](https://www.zpc.org/event/24467474-2026-1
 On most days, free public parking is available in lots at the northwest corner of **Main Street and Sycamore Street** and the southwest corner of **Main Street and Pine Street**. Additional parking is available along nearby streets and in public lots throughout the Village. See the [downtown parking section](/downtown#parking) for details.
 
 Public restrooms are located in the public lot at the northwest corner of Main Street and Sycamore Street, just south of the Friendly Tavern, and are open daily from 7:00 a.m. to 10:00 p.m., with extended hours during special events. The facilities include separate men’s and women’s restrooms and a wheelchair-accessible restroom with a baby changing table.
-
-Main Street closes to vehicles during the Holiday Parade on November 28. Parking near the parade route fills quickly, so plan to arrive early if you want to park nearby.
 
 The STAR Bank Performing Arts Center and area churches are outside the Main Street event area and offer on-site parking. SullivanMunce Cultural Center is also outside the Main Street event area, with street parking nearby.
 
