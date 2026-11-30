@@ -10,7 +10,7 @@ occurrences: ["2026-12-06", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-1
 location: "STAR Bank Performing Arts Center"
 address: "1000 Mulberry St"
 image: /images/events/nutcracker-ballet-zionsville.webp
-imageAlt: "Ballet dancers in classical tutus performing under blue stage lighting, illustrating The Nutcracker in Zionsville."
+imageAlt: "Ballet dancers in classical tutus performing under blue stage lighting."
 hero_position: "center 75%"
 featured: true
 tags: [holiday, family, concerts]

@@ -11,7 +11,7 @@ location: "Downtown Zionsville"
 address: "340 S Main St"
 externalUrl: "https://www.zionsvillechamber.org/christmas-crawl/"
 image: /images/events/christmas-crawl-zionsville.webp
-imageAlt: "Two women carrying shopping bags beneath illuminated Christmas decorations, illustrating the Christmas Crawl in Zionsville."
+imageAlt: "Two women carrying shopping bags beneath illuminated Christmas decorations."
 hero_position: "center 35%"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
 featured: true
@@ -50,7 +50,7 @@ The ugly Christmas sweater contest will take place at participating businesses. 
 <figure class="my-8">
   <img src="/images/events/christmas-crawl-zionsville-happy-holidays-cobblestone.webp" alt="Cobblestone restaurant with holiday lights and a painted Happy Holidays window display on Main Street in downtown Zionsville, Indiana." class="rounded-lg shadow-sm w-full h-auto" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Cobblestone and neighboring businesses decorate their storefronts for Christmas in the Village. © ZionsvilleIndiana.com
+    Visitors enjoy a stroll along Zionsville’s festively decorated Main Street following the 2026 Holiday Parade and Tree Lighting. © ZionsvilleIndiana.com
   </figcaption>
 </figure>
 

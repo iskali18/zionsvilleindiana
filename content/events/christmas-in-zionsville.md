@@ -272,10 +272,10 @@ Christmas on the Farm is a one-day holiday event at Traders Point Creamery, the 
 
 <figure class="md:float-right md:ml-6 md:mb-4 md:w-72 mb-4">
   <a href="/images/events/christmas-in-zionsville-afternoon-with-santa-flyer.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size flyer in new tab">
-    <img src="/images/events/christmas-in-zionsville-afternoon-with-santa-flyer.webp" alt="Flyer for An Afternoon with Santa on Sunday, December 13, from noon to 4:00 p.m. at The Red Barn at Traders Point Creamery, listing activities and ticket prices." class="rounded-lg shadow-sm cursor-zoom-in" />
+    <img src="/images/events/christmas-in-zionsville-afternoon-with-santa-flyer.webp" alt="An Afternoon with Santa event flyer listing holiday activities at the Red Barn at Traders Point Creamery on December 13, from noon to 4:00 p.m." class="rounded-lg shadow-sm cursor-zoom-in" />
   </a>
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Event flyer from Morning Dove Therapeutic Riding Center.
+    An Afternoon with Santa features visits with Santa, face painting, cookie and ornament decorating, and holiday refreshments. Graphic: Morning Dove Therapeutic Riding Center.
   </figcaption>
 </figure>
 
@@ -285,7 +285,7 @@ The afternoon includes visits with Santa, cookie and ornament decorating, face p
 
 Tickets are **$25 in advance and $30 at the door**. Children ages 3 and younger are free. Entry is offered in hourly time slots, and tickets are limited. All ticket sales support the care and work of Morning Dove Therapeutic Riding Center.
 
-Register on the [An Afternoon with Santa Eventbrite page](https://www.eventbrite.com/e/an-afternoon-with-santa-registration-2000260359581).
+See the [An Afternoon with Santa guide](/events/an-afternoon-with-santa).
 
 [↑ Back to schedule](#schedule)
 

@@ -13,7 +13,7 @@ location: "Santa House, Cedar and Main Streets"
 address: "E Cedar St & S Main St"
 externalUrl: "https://zionsvillechamberofcommerce.growthzoneapp.com/calendar/Details/vintage-village-carriage-rides-1552814?sourceTypeId=Website"
 image: /images/events/vintage-carriage-ride-zionsville.webp
-imageAlt: "White horse harnessed to a vintage black carriage with golden wheels, illustrating Zionsville’s Vintage Village Carriage Rides."
+imageAlt: "White horse harnessed to a vintage black carriage with golden wheels."
 hero_position: "center 35%"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
 featured: true

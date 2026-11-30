@@ -11,7 +11,7 @@ location: "Confectioneiress"
 address: "80 Brendon Way"
 externalUrl: "https://www.confectioneiress.com/"
 image: /images/events/a-weekend-at-whoville-zionsville-confectioneiress.webp
-imageAlt: "The Grinch’s green hand holding a Christmas ornament beside festive cupcakes, illustrating A Weekend at Whoville at Confectioneiress in Zionsville."
+imageAlt: "The Grinch’s green hand holding a Christmas ornament beside festive cupcakes."
 featured: true
 tags: [holiday, shopping]
 lastUpdated: "2026-11-26"
