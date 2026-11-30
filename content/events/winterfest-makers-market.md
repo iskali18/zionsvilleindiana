@@ -17,6 +17,7 @@ image: /images/events/winterfest-makers-market-zionsville.webp
 imageAlt: "Handmade wooden Christmas tree ornaments hanging at a holiday market display."
 hero_position: "center 50%"
 featured: true
+pinned: true
 tags: [family, free, shopping, outdoor, holiday]
 lastUpdated: "2026-11-28"
 faqs:

@@ -152,7 +152,7 @@ export const EVENTS: ChristmasEvent[] = [
     types: ['Family'],
     admission: 'ticketed',
     venue: 'Traders Point Creamery',
-    summary: 'Farm animals, wagon rides, holiday crafts, Santa and campfires with s\u2019mores',
+    summary: 'Sold out \u00b7 Farm animals, wagon rides, holiday crafts, Santa and campfires with s\u2019mores',
   },
   {
     name: 'Zionsville Show Choirs Holiday Home Tour',

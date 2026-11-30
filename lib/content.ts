@@ -505,8 +505,10 @@ function timeOfDay(event: EventMeta): string {
 
 /** Pass `{ homepage: true }` from the homepage: it drops events with
  *  `showOnHomepage: false`, lists at most one card per series, so a series
- *  can't fill the few slots there, and puts `pinned` events first.
- *  The events page passes `{ featuredFirst: true }`, which only does the last. */
+ *  can't fill the few slots there, puts `pinned` events first, and orders the
+ *  rest by cardSortDate() (ongoing runs move back; see that function).
+ *  The events page passes `{ featuredFirst: true }`, which only does the
+ *  last two. */
 export function getFeaturedEvents(
   limit = 3,
   options: { homepage?: boolean; featuredFirst?: boolean } = {}
@@ -530,12 +532,21 @@ export function getFeaturedEvents(
 
   // On the homepage and the events page, an event marked `pinned`
   // (the same field that puts it at the top of This Weekend) takes the first
-  // card until it ends. The rest keep date order.
-  const upcoming = (
-    options.homepage || options.featuredFirst
-      ? [...current.filter((e) => e.pinned), ...current.filter((e) => !e.pinned)]
-      : current
-  ).slice(0, limit)
+  // card until it ends. The rest are ordered by cardSortDate(), which moves
+  // runs that have already started ("Ongoing through…") back in the list.
+  let upcoming: EventMeta[]
+  if (options.homepage || options.featuredFirst) {
+    const todayIso = ymd(today)
+    const byCardDate = current
+      .map((e) => ({ e, key: cardSortDate(e, todayIso), ongoing: isOngoingRun(e, todayIso) }))
+      // Array sort is stable, so events on the same date keep their time order.
+      // On a tie, events that have not started yet go first.
+      .sort((a, b) => a.key.localeCompare(b.key) || Number(a.ongoing) - Number(b.ongoing))
+      .map(({ e }) => e)
+    upcoming = [...byCardDate.filter((e) => e.pinned), ...byCardDate.filter((e) => !e.pinned)].slice(0, limit)
+  } else {
+    upcoming = current.slice(0, limit)
+  }
 
   if (upcoming.length >= limit) return upcoming
 
@@ -550,6 +561,34 @@ export function getFeaturedEvents(
 
   const fillSlots = limit - upcoming.length
   return [...upcoming, ...sortedPerennials.slice(0, fillSlots)]
+}
+
+/** True for a start/end run that began before today and has not ended —
+ *  the same test formatRunDates() uses to show "Ongoing through…". */
+function isOngoingRun(e: EventMeta, todayIso: string): boolean {
+  if (!e.endDate) return false
+  const start = ymd(e.startDate)
+  const end = ymd(e.endDate)
+  return end !== start && todayIso > start && todayIso <= end
+}
+
+/** The date a featured card is ordered by on the homepage and events page.
+ *  Upcoming events use their start date. An ongoing run uses the earlier of
+ *  one week before its last day or two weeks from today, and never earlier
+ *  than today, so it comes back to the front for its final week.
+ *  Used only for ordering; cards still show their real dates. */
+function cardSortDate(e: EventMeta, todayIso: string): string {
+  if (!isOngoingRun(e, todayIso)) return ymd(e.startDate)
+  const weekBeforeEnd = addDaysIso(ymd(e.endDate!), -7)
+  const twoWeeksOut = addDaysIso(todayIso, 14)
+  const key = weekBeforeEnd < twoWeeksOut ? weekBeforeEnd : twoWeeksOut
+  return key > todayIso ? key : todayIso
+}
+
+/** Adds days to a YYYY-MM-DD date, in calendar days (no time zone shift). */
+function addDaysIso(iso: string, days: number): string {
+  const [y, m, d] = iso.split('-').map(Number)
+  return new Date(Date.UTC(y, m - 1, d + days)).toISOString().slice(0, 10)
 }
 
 /** Filter that keeps at most `max` cards per series, in list order. */

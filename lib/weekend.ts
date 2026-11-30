@@ -151,6 +151,8 @@ export interface WeekendItem {
   /** Listed first on its day with a "Featured" label (pinned in the
    *  event's frontmatter). */
   featured?: boolean
+  /** Shows "Sold Out" in place of the "Featured" label. */
+  soldOut?: boolean
 }
 
 export interface WeekendDay {
@@ -319,6 +321,7 @@ export const getWeekendData = cache(async (): Promise<WeekendData> => {
         Boolean(event.occurrences?.length || event.recurrence)
       ),
       featured: Boolean(event.pinned),
+      soldOut: Boolean(event.soldOut),
     }
 
     // Hours that differ by day: each day gets its own hours, and a day with

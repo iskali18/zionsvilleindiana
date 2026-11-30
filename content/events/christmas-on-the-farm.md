@@ -9,5 +9,6 @@ image: /images/events/christmas-on-the-farm-zionsville.webp
 imageAlt: "Rustic seasonal wreath made of dried grasses, red berries, green leaves, and small apples hanging on a weathered wooden barn door"
 tags: [holiday, family, ticketed]
 featured: true
+soldOut: true
 linkTo: "/events/christmas-in-zionsville#christmas-on-the-farm-at-traders-point-creamery"
 ---

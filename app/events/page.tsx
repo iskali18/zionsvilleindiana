@@ -133,7 +133,7 @@ export default async function EventsPage() {
           <p className="text-stone-600 leading-relaxed">
             Zionsville hosts a full calendar of community events throughout the year — from the
             weekly Farmers Market on Main Street to the annual Fall Festival at Lions Park.
-            Browse featured events below, or scroll down for the community calendar.
+            Browse event highlights below, or scroll down for the community calendar.
             After your event, explore{' '}
             <Link href="/downtown" className="text-brick-600 hover:text-brick-700">
               downtown Zionsville
@@ -148,11 +148,11 @@ export default async function EventsPage() {
           </Link>
         </div>
 
-        {/* Featured events */}
+        {/* Event highlights */}
         <section className="mb-14">
-          <h2 className="font-display text-2xl text-stone-800 mb-5">Featured Events</h2>
+          <h2 className="font-display text-2xl text-stone-800 mb-5">Event Highlights</h2>
           {featuredEvents.length === 0 ? (
-            <p className="text-stone-400 text-sm">No featured events found. Check back soon.</p>
+            <p className="text-stone-400 text-sm">No event highlights found. Check back soon.</p>
           ) : (
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {firstRow.map((event) => (
@@ -171,9 +171,9 @@ export default async function EventsPage() {
                     />
                     {/* On the photo, so this card's title lines up with the
                         other cards in the row. Same badge as the homepage. */}
-                    {event.pinned && (
+                    {(event.soldOut || event.pinned) && (
                       <span className="absolute top-2 left-2 bg-white/90 text-stone-800 text-xs font-semibold uppercase tracking-wide px-2 py-0.5 rounded shadow-sm pointer-events-none">
-                        Featured
+                        {event.soldOut ? 'Sold Out' : 'Featured'}
                       </span>
                     )}
                     {event.photoCredit && !event.photoCreditHeroOnly && (
@@ -225,9 +225,9 @@ export default async function EventsPage() {
                     />
                     {/* On the photo, so this card's title lines up with the
                         other cards in the row. Same badge as the homepage. */}
-                    {event.pinned && (
+                    {(event.soldOut || event.pinned) && (
                       <span className="absolute top-2 left-2 bg-white/90 text-stone-800 text-xs font-semibold uppercase tracking-wide px-2 py-0.5 rounded shadow-sm pointer-events-none">
-                        Featured
+                        {event.soldOut ? 'Sold Out' : 'Featured'}
                       </span>
                     )}
                     {event.photoCredit && !event.photoCreditHeroOnly && (

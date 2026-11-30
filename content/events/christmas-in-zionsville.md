@@ -260,9 +260,9 @@ See the [Winterfest page](https://www.zionsville-in.gov/737/Winterfest).
 
 ### Christmas on the Farm at Traders Point Creamery
 
-**Saturday, December 5, 2026 · Traders Point Creamery, 9101 Moore Road · Ticketed**
+**Saturday, December 5, 2026 · Traders Point Creamery, 9101 Moore Road · Sold Out**
 
-Christmas on the Farm is a one-day holiday event at Traders Point Creamery, the organic dairy farm in Zionsville. The event includes farm-animal encounters, wagon rides, holiday crafts, Santa activities, campfires with s’mores, seasonal food and drinks, music, and holiday decorations across the historic farm. Tickets are sold online in advance through [Eventbrite](https://www.eventbrite.com/e/christmas-on-the-farm-2026-tickets-2002940841976), with a selected arrival time.
+Christmas on the Farm is a one-day holiday event at Traders Point Creamery, the organic dairy farm in Zionsville. The event includes farm-animal encounters, wagon rides, holiday crafts, Santa activities, campfires with s’mores, seasonal food and drinks, music, and holiday decorations across the historic farm. Tickets for the 2026 event are sold out.
 
 [↑ Back to schedule](#schedule)
 

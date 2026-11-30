@@ -13,6 +13,7 @@ image: /images/events/show-choirs-holiday-home-tour-zionsville.webp
 imageAlt: "Open hymnal showing sheet music for Silent Night next to a lit pillar candle in a red poinsettia ring and a red snowflake ornament on a wooden table"
 tags: [holiday, family, ticketed]
 featured: true
+pinned: true
 lastUpdated: "2026-11-15"
 faqs:
   - q: "When is the 2026 Zionsville Show Choirs Holiday Home Tour?"

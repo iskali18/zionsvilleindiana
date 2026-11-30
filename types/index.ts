@@ -33,6 +33,9 @@ export interface EventMeta {
    *  /events/this-weekend (with a "Featured" label). More than one can be
    *  pinned; pinned events go first in date order. */
   pinned?: boolean
+  /** Shows a "Sold Out" badge on the event's card (homepage and /events) and a
+   *  "Sold Out" label on /events/this-weekend, in place of "Featured". */
+  soldOut?: boolean
   /** Hours shown on /events/this-weekend when they differ by day. Keys are
    *  weekdays ("friday") or specific dates ("2026-11-28"); a date overrides its
    *  weekday. Values are written as the page shows them, e.g. "10 AM–4 PM" or

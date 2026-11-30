@@ -78,8 +78,10 @@ function ItemRow({ item }: { item: WeekendItem }) {
         </div>
       )}
       <div className="flex-1 min-w-0">
-        {item.featured && (
-          <p className="text-xs font-semibold uppercase tracking-wide text-brick-600 mb-0.5">Featured</p>
+        {(item.soldOut || item.featured) && (
+          <p className="text-xs font-semibold uppercase tracking-wide text-brick-600 mb-0.5">
+            {item.soldOut ? 'Sold Out' : 'Featured'}
+          </p>
         )}
         {item.href && item.external ? (
           <a href={item.href} target="_blank" rel="noopener noreferrer" className={titleClass}>
@@ -210,6 +212,9 @@ export default async function ThisWeekendPage() {
                     </div>
                   )}
                   <div className="flex-1 min-w-0">
+                    {event.soldOut && (
+                      <p className="text-xs font-semibold uppercase tracking-wide text-brick-600 mb-0.5">Sold Out</p>
+                    )}
                     <p className="text-xs text-brick-600 font-medium mb-0.5">
                       {(event.occurrences?.length ? formatOccurrenceList(event.occurrences) : null) ??
                         event.recurrenceLabel ??

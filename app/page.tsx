@@ -256,9 +256,9 @@ export default function HomePage() {
                   />
                   {/* On the photo, not above the date, so this card's title
                       lines up with the other cards in the row. */}
-                  {event.pinned && (
+                  {(event.soldOut || event.pinned) && (
                     <span className="absolute top-2 left-2 bg-white/90 text-stone-800 text-xs font-semibold uppercase tracking-wide px-2 py-0.5 rounded shadow-sm pointer-events-none">
-                      Featured
+                      {event.soldOut ? 'Sold Out' : 'Featured'}
                     </span>
                   )}
                   {event.photoCredit && (
