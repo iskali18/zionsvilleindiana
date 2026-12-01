@@ -147,7 +147,8 @@ export default function HomePage() {
         >
           <div className="absolute inset-0">
             <Image
-              src="/images/zionsville-indiana-main-street.webp"
+              /* src="/images/zionsville-indiana-main-street.webp"*/
+              src="/images/christmas-town-tree-zionsville.webp"
               alt="Main Street in Zionsville, Indiana"
               fill
               className="object-cover object-[center_75%] opacity-45"
