@@ -149,7 +149,8 @@ export default function HomePage() {
             <Image
               /* src="/images/zionsville-indiana-main-street.webp"*/
               src="/images/christmas-town-tree-zionsville.webp"
-              alt="Main Street in Zionsville, Indiana"
+              /* alt="Main Street in Zionsville, Indiana" */
+              alt="Illuminated Christmas tree in downtown Zionsville, Indiana, with people gathered near storefronts decorated with holiday lights."
               fill
               className="object-cover object-[center_75%] opacity-45"
               priority
