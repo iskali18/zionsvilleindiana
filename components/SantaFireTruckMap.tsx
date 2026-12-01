@@ -91,8 +91,24 @@ export default function SantaFireTruckMap() {
         })
         .addTo(m)
       pins.current = leaflet.layerGroup().addTo(m)
-      m.fitBounds(shapes.current.getBounds(), { padding: [10, 10] })
-      restyle() // also zooms to the opening night
+      // Open on most of the neighborhoods: centered on the middle of the
+      // spread, one zoom level closer than a view of everything. People can
+      // pan to the few farthest away.
+      const centers: [number, number][] = Object.values(MAP_POINTS)
+      shapes.current.eachLayer((layer) => {
+        const c = (layer as unknown as { getBounds: () => { getCenter: () => { lat: number; lng: number } } })
+          .getBounds()
+          .getCenter()
+        centers.push([c.lat, c.lng])
+      })
+      const median = (values: number[]) => [...values].sort((a, b) => a - b)[Math.floor(values.length / 2)]
+      const all = shapes.current.getBounds()
+      for (const point of Object.values(MAP_POINTS)) all.extend(point)
+      m.setView(
+        [median(centers.map((c) => c[0])), median(centers.map((c) => c[1]))],
+        m.getBoundsZoom(all) + 1
+      )
+      restyle(false)
     })()
     return () => {
       cancelled = true
@@ -103,7 +119,7 @@ export default function SantaFireTruckMap() {
   }, [])
 
   // Recolor shapes and redraw pins when the night changes.
-  const restyle = () => {
+  const restyle = (zoomToNight = true) => {
     const leaflet = L.current
     if (!leaflet || !shapes.current || !pins.current) return
     shapes.current.eachLayer((layer) => {
@@ -115,7 +131,7 @@ export default function SantaFireTruckMap() {
       )
       if (d === night) (layer as unknown as { bringToFront: () => void }).bringToFront()
     })
-    // Zoom to the chosen night's neighborhoods and pins.
+    // When someone picks a night, zoom to its neighborhoods and pins.
     const picked = leaflet.featureGroup()
     shapes.current.eachLayer((layer) => {
       const id = (layer as LeafletGeoJSON & { feature: { properties: { id: string } } }).feature.properties.id
@@ -124,7 +140,7 @@ export default function SantaFireTruckMap() {
     for (const [name, [lat, lng]] of Object.entries(MAP_POINTS)) {
       if (dateOf.get(name) === night) picked.addLayer(leaflet.marker([lat, lng]))
     }
-    if (picked.getLayers().length) map.current?.fitBounds(picked.getBounds(), { padding: [40, 40], maxZoom: 15 })
+    if (zoomToNight && picked.getLayers().length) map.current?.fitBounds(picked.getBounds(), { padding: [40, 40], maxZoom: 15 })
 
     pins.current.clearLayers()
     for (const [name, [lat, lng]] of Object.entries(MAP_POINTS)) {
@@ -137,7 +153,7 @@ export default function SantaFireTruckMap() {
     }
   }
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  useEffect(restyle, [night])
+  useEffect(() => restyle(), [night])
 
   const showLocation = () => {
     setLocError('')

@@ -97,7 +97,7 @@ const quickLinks = [
   { label: 'Things to Do', href: '/things-to-do' },
   { label: 'Farmers Market', href: '/events/farmers-market' },
   { label: 'Fall Festival', href: '/events/fall-festival' },
-  { label: 'Christmas in the Village', href: '/events/christmas-in-the-village-parade-and-tree-lighting' },
+  { label: 'Christmas in the Village', href: '/events/christmas-in-zionsville' },
 ]
 
 const featuredGuides = [
