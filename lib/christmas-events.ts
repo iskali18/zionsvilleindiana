@@ -272,6 +272,18 @@ export const EVENTS: ChristmasEvent[] = [
     summary: 'Walk-through retelling of the Christmas story followed by a holiday marketplace',
   },
   {
+    name: 'Santa\u2019s Fire Truck Ride',
+    anchor: 'santas-fire-truck-ride',
+    start: '2026-12-10',
+    end: '2026-12-24',
+    types: ['Family'],
+    admission: 'free',
+    time: '6:30 p.m. \u00b7 Saratoga 7:15 p.m. on Dec. 21',
+    organizer: 'Zionsville Fire Department',
+    venue: 'Neighborhoods throughout Zionsville',
+    summary: 'Santa rides a fire truck through a different set of neighborhoods each evening',
+  },
+  {
     name: 'An Afternoon with Santa',
     anchor: 'an-afternoon-with-santa',
     dates: ['2026-12-13'],

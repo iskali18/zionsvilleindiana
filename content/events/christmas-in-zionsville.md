@@ -14,7 +14,7 @@ hero_position: "center 70%"
 photoCredit: "© ZionsvilleIndiana.com"
 featured: true
 tags: [holiday, family, shopping, concerts]
-lastUpdated: "2026-11-29"
+lastUpdated: "2026-11-30"
 faqs:
   - q: "When do Christmas events start in Zionsville in 2026?"
     a: "Christmas in Zionsville runs from Saturday, November 28 through Christmas Eve."
@@ -25,7 +25,7 @@ faqs:
   - q: "Are there Nutcracker performances in Zionsville in 2026?"
     a: "Yes. Village Dance Studio presents Nutcracker Short & Suite on December 6, Central Indiana Dance Ensemble performs The Nutcracker December 11–13, and Metropolitan Youth Ballet follows December 18–20. All three productions are at the STAR Bank Performing Arts Center, and tickets for each are sold through the company’s own ticket page."
   - q: "Are Christmas events in Zionsville free?"
-    a: "The calendar includes both free and ticketed events. Santa House Selfies, Ladies’ Night, the Christmas Crawl, Lincoln Lights, the Luminary Walk at Elm Street Green, and the Winter Solstice Hike are free to attend. The Holiday Home Tour, Tri Kappa Santa Breakfast, Jingle in the Park, Christmas on the Farm at Traders Point Creamery, all three Nutcracker productions, An Afternoon with Santa and Back to Bethlehem are ticketed."
+    a: "The calendar includes both free and ticketed events. Santa House Selfies, Ladies’ Night, the Christmas Crawl, Lincoln Lights, Santa’s Fire Truck Ride, the Luminary Walk at Elm Street Green, and the Winter Solstice Hike are free to attend. The Holiday Home Tour, Tri Kappa Santa Breakfast, Jingle in the Park, Christmas on the Farm at Traders Point Creamery, all three Nutcracker productions, An Afternoon with Santa and Back to Bethlehem are ticketed."
   - q: "Where do Christmas events in Zionsville take place?"
     a: "Christmas in the Village events are held downtown along Main Street and the surrounding Village streets. The ZCHS holiday concerts and all three Nutcracker productions are at the STAR Bank Performing Arts Center on Mulberry Street, the Teeny Tiny Art Market is at SullivanMunce Cultural Center, An Afternoon with Santa is at Traders Point Creamery, and church events are at their own venues."
   - q: "Who organizes Christmas in the Village?"
@@ -263,6 +263,16 @@ See the [Winterfest page](https://www.zionsville-in.gov/737/Winterfest).
 **Saturday, December 5, 2026 · Traders Point Creamery, 9101 Moore Road · Sold Out**
 
 Christmas on the Farm is a one-day holiday event at Traders Point Creamery, the organic dairy farm in Zionsville. The event includes farm-animal encounters, wagon rides, holiday crafts, Santa activities, campfires with s’mores, seasonal food and drinks, music, and holiday decorations across the historic farm. Tickets for the 2026 event are sold out.
+
+[↑ Back to schedule](#schedule)
+
+### Santa’s Fire Truck Ride {#santas-fire-truck-ride}
+
+**Thursday, December 10 – Thursday, December 24, 2026 · 6:30 p.m. · Neighborhoods throughout Zionsville · Free**
+
+The Zionsville Fire Department takes Santa on a fire truck ride through a different set of neighborhoods each evening, ending in Zionsville Village on Christmas Eve. On December 21, the Perry Township Volunteer Fire Department takes Santa through Saratoga starting at 7:15 p.m. A live Santa Tracker is posted on the Zionsville Fire Department’s Facebook page by 6:15 p.m. each evening.
+
+See the [Santa’s Fire Truck Ride guide](/events/santa-fire-truck-ride).
 
 [↑ Back to schedule](#schedule)
 

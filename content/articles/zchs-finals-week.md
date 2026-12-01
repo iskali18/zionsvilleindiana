@@ -6,7 +6,7 @@ description: "Zionsville Community High School (ZCHS) first-semester finals sche
 category: "discovery"
 draft: false
 hideFromHub: true
-lastUpdated: "2026-11-10"
+lastUpdated: "2026-11-30"
 ---
 
 Zionsville Community High School (ZCHS) will begin first-semester final assessments during the last class period on Tuesday, December 15, 2026. Finals will continue Wednesday, December 16, through Friday, December 18, with students completing two finals each morning from 8:30 to 11:40 a.m.
@@ -14,9 +14,9 @@ Zionsville Community High School (ZCHS) will begin first-semester final assessme
 | Date | Assessment blocks |
 | :--- | :--- |
 | Tue, Dec. 15 | G4 final during the last class period |
-| Wed, Dec. 16 | G1 8:30–10:00 AM · G3 10:10–11:40 AM |
-| Thu, Dec. 17 | S1 8:30–10:00 AM · S2 10:10–11:40 AM |
-| Fri, Dec. 18 | S3 8:30–10:00 AM · S4 10:10–11:40 AM |
+| Wed, Dec. 16 | G1 8:30–10:00 a.m. · G3 10:10–11:40 a.m. |
+| Thu, Dec. 17 | S1 8:30–10:00 a.m. · S2 10:10–11:40 a.m. |
+| Fri, Dec. 18 | S3 8:30–10:00 a.m. · S4 10:10–11:40 a.m. |
 
 **Students will be dismissed at 11:40 a.m.** on Wednesday, Thursday, and Friday for independent preparation. A parent phone call to the attendance line is **NOT required** for students to leave at 11:40 a.m. on these days.
 
@@ -37,3 +37,5 @@ To minimize disruptions to the testing environment, students will not be release
 For additional information regarding absences and pre-arranged absences during finals, refer to the ParentSquare newsletter **ZCHS Student & Family Update 11-8-26**, published November 8, 2026. See the section titled “First Semester Finals Week at ZCHS” in ParentSquare. ParentSquare account access may be required.
 
 [Original announcement on ParentSquare →](https://www.parentsquare.com/feeds/95420896)
+
+[2026–2027 Finals Week Schedule Adjustment →](https://drive.google.com/file/d/11a_4DhNBk5kNGqG3mvy5AjyGJQNE1Cnm/view)

@@ -104,6 +104,14 @@ export interface EventMeta {
     availability?: string
   }
   alternateName?: string[]
+  /** Who runs the event, for the Event schema (e.g. "Zionsville Fire Department").
+   *  When omitted, the schema has no organizer. */
+  organizer?: string
+  /** The organizer's official website, for the Event schema. Optional. */
+  organizerUrl?: string
+  /** Free to attend. Adds isAccessibleForFree to the Event schema. Use this
+   *  instead of a $0 `offer` when there are no tickets or registration. */
+  isAccessibleForFree?: boolean
   /** Card-only event. When set, the event's card (events page, homepage) and any
    *  calendar entry matched to it link here instead of /events/{slug}, and
    *  /events/{slug} redirects here. Use a section of a hub page, e.g.

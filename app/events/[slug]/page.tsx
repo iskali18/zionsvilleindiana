@@ -24,6 +24,8 @@ import {
 import { timeRange } from '@/lib/weekend'
 import type { RelatedEvent } from '@/types'
 import ChristmasEventTable from '@/components/ChristmasEventTable'
+import SantaFireTruckSchedule from '@/components/SantaFireTruckSchedule'
+import SantaFireTruckMap from '@/components/SantaFireTruckMap'
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -165,6 +167,8 @@ function buildEventSchema(rawMeta: Awaited<ReturnType<typeof getEvent>>['meta'])
     // Google assumes EventScheduled when omitted, but explicit is clearer
     // and lets frontmatter override for cancelled/postponed events.
     eventStatus: schemaUrl(meta.eventStatus ?? 'EventScheduled'),
+    eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+    ...(meta.isAccessibleForFree && { isAccessibleForFree: true }),
     location: {
       '@type': 'Place',
       name: meta.location,
@@ -173,17 +177,14 @@ function buildEventSchema(rawMeta: Awaited<ReturnType<typeof getEvent>>['meta'])
         streetAddress: meta.address,
         addressLocality: meta.addressLocality ?? 'Zionsville',
         addressRegion: 'IN',
-        postalCode: meta.postalCode ?? '46077',
+        // No street address (a parade, a neighborhood route): don't assume a ZIP.
+        ...((meta.postalCode || meta.address) && { postalCode: meta.postalCode ?? '46077' }),
         addressCountry: 'US',
       },
     },
     image: `https://zionsvilleindiana.com${meta.image}`,
     url: `https://zionsvilleindiana.com/events/${meta.slug}`,
-    organizer: {
-      '@type': 'Organization',
-      name: 'Zionsville Indiana',
-      url: 'https://zionsvilleindiana.com',
-    },
+    ...organizerSchema(meta),
   }
 
   // Ticket offer — optional. Emit only when frontmatter provides an `offer`
@@ -221,6 +222,7 @@ function buildRelatedEventSchema(
     startDate: day.start,
     ...(day.end && { endDate: day.end }),
     eventStatus: 'https://schema.org/EventScheduled',
+    eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     location: {
       '@type': 'Place',
       name: related.location,
@@ -229,18 +231,28 @@ function buildRelatedEventSchema(
         streetAddress: related.address,
         addressLocality: related.addressLocality ?? 'Zionsville',
         addressRegion: 'IN',
-        postalCode: related.postalCode ?? '46077',
+        ...((related.postalCode || related.address) && { postalCode: related.postalCode ?? '46077' }),
         addressCountry: 'US',
       },
     },
     image: `https://zionsvilleindiana.com${related.image ?? meta.image}`,
     url: `https://zionsvilleindiana.com/events/${meta.slug}#${relatedEventAnchor(related)}`,
+    ...organizerSchema(meta),
+  }))
+}
+
+/** The event's real organizer from frontmatter (`organizer`, optional
+ *  `organizerUrl`). Left out of the schema when a page doesn't name one,
+ *  rather than crediting this website. */
+function organizerSchema(meta: Awaited<ReturnType<typeof getEvent>>['meta']) {
+  if (!meta.organizer) return {}
+  return {
     organizer: {
       '@type': 'Organization',
-      name: 'Zionsville Indiana',
-      url: 'https://zionsvilleindiana.com',
+      name: meta.organizer,
+      ...(meta.organizerUrl && { url: meta.organizerUrl }),
     },
-  }))
+  }
 }
 
 const WEEKDAYS_LONG = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
@@ -536,48 +548,38 @@ export default async function EventPage({ params }: Props) {
           )}
 
           {/* Body content. A page that embeds an interactive component puts a
-              marker in its markdown; the body splits there and the component
-              renders between the two halves. */}
+              marker in its markdown; the body splits at each marker and the
+              component renders in its place. A page can use more than one.
+              - CHRISTMAS_EVENT_TABLE: the Christmas in Zionsville table
+                (that page only).
+              - SEASONAL_STRIP: the seasonal guides strip, usually just after
+                Quick Facts. Once the event has ended the links move up into
+                EventEndedBanner instead, so the page never shows two
+                seasonal callouts.
+              - SANTA_FIRE_TRUCK_SCHEDULE: the fire truck ride search and
+                schedule.
+              - SANTA_FIRE_TRUCK_MAP: the fire truck ride neighborhood map. */}
           {(() => {
             const TABLE = '<!-- CHRISTMAS_EVENT_TABLE -->'
-            if (slug === 'christmas-in-zionsville' && contentHtml.includes(TABLE)) {
-              const [before, ...rest] = contentHtml.split(TABLE)
-              return (
-                <>
-                  <div className="prose-village" dangerouslySetInnerHTML={{ __html: before }} />
-                  <ChristmasEventTable />
-                  <div
-                    className="prose-village"
-                    dangerouslySetInnerHTML={{ __html: rest.join(TABLE) }}
-                  />
-                </>
-              )
-            }
-
-            /* A page opts into the seasonal strip by putting the marker in its
-               markdown, usually just after Quick Facts. Once the event has
-               ended the links move up into EventEndedBanner instead, so the
-               page never shows two seasonal callouts. */
             const STRIP = '<!-- SEASONAL_STRIP -->'
-            if (contentHtml.includes(STRIP)) {
-              const [before, ...rest] = contentHtml.split(STRIP)
-              return (
-                <>
-                  <div className="prose-village" dangerouslySetInnerHTML={{ __html: before }} />
-                  {!showEnded && (
-                    <SeasonalGuidesStrip kind="event" tone="plain" />
-                  )}
-                  <div
-                    className="prose-village"
-                    dangerouslySetInnerHTML={{ __html: rest.join(STRIP) }}
-                  />
-                </>
-              )
-            }
-
-            return (
-              <div className="prose-village" dangerouslySetInnerHTML={{ __html: contentHtml }} />
+            const SANTA = '<!-- SANTA_FIRE_TRUCK_SCHEDULE -->'
+            const SANTA_MAP = '<!-- SANTA_FIRE_TRUCK_MAP -->'
+            const parts = contentHtml.split(
+              /(<!-- (?:CHRISTMAS_EVENT_TABLE|SEASONAL_STRIP|SANTA_FIRE_TRUCK_SCHEDULE|SANTA_FIRE_TRUCK_MAP) -->)/
             )
+            return parts.map((part, i) => {
+              if (part === TABLE) {
+                return slug === 'christmas-in-zionsville' ? <ChristmasEventTable key={i} /> : null
+              }
+              if (part === STRIP) {
+                return showEnded ? null : <SeasonalGuidesStrip key={i} kind="event" tone="plain" />
+              }
+              if (part === SANTA) return <SantaFireTruckSchedule key={i} />
+              if (part === SANTA_MAP) return <SantaFireTruckMap key={i} />
+              return part.trim() ? (
+                <div key={i} className="prose-village" dangerouslySetInnerHTML={{ __html: part }} />
+              ) : null
+            })
           })()}
 
           {/* Map (optional, set via mapEmbedUrl in frontmatter) */}
