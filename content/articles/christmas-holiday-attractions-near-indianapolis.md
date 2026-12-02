@@ -8,7 +8,7 @@ hubOrder: 8
 draft: false
 hero_image: /images/articles/christmas-events-indianapolis-newfields-winterlights.webp
 hero_position: "center 35%"
-lastUpdated: "2026-11-22"
+lastUpdated: "2026-12-02"
 ctas:
   - label: See Christmas events in Zionsville
     href: /events/christmas-in-zionsville
@@ -20,16 +20,16 @@ faqs:
   - q: "Is there a drive-through Christmas light show near Indianapolis?"
     a: "Yes. Christmas Nights of Lights at the Indiana State Fairgrounds is a drive-through light show open nightly November 6 through December 31, 2026, and online reservations for a specific time slot are required. The Winterland Holiday Light Show at Ellis Park in Danville is also a drive-through, open November 20 through December 27, with admission charged per car."
   - q: "When is the Circle of Lights in 2026?"
-    a: "The Circle of Lights takes place Friday, November 27, 2026, the day after Thanksgiving, on Monument Circle in downtown Indianapolis."
+    a: "The Circle of Lights lighting ceremony was held Friday, November 27, 2026, on Monument Circle in downtown Indianapolis. The lights remain on display through Saturday, January 16."
   - q: "Where can families see Santa at a farm near Zionsville?"
     a: "Santa visits during Glimmer Lights at Piney Acres Farm in Fortville, the Ultimate Country Christmas at Lark Ranch in Greenfield, and Breakfast with Santa and the Santa Express at Stuckey Farm in Sheridan. At Dull’s Tree Farm in Thorntown, Mrs. Claus appears on select dates."
   - q: "Are there sensory-friendly holiday events near Indianapolis?"
     a: "Christmas at the Zoo holds two sensory-friendly evenings on Wednesdays, December 2 and 16, with reduced sound, smells, and lighting. Free sensory bags and quiet rooms are available."
   - q: "What Christmas events take place in Zionsville?"
-    a: "Zionsville’s holiday season begins with the Holiday Parade and Tree Lighting on Saturday, November 28, and continues with Santa House visits, shopping nights, concerts, two Nutcracker productions, and church events. Those events are covered in the Christmas in Zionsville guide."
+    a: "Zionsville’s holiday season includes Christmas in the Village events downtown, Santa House visits, shopping nights, concerts, three Nutcracker productions, and church events. Those events are covered in the Christmas in Zionsville guide."
 ---
 
-The Christmas season near Zionsville and Indianapolis brings festive light displays, drive-through shows, holiday markets, Christmas events at local farms, live performances, and Santa mailboxes. This guide highlights 25 attractions throughout the Indianapolis area. For Zionsville’s local holiday celebrations, including the Holiday Parade, Santa House visits, Holiday Home Tour, and other events, see our [Christmas in Zionsville guide](/events/christmas-in-zionsville).
+The Christmas season near Zionsville and Indianapolis brings festive light displays, drive-through shows, holiday markets, Christmas events at local farms, live performances, and Santa mailboxes. This guide highlights 25 attractions throughout the Indianapolis area. For Zionsville’s local holiday celebrations, including Santa House visits, the Holiday Home Tour, and other events, see our [Christmas in Zionsville guide](/events/christmas-in-zionsville).
 
 Schedules and activities may change, especially due to weather, so check each destination’s website or social media for updates before visiting.
 
@@ -99,19 +99,18 @@ A Merry Prairie Holiday transforms Conner Prairie’s historic grounds with thou
 ### Circle of Lights on Monument Circle {#circle-of-lights}
 
 <figure class="md:float-right md:ml-6 md:mb-4 w-56 mb-4 mx-auto md:mx-0">
-  <a href="/images/articles/christmas-attractions-indianapolis-circle-of-lights-flyer.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image in new tab">
-    <img src="/images/articles/christmas-attractions-indianapolis-circle-of-lights-flyer.webp" alt="Promotional flyer for Downtown Indy’s Circle of Lights on November 27 from 5 to 8 p.m., showing the Soldiers and Sailors Monument wrapped in strands of colorful holiday lights against the evening skyline, alongside red ornament illustrations." class="rounded-lg shadow-sm cursor-zoom-in" />
+  <a href="/images/articles/christmas-attractions-indianapolis-circle-of-lights-flyer-visit-indy.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image in new tab">
+    <img src="/images/articles/christmas-attractions-indianapolis-circle-of-lights-flyer-visit-indy.webp" alt="Soldiers and Sailors Monument decorated with multicolored Christmas lights during the Circle of Lights at Monument Circle in downtown Indianapolis." class="rounded-lg shadow-sm cursor-zoom-in" />
   </a>
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Downtown Indy’s annual Circle of Lights lighting ceremony takes place on Monument Circle on Friday, November 27, from 5 to 8 p.m.
+    The annual Circle of Lights transforms the Soldiers and Sailors Monument into a towering Christmas tree of multicolored lights in downtown Indianapolis. Photo: Visit Indy.
   </figcaption>
 </figure>
 
 - **Location:** [Monument Circle, Indianapolis, IN 46204](https://maps.app.goo.gl/SBqKYWPoYxbKTnv49)
-- **Lighting ceremony:** Fri, Nov. 27
-- **Light display:** Fri, Nov. 27 – Sat, Jan. 16
+- **Dates:** Fri, Nov. 27 – Sat, Jan. 16
 
-For Circle of Lights, the Soldiers and Sailors Monument is decorated with garland, thousands of lights, toy soldiers, and peppermint sticks. The season begins with a free lighting ceremony on Monument Circle the day after Thanksgiving, with live holiday performances before the lights are switched on.
+For Circle of Lights, the Soldiers and Sailors Monument is decorated with garland, thousands of lights, toy soldiers, and peppermint sticks. The free display stays up through Saturday, January 16. Each year, the season opens with a lighting ceremony on Monument Circle the day after Thanksgiving.
 
 [Visit the Circle of Lights website →](https://downtownindy.org/events/signature-events/circle-of-lights)
 
@@ -245,8 +244,6 @@ Families can meet Santa on Saturday, December 5, from 10 a.m. to 1 p.m., with fr
 - **Dates:** Fri, Nov. 27 – Sun, Dec. 20
 
 Dull’s Tree Farm in Thorntown offers Christmas tree shopping and seasonal activities at its historic 19th-century farmstead. Families can choose and cut their own tree or buy a pre-cut tree, ride wagons through the property, meet live reindeer, and visit a live Nativity display on Saturday and Sunday, December 12 and 13. The farm also has a wreath barn, holiday food and drinks, and outdoor attractions including a barrel train, slides, and farm animals. Mrs. Claus and the Grinch visit on select dates. General admission is free, and some activities have separate charges.
-
-**Pro Tip:** Visitors buying a choose-and-cut tree from Friday, November 27, to Sunday, November 29, must reserve a wagon ride in advance.
 
 [Visit the Dull’s Tree Farm website →](https://www.dullstreefarm.com/christmas-tree-season)
 

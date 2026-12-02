@@ -124,7 +124,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
     name: "Circle of Lights on Monument Circle",
     anchor: "circle-of-lights",
     city: "Indianapolis",
-    highlights: "Free holiday light display; lighting ceremony with live performances on Fri, Nov. 27",
+    highlights: "Free holiday light display on the Soldiers and Sailors Monument",
     types: ["Lights & Displays"],
     free: true,
   },
