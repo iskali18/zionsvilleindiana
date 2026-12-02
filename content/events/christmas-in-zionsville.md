@@ -14,12 +14,12 @@ hero_position: "center 70%"
 photoCredit: "© ZionsvilleIndiana.com"
 featured: true
 tags: [holiday, family, shopping, concerts]
-lastUpdated: "2026-11-30"
+lastUpdated: "2026-12-02"
 faqs:
   - q: "When do Christmas events start in Zionsville in 2026?"
     a: "Christmas in Zionsville runs from Saturday, November 28 through Christmas Eve."
   - q: "When can I see Santa in Zionsville?"
-    a: "Santa and Mrs. Claus are scheduled at the Santa House at Cedar and Main on Sunday, November 29 and on the weekends of December 5–6, 12–13 and 19–20, from 11:00 a.m. to 3:00 p.m."
+    a: "Santa and Mrs. Claus are scheduled at the Santa House at Cedar and Main on the weekends of December 5–6, 12–13 and 19–20, from 11:00 a.m. to 3:00 p.m."
   - q: "What Christmas events are on December 5 in Zionsville?"
     a: "Saturday, December 5 has six: the Zionsville Show Choirs Holiday Home Tour, the Tri Kappa Santa Breakfast, the Winterfest Open-Air Maker’s Market, Santa House Selfies, Vintage Village Carriage Rides and Christmas on the Farm at Traders Point Creamery."
   - q: "Are there Nutcracker performances in Zionsville in 2026?"
@@ -32,14 +32,14 @@ faqs:
     a: "The Zionsville Chamber of Commerce organizes Christmas in the Village, with individual events hosted by the Chamber, Main Street Zionsville, Zionsville Tri Kappa, Zionsville Parks & Recreation, and the Zionsville Show Choirs."
 ---
 
-Christmas in Zionsville runs from late November through Christmas Eve. The season takes in the Chamber of Commerce’s downtown **Christmas in the Village** program along with holiday concerts and three productions of *The Nutcracker* at the STAR Bank Performing Arts Center, a seasonal art market at SullivanMunce Cultural Center, and Christmas events hosted by local churches.
+Christmas in Zionsville runs from late November through Christmas Eve. The season takes in the Chamber of Commerce’s downtown **Christmas in the Village** program, Zionsville Parks and Recreation’s **Winterfest** events, holiday concerts and three productions of *The Nutcracker* at the STAR Bank Performing Arts Center, a seasonal art market at SullivanMunce Cultural Center, and Christmas events hosted by local churches.
 
 <div class="bg-amber-50 border-l-4 border-amber-400 rounded-r-lg px-6 py-5 my-8">
 
 ## Quick Facts
 
-- **Santa is at the Santa House on seven dates**, all Saturdays and Sundays, 11:00 a.m.–3:00 p.m.
-- **Zionsville Community High School presents orchestra, band and choral holiday concerts** at the STAR Bank Performing Arts Center in early December.
+- **Santa is at the Santa House on six dates**, all Saturdays and Sundays, 11:00 a.m.–3:00 p.m.
+- **Zionsville Community High School presents band and choral holiday concerts** at the STAR Bank Performing Arts Center in early December.
 - **Three Nutcracker productions play the STAR Bank PAC** on consecutive December weekends.
 
 </div>
@@ -57,21 +57,9 @@ The Zionsville Chamber of Commerce’s Christmas in the Village program begins T
   </figcaption>
 </figure>
 
-### Small Business Weekend
-
-**Friday, November 27 – Sunday, November 29, 2026 · Downtown Zionsville**
-
-The Zionsville Chamber of Commerce hosts Small Business Weekend the weekend after Thanksgiving, with holiday shopping at locally owned businesses in Downtown Zionsville.
-
-Shoppers who buy locally during the weekend receive a free tote bag while supplies last.
-
-See the [Small Business Weekend page](https://zionsvillechamberofcommerce.growthzoneapp.com/ap/CloudFile/Download/PY0Ae6xp).
-
-[↑ Back to schedule](#schedule)
-
 ### Santa House Selfies {#selfies-with-santa}
 
-**Sunday, November 29; Saturdays and Sundays, December 5–6, 12–13, 19–20 · 11:00 a.m.–3:00 p.m. · Santa House, Cedar and Main Streets**
+**Saturdays and Sundays, December 5–6, 12–13, 19–20 · 11:00 a.m.–3:00 p.m. · Santa House, Cedar and Main Streets**
 
 <figure class="md:float-right md:ml-6 md:mb-4 md:w-72 mb-4">
   <img src="/images/events/christmas-in-zionsville-santa-house.webp" alt="Small red and white Santa House with a red mailbox on a snow-dusted brick sidewalk at Cedar and Main Streets in downtown Zionsville." class="rounded-lg shadow-sm" />
@@ -80,7 +68,7 @@ See the [Small Business Weekend page](https://zionsvillechamberofcommerce.growth
   </figcaption>
 </figure>
 
-Visits at the Santa House at Cedar and Main Streets begin on Sunday, November 29, and continue on weekends through December 20. Families take their own photos using a phone or camera, with Chamber volunteers available to help.
+Visits at the Santa House at Cedar and Main Streets take place on weekends through December 20. Families take their own photos using a phone or camera, with Chamber volunteers available to help.
 
 See the [Santa House Selfies guide](/events/selfies-with-santa).
 
@@ -108,7 +96,7 @@ Zionsville Tri Kappa, a women’s philanthropic organization that supports Boone
 
 **Saturday, December 5, 2026 · 9:00 a.m.–noon**
 
-Main Street Zionsville lists this as the Zionsville Parks Winter Market on the 2026 Christmas in the Village schedule. Zionsville Parks & Recreation calls it the Open-Air Maker’s Market and runs it as part of Winterfest, its winter season program. The market takes place in the parking lot at Main Street and Sycamore Street, with local makers and artists, food trucks, seasonal music, and carolers.
+Zionsville Parks and Recreation’s Open-Air Maker’s Market features local makers and artists, food trucks, seasonal music, and carolers in the parking lot at Main Street and Sycamore Street.
 
 See the [Winterfest Open-Air Maker’s Market guide](/events/winterfest-makers-market).
 
@@ -176,13 +164,10 @@ See the [Teeny Tiny Art Market guide](/events/teeny-tiny-art-market).
 
 **STAR Bank Performing Arts Center, 1000 Mulberry St.**
 
-Zionsville Community High School’s performing arts groups have three holiday concerts scheduled:
+Zionsville Community High School’s performing arts groups have two holiday concerts scheduled:
 
-- **Orchestra Holiday Concert · Tuesday, December 1 · 7:00 p.m.**
 - **Band Holiday Concert · Thursday, December 3 · 7:00 p.m.**
 - **Choral Holiday Concert · Tuesday, December 8 · 7:00 p.m.**
-
-Ticket sales for the Orchestra Holiday Concert begin November 18.
 
 Tickets and details are on the [STAR Bank PAC calendar](https://zionsvillepac.ludus.com/index.php?sections=events).
 
@@ -242,7 +227,7 @@ Christmas events elsewhere in Zionsville include those hosted by local businesse
 
 Zionsville Parks & Recreation hosts Jingle in the Park, an evening at Lincoln Park with visits with Santa, live reindeer, and holiday crafts and activities, along with the annual Lincoln Park lighting sponsored by Hometown Lawns.
 
-The event is for children ages 12 and under. Registration opens November 15, and each child must be registered in advance. Space is limited, and the registration fee is $5 for residents and $7 for nonresidents.
+The event is for children ages 12 and under. Each child must be registered in advance. Space is limited, and the registration fee is $5 for residents and $7 for nonresidents.
 
 See the [Jingle in the Park guide](/events/jingle-in-the-park).
 
@@ -325,11 +310,11 @@ Several Zionsville churches host Christmas programs open to visitors beyond thei
 
 ### Women’s Christmas Tea
 
-**Saturday, December 12, 2026 · 9:00–11:30 a.m. · Zionsville Fellowship Church**
+**Saturday, December 12, 2026 · 9:00–11:30 a.m. · Zionsville Fellowship Church, 9090 Oak Street**
 
 Zionsville Fellowship Church’s annual Women’s Christmas Tea is open to women and girls ages 12 and older. The gathering includes brunch, Christmas hymns and personal stories centered on the Christian meaning of Christmas, and attendees are encouraged to invite family members, neighbors and coworkers.
 
-See [Zionsville Fellowship Church’s women’s ministry page](https://www.zionsvillefellowship.org/ministries/women/).
+See the [Women’s Christmas Tea event page](https://zionsvillefellowship.org/resources/events/detail/zf-women-s-christmas-tea/135459-1797051600/).
 
 [↑ Back to schedule](#schedule)
 
@@ -341,13 +326,13 @@ Children in kindergarten through sixth grade at Zionsville United Methodist Chur
 
 The performance is open to the public.
 
-See the [Zionsville United Methodist Church musical page](https://www.zumc.org/musical).
+See the [Zionsville United Methodist Church calendar](https://www.zumc.org/calendar). The Children’s Christmas Musical is listed in the highlighted events below the calendar.
 
 [↑ Back to schedule](#schedule)
 
 ### Back to Bethlehem (Walk-Through Christmas Story)
 
-**Sunday, December 13, 2026 · 5:30–8:30 p.m. · Zionsville Presbyterian Church, 4775 W. 116th St.**
+**Sunday, December 13, 2026 · 4:30–7:30 p.m. · Zionsville Presbyterian Church, 4775 W. 116th St.**
 
 Back to Bethlehem is a walk-through presentation of the Christmas story, with six theatrical and interactive scenes followed by a Bethlehem Marketplace with activities and refreshments.
 

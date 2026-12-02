@@ -16,12 +16,13 @@ import {
   indianaToday,
   dateParts,
   formatRunDates,
+  formatCardDate,
   MONTHS,
   activeRelatedEvent,
   relatedEventAnchor,
   relatedEventDays,
 } from '@/lib/content'
-import { timeRange } from '@/lib/weekend'
+import { timeRange, toIso, todayIso } from '@/lib/weekend'
 import type { RelatedEvent } from '@/types'
 import ChristmasEventTable from '@/components/ChristmasEventTable'
 import SantaFireTruckSchedule from '@/components/SantaFireTruckSchedule'
@@ -282,6 +283,29 @@ function clock12(time?: string): string | undefined {
   return `${hours % 12 || 12}:${match[2]} ${hours < 12 ? 'AM' : 'PM'}`
 }
 
+/** An `occurrences` event whose dates skip days, so a plain range would read
+ *  as every day. Two dates are both shown ("Wed, Dec. 16, 2026 & Sun,
+ *  Feb. 14, 2027"); more than two read "Select dates · Sat, Dec. 5 – Sun,
+ *  Dec. 20, 2026". Past dates drop off. Back-to-back dates return null and
+ *  get the usual range. */
+function formatOccurrenceDates(occurrences: Array<string | Date>): string | null {
+  const today = todayIso()
+  const dates = [...new Set(occurrences.map(toIso))].sort().filter((d) => d >= today)
+  if (dates.length < 2) return null
+  const dayNumber = (d: string) => {
+    const { y, m, d: day } = dateParts(d)
+    return Date.UTC(y, m - 1, day) / 86400000
+  }
+  const hasGaps = dates.some((d, i) => i > 0 && dayNumber(d) - dayNumber(dates[i - 1]) !== 1)
+  if (!hasGaps) return null
+  const first = dates[0]
+  const last = dates[dates.length - 1]
+  const firstWithYear = dateParts(first).y !== dateParts(last).y
+  const separator = dates.length === 2 ? ' & ' : ' – '
+  const range = `${formatCardDate(first, firstWithYear)}${separator}${formatCardDate(last)}`
+  return dates.length === 2 ? range : `Select dates · ${range}`
+}
+
 /** Same month style as the event cards (formatCardDate in lib/content):
  *  "Sat, Oct. 10 – Tue, Oct. 13, 2026" for a range ("Ongoing through Tue,
  *  Oct. 13, 2026" once it has started), "Saturday, Oct. 24, 2026" for a
@@ -289,6 +313,8 @@ function clock12(time?: string): string | undefined {
 function formatEventDate(meta: Awaited<ReturnType<typeof getEvent>>['meta']): string {
   if (meta.perennial && meta.perennialLabel) return meta.perennialLabel
   if (meta.recurrenceLabel) return meta.recurrenceLabel
+  const occurrenceDates = meta.occurrences?.length ? formatOccurrenceDates(meta.occurrences) : null
+  if (occurrenceDates) return occurrenceDates
   if (meta.endDate && meta.endDate !== meta.startDate) {
     return formatRunDates(meta.startDate, meta.endDate)
   }
