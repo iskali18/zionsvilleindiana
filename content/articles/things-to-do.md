@@ -221,20 +221,20 @@ Located along US-421, WonderTree Farm operates a farm market that remains open d
 
 Several businesses in the Village offer opportunities to learn a new skill or work on a creative project during the winter months.
 
-<figure class="md:float-right md:ml-6 md:mb-4 md:w-80 lg:w-96 mb-4">
+<figure id="abbys-garden-parties" class="scroll-mt-20 md:float-right md:ml-6 md:mb-4 md:w-80 lg:w-96 mb-4">
   <a href="/images/articles/things-to-do-terrarium.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image in new tab">
     <img src="/images/articles/things-to-do-terrarium.webp" alt="Hands arranging succulents, moss, and miniature garden accessories inside a glass terrarium." class="rounded-lg shadow-sm cursor-zoom-in" />
   </a>
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Visitors can create their own miniature gardens at the DIY terrarium bar at Abby’s Garden Parties in downtown Zionsville.
+    Visitors can create their own miniature gardens at the DIY terrarium bar at Abby’s Garden Parties in downtown Zionsville. <span class="not-italic">(Stock photo)</span>
   </figcaption>
 </figure>
 
+- **[Abby’s Garden Parties](https://www.abbysgardenparties.com/)** — Create a terrarium using plants, containers, and decorative accessories. The DIY terrarium bar welcomes walk-in visitors during regular business hours.
 - <span id="meet-at-mahj" class="scroll-mt-20"></span>**[Meet at Mahj](https://meetatmahj.com/)** — A studio and specialty shop dedicated to American mahjong, with beginner lessons and scheduled open play sessions.
 - <span id="angelos-italian-market" class="scroll-mt-20"></span>**[Angelo’s Italian Market](https://www.eatangelospasta.com/makepasta)** — Learn to make fresh pasta during a hands-on class.
 - <span id="out-of-the-blue-art-studios" class="scroll-mt-20"></span>**[Out of the Blue Art Studios](https://outofthebluezionsville.com/)** — Painting classes and private group workshops, with a cardinal painting class scheduled for January.
 - <span id="palette-art-studio" class="scroll-mt-20"></span>**[Palette Art Studio](https://www.itsaspacetocreate.com/)** — Drop-in art activities, classes, and creative workshops for children.
-- <span id="abbys-garden-parties" class="scroll-mt-20"></span>**[Abby’s Garden Parties](https://www.abbysgardenparties.com/)** — Create a terrarium using plants, containers, and decorative accessories. The DIY terrarium bar welcomes walk-in visitors during regular business hours.
 
 Some activities require advance registration.
 
