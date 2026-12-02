@@ -82,6 +82,32 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                     function gtag(){dataLayer.push(arguments);}
                     gtag('js', new Date());
                     gtag('config', '${GA_ID}');
+
+                    // Video plays on self-hosted videos (GA4's own video
+                    // tracking only covers YouTube embeds). Media events don't
+                    // bubble, so these listen in the capture phase. Videos
+                    // that autoplay are skipped, so only real plays count.
+                    // video_start is sent once per video per page view.
+                    var startedVideos = new WeakSet();
+                    function videoParams(v) {
+                      var url = v.currentSrc || v.src || '';
+                      return {
+                        video_title: url.split('/').pop().split('?')[0],
+                        video_url: url,
+                        video_provider: 'zionsvilleindiana.com',
+                      };
+                    }
+                    document.addEventListener('play', function (e) {
+                      var v = e.target;
+                      if (!(v instanceof HTMLVideoElement) || v.autoplay || startedVideos.has(v)) return;
+                      startedVideos.add(v);
+                      gtag('event', 'video_start', videoParams(v));
+                    }, true);
+                    document.addEventListener('ended', function (e) {
+                      var v = e.target;
+                      if (!(v instanceof HTMLVideoElement) || v.autoplay) return;
+                      gtag('event', 'video_complete', videoParams(v));
+                    }, true);
                   }
                 `,
               }}
