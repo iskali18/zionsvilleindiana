@@ -1,8 +1,8 @@
 ---
 title: "Vintage Village Carriage Rides"
 description: "Horse-drawn carriage rides past historic Village homes, starting at the Santa House at Cedar and Main."
-metaTitle: "Vintage Village Carriage Rides 2026 | Zionsville"
-metaDescription: "Take a free horse-drawn carriage ride through Zionsville’s historic Village on December 5, 6, 19, and 20, 2026, from 3:00 to 5:00 p.m."
+metaTitle: "Free Zionsville Carriage Rides 2026 | Schedule & Route Map"
+metaDescription: "Free horse-drawn carriage rides in downtown Zionsville on Dec. 5–6 and 19–20, 2026, 3:00–5:00 p.m., with free hot cocoa. See the route map and reserve a slot."
 eventType: annual
 startDate: "2026-12-05"
 endDate: "2026-12-20"
@@ -18,7 +18,7 @@ hero_position: "center 35%"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
 featured: true
 tags: [holiday, family, free, outdoor]
-lastUpdated: "2026-11-28"
+lastUpdated: "2026-12-02"
 faqs:
   - q: "When are the Vintage Village Carriage Rides in 2026?"
     a: "The rides take place Saturday, December 5; Sunday, December 6; Saturday, December 19; and Sunday, December 20, 2026, from 3:00 to 5:00 p.m."
@@ -26,17 +26,19 @@ faqs:
     a: "Yes. The rides are free, and Brick Street Catering provides complimentary hot cocoa for passengers."
   - q: "Where do the carriage rides start?"
     a: "Rides start at the Santa House at Cedar and Main Streets in downtown Zionsville."
+  - q: "What is the Vintage Village Carriage Rides route?"
+    a: "The route starts at the Santa House at Cedar and Main Streets and loops along Elm, Walnut, Fifth, and Cedar Streets before returning to Main Street."
   - q: "Do I need a reservation?"
     a: "Advance reservations are available in 15-minute time slots for groups of up to four passengers. Walk-up rides are available on a first-come, first-served basis."
 ---
 
-Horse-drawn carriage rides through Zionsville’s historic Village are part of the annual Christmas in the Village celebration. Scheduled for four December afternoons, the complimentary rides take passengers past historic homes decorated for Christmas, including some of the town’s designated Century Structures.
+Horse-drawn carriage rides through Zionsville’s historic Village are part of the annual Christmas in the Village celebration. Scheduled for four December afternoons, the complimentary rides take passengers past historic homes decorated for Christmas, including some of the town’s designated Century Structures. For more holiday events around town, see the [Christmas in Zionsville guide](/events/christmas-in-zionsville).
 
 <div class="bg-amber-50 border-l-4 border-amber-400 rounded-r-lg px-6 py-5 my-8">
 
 ## Quick Facts
 
-- Free horse-drawn carriage rides are scheduled for December 5–6 and 19–20, 2026.
+- Free horse-drawn carriage rides are scheduled for December 5–6 and 19–20, 2026, from 3:00 to 5:00 p.m., with a route map below.
 - Passengers can enjoy free hot cocoa during the ride.
 - Advance reservations are available, and walk-up rides are offered on a first-come, first-served basis.
 
