@@ -9,7 +9,7 @@ draft: false
 hero_image: /images/articles/indoor-activities-tweens-teens-zionsville-go-kart.webp
 hero_credit: "© ZionsvilleIndiana.com"
 hero_position: "center 65%"
-lastUpdated: "2026-11-21"
+lastUpdated: "2026-12-03"
 ctas:
   - label: See all Zionsville events
     href: /events
@@ -608,7 +608,7 @@ Training covers ball handling, shooting, passing, finishing, footwork and game d
 #### Pearson Automotive Tennis Club
 
 **Indoor Tennis · Ages 2 through adult**  
-**Location:** [4400 S. 875 E., Zionsville, IN 46077](https://maps.app.goo.gl/o7cMbVqLm6cNv2qq5)
+**Location:** [4560 S. 875 E., Zionsville, IN 46077](https://maps.app.goo.gl/o7cMbVqLm6cNv2qq5)
 
 Pearson Automotive Tennis Club has eight climate-controlled indoor tennis courts and junior programming specifically for middle- and high-school players. Seasonal clinics run throughout the year, with players placed at an appropriate level; private and small-group lessons are also available.
 

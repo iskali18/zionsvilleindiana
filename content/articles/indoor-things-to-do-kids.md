@@ -9,7 +9,7 @@ hubOrder: 110
 draft: false
 hero_image: /images/articles/indoor-things-to-do-kids-hero.webp
 hero_position: "center 25%"
-lastUpdated: "2026-11-17"
+lastUpdated: "2026-12-03"
 ctas:
   - label: See all Zionsville events
     href: /events
@@ -405,7 +405,7 @@ The Little Gym of Carmel offers parent-and-child classes for babies and toddlers
 #### Pearson Automotive Tennis Club
 
 **Tennis · Ages 2 through adult**  
-**Location:** [4400 S. 875 E., Zionsville, IN 46077](https://maps.app.goo.gl/o7cMbVqLm6cNv2qq5)
+**Location:** [4560 S. 875 E., Zionsville, IN 46077](https://maps.app.goo.gl/o7cMbVqLm6cNv2qq5)
 
 Pearson Automotive Tennis Club’s youngest players start with red-ball tennis, which uses larger, slower, lower-bouncing balls on a shorter court to make the game easier for beginners. Mommy/Daddy & Me classes for ages 3–4 bring a parent onto the court with the child. Youth programs continue through the junior level, and the club has eight climate-controlled indoor courts. Clinics, lessons, and court rentals are generally for members, with limited options for nonmembers.
 
