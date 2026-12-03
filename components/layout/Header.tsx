@@ -15,6 +15,7 @@ const nav: NavItem[] = [
     href: '/events',
     children: [
       { label: 'All Events', href: '/events' },
+      { label: 'Today', href: '/events/today' },
       { label: 'This Weekend', href: '/events/this-weekend' },
     ],
   },

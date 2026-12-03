@@ -97,6 +97,16 @@ function clockTime(iso?: string): string | undefined {
   return `${hours % 12 || 12}:${match[2]} ${hours < 12 ? 'AM' : 'PM'}`
 }
 
+/** The time for an event card or Coming Up row ("5–9 PM"), only for a
+ *  one-day event with a set time. Events with several dates, repeating
+ *  dates, or hours that differ by day show the date alone, since one time
+ *  wouldn't be right for every day. */
+export function eventCardTime(event: EventMeta): string | undefined {
+  if (event.perennial || event.occurrences?.length || event.recurrence || event.hoursByDay) return undefined
+  if (event.endDate && toIso(event.endDate) !== toIso(event.startDate)) return undefined
+  return timeRange(clockTime(event.startDateTime), clockTime(event.endDateTime))
+}
+
 /** Sort key from an hours string like "6:30–8 PM" or "10 AM–4 PM". When the
  *  start has no AM/PM of its own, it shares the end's. */
 function hoursSortKey(hours: string): string {
@@ -160,16 +170,25 @@ export interface WeekendDay {
   items: WeekendItem[]
 }
 
-export interface WeekendData {
-  friday: string
-  sunday: string
-  from: string
+/** Listings for a run of dates: This Weekend uses Friday to Sunday, the
+ *  Today page uses just today. */
+export interface ListingsData {
   days: WeekendDay[]
-  /** The next few featured events after the weekend. */
+  /** The next few featured events that start after the last date. */
   comingUp: EventMeta[]
   /** Every item once, in page order (by day, featured first, then by time),
    *  for the meta description and schema. */
   all: WeekendItem[]
+}
+
+export interface WeekendData extends ListingsData {
+  friday: string
+  sunday: string
+  from: string
+}
+
+export interface TodayData extends ListingsData {
+  today: string
 }
 
 /** The dates a featured event happens on between `from` and `to`. */
@@ -205,6 +224,10 @@ function featuredDates(event: EventMeta, from: string, to: string): string[] {
 }
 
 const SITE = 'https://zionsvilleindiana.com'
+
+/** Event pages that are guides to other events (each listed event has its own
+ *  card), so they're left off the This Weekend and Today lists. */
+const GUIDE_PAGES = ['christmas-in-zionsville']
 
 /** schema.org Event for a featured event, built the same way as the Event
  *  schema on /events/[slug]. A repeating event is marked up for its first
@@ -280,24 +303,24 @@ function stripHtml(text?: string): string | undefined {
   return plain || undefined
 }
 
-/** Featured events and community calendar entries for the weekend, grouped by
- *  day. A calendar entry that matches a featured event is left out, so nothing
- *  is listed twice. Cached per request, so the page and its metadata share it. */
-export const getWeekendData = cache(async (): Promise<WeekendData> => {
-  const { friday, sunday, from } = getWeekend()
-  // An event that runs all weekend is listed under each of its days, so no
-  // day looks emptier than it is.
-  const byDay = new Map<string, WeekendItem[]>(daysBetween(from, sunday).map((d) => [d, []]))
+/** Featured events and community calendar entries from `from` to `to`
+ *  (YYYY-MM-DD, inclusive), grouped by day. A calendar entry that matches a
+ *  featured event is left out, so nothing is listed twice. Cached per
+ *  request, so a page and its metadata share it. */
+export const getListingsBetween = cache(async (from: string, to: string): Promise<ListingsData> => {
+  // An event that runs several of the days is listed under each of them, so
+  // no day looks emptier than it is.
+  const byDay = new Map<string, WeekendItem[]>(daysBetween(from, to).map((d) => [d, []]))
 
   // ── Featured events ──
-  const featured = getFeaturedEvents(500).filter((e) => !e.perennial)
+  const featured = getFeaturedEvents(500).filter((e) => !e.perennial && !GUIDE_PAGES.includes(e.slug))
   const listedSlugs: string[] = []
   // Each listed event under both its file name and its title, for matching
   // calendar entries against it.
   const listedKeys: string[] = []
 
   for (const event of featured) {
-    const dates = featuredDates(event, from, sunday)
+    const dates = featuredDates(event, from, to)
     if (dates.length === 0) continue
     listedSlugs.push(event.slug)
     listedKeys.push(event.slug, titleSlug(event.title))
@@ -339,11 +362,11 @@ export const getWeekendData = cache(async (): Promise<WeekendData> => {
   }
 
   // ── Community calendar ──
-  // Fetch a day either side of the weekend in UTC, then sort entries onto
+  // Fetch a day either side of the dates in UTC, then sort entries onto
   // their Indiana dates, so no time zone math is needed for the request.
   const calendar = await getCalendarEventsBetween(
     `${addDays(from, -1)}T00:00:00Z`,
-    `${addDays(sunday, 2)}T00:00:00Z`
+    `${addDays(to, 2)}T00:00:00Z`
   )
   // Where a calendar entry links when it matches one of our events, by file
   // name or by the event's title.
@@ -355,7 +378,7 @@ export const getWeekendData = cache(async (): Promise<WeekendData> => {
   const allKeys = [...hrefByKey.keys()]
 
   for (const entry of calendar) {
-    // Already listed as a featured event this weekend.
+    // Already listed as a featured event for these dates.
     if (matchEventToSlug(entry.title, listedKeys)) continue
 
     const startDay = entry.isAllDay ? entry.startDate.slice(0, 10) : indianaDate(entry.startDate)
@@ -376,7 +399,7 @@ export const getWeekendData = cache(async (): Promise<WeekendData> => {
     if (endDay < startDay) endDay = startDay
 
     const first = startDay > from ? startDay : from
-    const last = endDay < sunday ? endDay : sunday
+    const last = endDay < to ? endDay : to
     if (first > last) continue
 
     const matched = matchEventToSlug(entry.title, allKeys)
@@ -409,17 +432,26 @@ export const getWeekendData = cache(async (): Promise<WeekendData> => {
     .filter((day) => day.items.length > 0)
 
   const comingUp = featured
-    .filter((e) => toIso(e.startDate) > sunday && !listedSlugs.includes(e.slug))
+    .filter((e) => toIso(e.startDate) > to && !listedSlugs.includes(e.slug))
     .slice(0, 4)
 
   return {
-    friday,
-    sunday,
-    from,
     days,
     comingUp,
     all: uniqueByKey(days.flatMap((d) => d.items)),
   }
+})
+
+/** The weekend's listings (see getWeekend for which weekend). */
+export const getWeekendData = cache(async (): Promise<WeekendData> => {
+  const { friday, sunday, from } = getWeekend()
+  return { friday, sunday, from, ...(await getListingsBetween(from, sunday)) }
+})
+
+/** Today's listings, in Indiana time. */
+export const getTodayData = cache(async (): Promise<TodayData> => {
+  const today = todayIso()
+  return { today, ...(await getListingsBetween(today, today)) }
 })
 
 /** Joins names with the Oxford comma: "A", "A and B", "A, B, and C". */

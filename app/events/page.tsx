@@ -15,7 +15,7 @@ import {
   formatRunDates,
 } from '@/lib/content'
 import { getUpcomingEvents, buildEventSchema, indianaDate, matchEventToSlug } from '@/lib/calendar'
-import { formatShortDate, formatDateRange, todayIso, toIso, fitNames, timeRange } from '@/lib/weekend'
+import { formatShortDate, formatDateRange, todayIso, toIso, fitNames, timeRange, eventCardTime } from '@/lib/weekend'
 import SeasonalGuidesStrip from '@/components/SeasonalGuidesStrip'
 
 const FALLBACK_DESCRIPTION =
@@ -187,12 +187,16 @@ export default async function EventsPage() {
                   </div>
                   <div className="p-4">
                     <p className="text-xs text-brick-600 font-medium mb-1 line-clamp-2">
-                      {(event.occurrences?.length
-                        ? formatOccurrenceList(event.occurrences)
-                        : null) ??
-                        event.recurrenceLabel ?? (
-                        formatRunDates(event.startDate, event.endDate)
-                      )}
+                      {[
+                        (event.occurrences?.length
+                          ? formatOccurrenceList(event.occurrences)
+                          : null) ??
+                          event.recurrenceLabel ??
+                          formatRunDates(event.startDate, event.endDate),
+                        eventCardTime(event),
+                      ]
+                        .filter(Boolean)
+                        .join(' · ')}
                     </p>
                     <h3 className="font-display text-lg text-stone-900 group-hover:text-brick-600 transition-colors">
                       {event.title}
@@ -241,12 +245,16 @@ export default async function EventsPage() {
                   </div>
                   <div className="p-4">
                     <p className="text-xs text-brick-600 font-medium mb-1 line-clamp-2">
-                      {(event.occurrences?.length
-                        ? formatOccurrenceList(event.occurrences)
-                        : null) ??
-                        event.recurrenceLabel ?? (
-                        formatRunDates(event.startDate, event.endDate)
-                      )}
+                      {[
+                        (event.occurrences?.length
+                          ? formatOccurrenceList(event.occurrences)
+                          : null) ??
+                          event.recurrenceLabel ??
+                          formatRunDates(event.startDate, event.endDate),
+                        eventCardTime(event),
+                      ]
+                        .filter(Boolean)
+                        .join(' · ')}
                     </p>
                     <h3 className="font-display text-lg text-stone-900 group-hover:text-brick-600 transition-colors">
                       {event.title}

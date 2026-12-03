@@ -7,6 +7,14 @@ eventType: annual
 startDate: "2026-12-06"
 endDate: "2026-12-20"
 occurrences: ["2026-12-06", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-20"]
+hoursByDay:
+  "2026-12-06": "1 PM and 4 PM"
+  "2026-12-11": "7:30 PM"
+  "2026-12-12": "2 PM and 7:30 PM"
+  "2026-12-13": "2 PM"
+  "2026-12-18": "7:30 PM"
+  "2026-12-19": "2 PM and 7:30 PM"
+  "2026-12-20": "2 PM"
 location: "STAR Bank Performing Arts Center"
 address: "1000 Mulberry St"
 image: /images/events/nutcracker-ballet-zionsville.webp
@@ -14,7 +22,7 @@ imageAlt: "Ballet dancers in classical tutus performing under blue stage lightin
 hero_position: "center 75%"
 featured: true
 tags: [holiday, family, concerts]
-lastUpdated: "2026-11-27"
+lastUpdated: "2026-12-02"
 ---
 
 The STAR Bank Performing Arts Center in Zionsville will host three productions of *The Nutcracker* this December, presented by Village Dance Studio, Central Indiana Dance Ensemble, and Metropolitan Youth Ballet.

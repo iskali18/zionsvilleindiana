@@ -7,6 +7,9 @@ eventType: oneoff
 startDate: "2026-12-04"
 endDate: "2026-12-05"
 occurrences: ["2026-12-04", "2026-12-05"]
+hoursByDay:
+  "2026-12-04": "8 AM–6:30 PM"
+  "2026-12-05": "8 AM–3 PM"
 location: "Confectioneiress"
 address: "80 Brendon Way"
 externalUrl: "https://www.confectioneiress.com/"
@@ -14,7 +17,7 @@ image: /images/events/a-weekend-at-whoville-zionsville-confectioneiress.webp
 imageAlt: "The Grinch’s green hand holding a Christmas ornament beside festive cupcakes."
 featured: true
 tags: [holiday, shopping]
-lastUpdated: "2026-11-26"
+lastUpdated: "2026-12-02"
 ---
 
 Confectioneiress is giving its bakery a Grinch-themed makeover for a special holiday event on December 4 and 5. Handcrafted desserts inspired by Whoville will be available at both its [Zionsville](https://maps.app.goo.gl/ydi1EDV66faeKG2L7) and [Mass Ave](https://maps.app.goo.gl/49JkZ6mQeSFz34xu9) locations.

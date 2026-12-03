@@ -4,6 +4,7 @@ import Image from 'next/image'
 import Header from '@/components/layout/Header'
 import Footer from '@/components/layout/Footer'
 import { getFeaturedEvents, formatOccurrenceList, eventHref, formatRunDates } from '@/lib/content'
+import { eventCardTime } from '@/lib/weekend'
 import SeasonalGuidesStrip from '@/components/SeasonalGuidesStrip'
 
 export const metadata: Metadata = {
@@ -149,7 +150,6 @@ export default function HomePage() {
             <Image
               /* src="/images/zionsville-indiana-main-street.webp"*/
               src="/images/christmas-town-tree-zionsville.webp"
-              /* alt="Main Street in Zionsville, Indiana" */
               alt="Illuminated Christmas tree in downtown Zionsville, Indiana, with people gathered near storefronts decorated with holiday lights."
               fill
               className="object-cover object-[center_75%] opacity-45"
@@ -274,15 +274,18 @@ export default function HomePage() {
                 </div>
                 <div className="p-4">
                   <p className="text-xs text-brick-600 font-medium mb-1 line-clamp-2">
-                    {event.perennial
-                      ? event.perennialLabel
-                      : (event.occurrences?.length
-                          ? formatOccurrenceList(event.occurrences)
-                          : null) ??
-                        event.recurrenceLabel ?? (
-                          formatRunDates(event.startDate, event.endDate)
-                        )
-                    }
+                    {[
+                      event.perennial
+                        ? event.perennialLabel
+                        : (event.occurrences?.length
+                            ? formatOccurrenceList(event.occurrences)
+                            : null) ??
+                          event.recurrenceLabel ??
+                          formatRunDates(event.startDate, event.endDate),
+                      eventCardTime(event),
+                    ]
+                      .filter(Boolean)
+                      .join(' · ')}
                   </p>
                   <h3 className="font-display text-lg text-stone-900 group-hover:text-brick-600 transition-colors">
                     {event.title}
