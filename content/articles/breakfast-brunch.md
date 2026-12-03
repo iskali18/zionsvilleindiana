@@ -12,14 +12,14 @@ ctas:
     href: "/articles/downtown-zionsville-restaurants"
   - label: "Zionsville coffee shops"
     href: "/articles/coffee-shops"
-lastUpdated: "2026-08-12"
+lastUpdated: "2026-12-03"
 faqs:
   - q: "Where can I get breakfast in Zionsville?"
-    a: "For a full sit-down breakfast or brunch, try Rosie’s Place, Lincoln Square Pancake House, Auberge, or Café Patachou on Pine."
+    a: "For a full sit-down breakfast or brunch, try Rosie’s Place, Lincoln Square Pancake House, Egg Republic, Auberge, or Café Patachou on Pine."
   - q: "Where can I get a quick breakfast in Zionsville?"
     a: "Gables Bagels serves bagels and breakfast sandwiches. RIVET Coffee Bar offers coffee, Liège waffles, and baked-egg dishes, while Zionsville Nutrition Hub has açaí bowls, protein shakes, and grab-and-go items."
   - q: "Where can I get weekend brunch in Zionsville?"
-    a: "Rosie’s Place, Lincoln Square Pancake House, Auberge, and Café Patachou on Pine all serve weekend brunch, along with Cobblestone, The Loft at Traders Point Creamery, and Bowdie’s Chophouse."
+    a: "Rosie’s Place, Lincoln Square Pancake House, Egg Republic, Auberge, and Café Patachou on Pine all serve weekend brunch, along with Cobblestone, The Loft at Traders Point Creamery, and Bowdie’s Chophouse."
   - q: "Where can I get breakfast tacos in Zionsville?"
     a: "Torchy’s Tacos serves breakfast tacos all day. Rosie’s Place also has breakfast tacos on its menu."
   - q: "Where can I get açaí bowls in Zionsville?"
@@ -48,7 +48,7 @@ Menus and hours can vary, particularly around holidays and, for downtown restaur
 
 | Looking for…                 | Try                                                                          |
 | ---------------------------- | ---------------------------------------------------------------------------- |
-| Sit-down breakfast/brunch    | Rosie’s Place, Lincoln Square Pancake House, Auberge, Café Patachou on Pine  |
+| Sit-down breakfast/brunch    | Rosie’s Place, Lincoln Square Pancake House, Egg Republic, Auberge, Café Patachou on Pine |
 | Weekend brunch               | Sit-down spots above, plus Cobblestone, The Loft at Traders Point Creamery, and Bowdie’s Chophouse |
 | Bagels                       | Gables Bagels                                                                |
 | Coffee + light hot breakfast | RIVET Coffee Bar                                                             |
@@ -83,6 +83,15 @@ Menu specialties include the Farm Style Eggs Benedict, served on a biscuit with 
 Lincoln Square Pancake House is a casual breakfast and lunch restaurant along the Michigan Road corridor on the east side of Zionsville. The restaurant offers table service in a spacious, relaxed dining room, along with seasonal outdoor seating on a dog-friendly patio. The menu covers classic breakfast choices such as pancakes and French toast, omelets and skillets, and eggs Benedict, with burgers, sandwiches, and other lunch options also available.
 
 Menu specialties include Banana Bread French Toast, Blueberry Stuffed Pancakes, and The Alex Skillet, made with eggs, breakfast meats, and spicy queso. Lincoln Square is known for generous portions and a family-friendly atmosphere and serves breakfast and lunch daily.
+
+### Egg Republic
+
+- **Address:** [3295 S US Highway 421, Suite 100](https://maps.app.goo.gl/fVtV8y4VebysBrPi6)
+- **Website:** [eggrepublic.com](https://eggrepublic.com/)
+
+Egg Republic is a contemporary breakfast, brunch, and lunch restaurant in the Appaloosa Crossing development along Michigan Road in Zionsville. The restaurant offers table service in a modern dining room, with globally inspired breakfast dishes such as chilaquiles and shakshuka alongside traditional omelets, skillets, pancakes, and eggs Benedict. Lunch selections range from Mediterranean chicken pitas and shrimp tacos to burgers, wraps, and salads.
+
+Menu highlights are the Pacos, pancake tacos topped with scrambled eggs, chorizo, cheddar, and spiced honey; the Fig Tree Omelet with Havarti, prosciutto, fig jam, and pistachios; and the Crab Cake Benedict served over fried green tomatoes with chipotle hollandaise. Sweet breakfast specialties range from Lemon Ricotta Pancakes to Crème Brûlée French Toast. The beverage menu features specialty coffee drinks, brunch cocktails, and mimosa flights.
 
 <figure style="float: right; max-width: 20rem; margin: 0 0 1rem 1.5rem;">
   <img src="/images/articles/breakfast-brunch-auberge.webp" alt="Outdoor brick patio seating and entrance sign for Auberge Restaurant and Brick Street Inn on Main Street in Zionsville, Indiana." style="width: 100%; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1);" />
@@ -219,7 +228,7 @@ Among the breakfast choices are the Migas, with tortilla strips, green chiles, a
   "name": "Breakfast and Brunch Spots in Zionsville",
   "url": "https://zionsvilleindiana.com/articles/breakfast-brunch",
   "itemListOrder": "https://schema.org/ItemListUnordered",
-  "numberOfItems": 11,
+  "numberOfItems": 12,
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -258,6 +267,22 @@ Among the breakfast choices are the Migas, with tortilla strips, green chiles, a
       "position": 3,
       "item": {
         "@type": "Restaurant",
+        "name": "Egg Republic",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "3295 S US Highway 421, Suite 100",
+          "addressLocality": "Zionsville",
+          "addressRegion": "IN",
+          "postalCode": "46077",
+          "addressCountry": "US"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Restaurant",
         "name": "Auberge",
         "address": {
           "@type": "PostalAddress",
@@ -271,7 +296,7 @@ Among the breakfast choices are the Migas, with tortilla strips, green chiles, a
     },
     {
       "@type": "ListItem",
-      "position": 4,
+      "position": 5,
       "item": {
         "@type": "Restaurant",
         "name": "Café Patachou on Pine",
@@ -287,7 +312,7 @@ Among the breakfast choices are the Migas, with tortilla strips, green chiles, a
     },
     {
       "@type": "ListItem",
-      "position": 5,
+      "position": 6,
       "item": {
         "@type": "Restaurant",
         "name": "Cobblestone",
@@ -303,7 +328,7 @@ Among the breakfast choices are the Migas, with tortilla strips, green chiles, a
     },
     {
       "@type": "ListItem",
-      "position": 6,
+      "position": 7,
       "item": {
         "@type": "Restaurant",
         "name": "The Loft at Traders Point Creamery",
@@ -319,7 +344,7 @@ Among the breakfast choices are the Migas, with tortilla strips, green chiles, a
     },
     {
       "@type": "ListItem",
-      "position": 7,
+      "position": 8,
       "item": {
         "@type": "Restaurant",
         "name": "Bowdie's Chophouse",
@@ -335,7 +360,7 @@ Among the breakfast choices are the Migas, with tortilla strips, green chiles, a
     },
     {
       "@type": "ListItem",
-      "position": 8,
+      "position": 9,
       "item": {
         "@type": "Restaurant",
         "name": "Gables Bagels",
@@ -351,7 +376,7 @@ Among the breakfast choices are the Migas, with tortilla strips, green chiles, a
     },
     {
       "@type": "ListItem",
-      "position": 9,
+      "position": 10,
       "item": {
         "@type": "CafeOrCoffeeShop",
         "name": "RIVET Coffee Bar",
@@ -367,7 +392,7 @@ Among the breakfast choices are the Migas, with tortilla strips, green chiles, a
     },
     {
       "@type": "ListItem",
-      "position": 10,
+      "position": 11,
       "item": {
         "@type": "Restaurant",
         "name": "Zionsville Nutrition Hub",
@@ -383,7 +408,7 @@ Among the breakfast choices are the Migas, with tortilla strips, green chiles, a
     },
     {
       "@type": "ListItem",
-      "position": 11,
+      "position": 12,
       "item": {
         "@type": "Restaurant",
         "name": "Torchy's Tacos",
