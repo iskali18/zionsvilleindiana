@@ -47,20 +47,27 @@ Select a town below to view Christmas service times and church information.
 
 ## Zionsville Christmas Church Services
 
-| Date | Church | Time | Service |
-| --- | --- | --- | --- |
-| Wed, Dec. 16 | [Zionsville Christian](#zionsville-christian-church) | 6:30–7:30 p.m. | The Longest Night |
-| Sun, Dec. 20 | [Zionsville Presbyterian](#zionsville-presbyterian-church) | 9 and 10:45 a.m. | Christmas worship with cantata |
-| Mon, Dec. 21 | [Zionsville United Methodist](#zionsville-united-methodist-church) | 7 p.m. | The Longest Night |
-| Thu, Dec. 24 | [St. Alphonsus Liguori](#st-alphonsus-liguori-catholic-church) | 4, 6:30 and 10 p.m. | Christmas Eve Mass |
-| Thu, Dec. 24 | [Zionsville Christian](#zionsville-christian-church) | 4–5 p.m. | Christmas Eve worship |
-| Thu, Dec. 24 | [Zionsville United Methodist](#zionsville-united-methodist-church) | 4 p.m. | Family candlelight service |
-| Thu, Dec. 24 | [Zionsville Fellowship](#zionsville-fellowship) | 5–6 p.m. | Christmas Eve worship |
-| Thu, Dec. 24 | [Zionsville Presbyterian](#zionsville-presbyterian-church) | 5, 7 and 9 p.m. | Christmas Eve worship |
-| Thu, Dec. 24 | [Zionsville United Methodist](#zionsville-united-methodist-church) | 6 and 8 p.m. | Traditional candlelight services |
-| Thu, Dec. 24 | [Salem Methodist](#salem-methodist-church) | 9–10 p.m. | Christmas Eve candlelight service |
-| Thu, Dec. 24 | [Zionsville United Methodist](#zionsville-united-methodist-church) | 11 p.m. | Late-night candlelight service |
-| Fri, Dec. 25 | [St. Alphonsus Liguori](#st-alphonsus-liguori-catholic-church) | 10:30 a.m. | Christmas Day Mass |
+<table>
+  <tbody>
+    <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Wednesday, December 16</th></tr>
+    <tr style="background-color: rgb(255 255 255);"><td><a href="#zionsville-christian-church">Zionsville Christian</a></td><td>6:30–7:30 p.m.</td><td>The Longest Night</td></tr>
+    <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Sunday, December 20</th></tr>
+    <tr style="background-color: rgb(255 255 255);"><td><a href="#zionsville-presbyterian-church">Zionsville Presbyterian</a></td><td>9 and 10:45 a.m.</td><td>Worship with cantata</td></tr>
+    <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Monday, December 21</th></tr>
+    <tr style="background-color: rgb(255 255 255);"><td><a href="#zionsville-united-methodist-church">Zionsville United Methodist</a></td><td>7 p.m.</td><td>The Longest Night</td></tr>
+    <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Thursday, December 24</th></tr>
+    <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#st-alphonsus-liguori-catholic-church">St. Alphonsus Liguori</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">4, 6:30 and 10 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Mass</td></tr>
+    <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#zionsville-christian-church">Zionsville Christian</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">4–5 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Worship service</td></tr>
+    <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#zionsville-united-methodist-church">Zionsville United Methodist</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">4 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Family candlelight</td></tr>
+    <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#zionsville-fellowship">Zionsville Fellowship</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">5–6 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Worship service</td></tr>
+    <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#zionsville-presbyterian-church">Zionsville Presbyterian</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">5, 7 and 9 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Worship service</td></tr>
+    <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#zionsville-united-methodist-church">Zionsville United Methodist</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">6 and 8 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Traditional candlelight</td></tr>
+    <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#salem-methodist-church">Salem Methodist</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">9–10 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Candlelight service</td></tr>
+    <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#zionsville-united-methodist-church">Zionsville United Methodist</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">11 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Late-night candlelight</td></tr>
+    <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Friday, December 25</th></tr>
+    <tr style="background-color: rgb(255 255 255);"><td><a href="#st-alphonsus-liguori-catholic-church">St. Alphonsus Liguori</a></td><td>10:30 a.m.</td><td>Mass</td></tr>
+  </tbody>
+</table>
 
 ### Salem Methodist Church
 
@@ -143,15 +150,22 @@ The church’s Stephen Ministry hosts The Longest Night in the chapel, with pray
 
 Three churches in southern Whitestown also offer Christmas worship services near Zionsville.
 
-| Date | Church | Time | Service |
-| --- | --- | --- | --- |
-| Sun, Dec. 13 | [New Hope Christian](#new-hope-christian-church) | 5 p.m. | Christmas worship |
-| Sun, Dec. 20 | [New Hope Christian](#new-hope-christian-church) | 5 p.m. | Special Christmas worship |
-| Tue, Dec. 22 | [Traders Point Christian – Northwest](#traders-point-christian-church--northwest-campus) | 6 p.m. | Christmas worship |
-| Wed, Dec. 23 | [Traders Point Christian – Northwest](#traders-point-christian-church--northwest-campus) | 4 and 6 p.m. | Christmas worship |
-| Thu, Dec. 24 | [Traders Point Christian – Northwest](#traders-point-christian-church--northwest-campus) | Noon, 2, 4 and 6 p.m. | Christmas Eve worship |
-| Thu, Dec. 24 | [New Hope Christian](#new-hope-christian-church) | 2, 3:30, 5, 6:30 and 11 p.m. | Christmas Eve candlelight services |
-| Thu, Dec. 24 | [Eagle Church](#eagle-church) | 7–8 p.m. | Christmas Eve candlelight service |
+<table>
+  <tbody>
+    <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Sunday, December 13</th></tr>
+    <tr style="background-color: rgb(255 255 255);"><td><a href="#new-hope-christian-church">New Hope Christian</a></td><td>5 p.m.</td><td>Christmas worship</td></tr>
+    <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Sunday, December 20</th></tr>
+    <tr style="background-color: rgb(255 255 255);"><td><a href="#new-hope-christian-church">New Hope Christian</a></td><td>5 p.m.</td><td>Special Christmas worship</td></tr>
+    <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Tuesday, December 22</th></tr>
+    <tr style="background-color: rgb(255 255 255);"><td><a href="#traders-point-christian-church--northwest-campus">Traders Point Christian – Northwest</a></td><td>6 p.m.</td><td>Christmas worship</td></tr>
+    <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Wednesday, December 23</th></tr>
+    <tr style="background-color: rgb(255 255 255);"><td><a href="#traders-point-christian-church--northwest-campus">Traders Point Christian – Northwest</a></td><td>4 and 6 p.m.</td><td>Christmas worship</td></tr>
+    <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Thursday, December 24</th></tr>
+    <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#traders-point-christian-church--northwest-campus">Traders Point Christian – Northwest</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">Noon, 2, 4 and 6 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Worship service</td></tr>
+    <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#new-hope-christian-church">New Hope Christian</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">2, 3:30, 5, 6:30 and 11 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Candlelight services</td></tr>
+    <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#eagle-church">Eagle Church</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">7–8 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Candlelight service</td></tr>
+  </tbody>
+</table>
 
 ### Eagle Church
 
