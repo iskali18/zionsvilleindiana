@@ -1,16 +1,17 @@
 ---
-title: Things to Do in Zionsville, Indiana in Winter
+title: Things to Do in Zionsville in Winter
 metaTitle: "Winter Things to Do in Zionsville, IN | Events, Parks & Dining"
 metaDescription: "Plan a winter visit to Zionsville, Indiana, with boutique shopping on brick-paved Main Street, local restaurants and cafés, and Christmas events."
 category: discovery
-hero_image: /images/things-to-do-hero.jpg
+hero_image: /images/things-to-do-zionsville-winter-cardinal.webp
 hero_credit: "© ZionsvilleIndiana.com"
+hero_position: "center 45%"
 ctas:
   - label: View upcoming events
     href: /events
   - label: Explore Zionsville coffee shops
     href: /articles/coffee-shops
-lastUpdated: "2026-12-02"
+lastUpdated: "2026-12-03"
 faqs:
   - q: "What is there to do in Zionsville, Indiana in winter?"
     a: "Zionsville offers boutique and specialty shopping on brick-paved Main Street, antiques at Brown’s Antiques, local history at the SullivanMunce Cultural Center, hands-on workshops, concerts at the STAR Bank Performing Arts Center and St. Francis In-The-Fields, winter walks on the Big-4 Rail Trail, and seasonal events such as Christmas in the Village and Winterfest."

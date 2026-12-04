@@ -14,7 +14,7 @@ hero_position: "center 70%"
 photoCredit: "© ZionsvilleIndiana.com"
 featured: true
 tags: [holiday, family, shopping, concerts]
-lastUpdated: "2026-12-02"
+lastUpdated: "2026-12-03"
 faqs:
   - q: "When do Christmas events start in Zionsville in 2026?"
     a: "Christmas in Zionsville runs from Saturday, November 28 through Christmas Eve."
@@ -306,7 +306,7 @@ Register through [Zionsville Parks & Recreation](https://zionsvillein.myrec.com/
 
 ## Church Christmas Events
 
-Several Zionsville churches host Christmas programs open to visitors beyond their own congregations. Christmas Eve and Christmas Day service times are tracked separately.
+Several Zionsville churches host Christmas programs open to visitors beyond their own congregations. Christmas Eve and Christmas Day service times are listed in our [Christmas church services guide](/events/christmas-church-services).
 
 ### Women’s Christmas Tea
 
