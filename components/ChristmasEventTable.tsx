@@ -66,7 +66,7 @@ export default function ChristmasEventTable() {
           />
         ))}
         <Toggle
-          label="Free admission available"
+          label="Free events and activities"
           active={freeOnly}
           onClick={() => setFreeOnly((v) => !v)}
           accent="amber"

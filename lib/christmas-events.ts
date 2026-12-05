@@ -33,6 +33,9 @@ export interface ChristmasEvent {
   /** Continuous run. Rendered as one row spanning the range. */
   start?: string
   end?: string
+  /** Replaces the run's date label in the table, e.g. 'Beginning Dec. 1' when
+   *  the end date is unconfirmed. `end` still decides when the row drops off. */
+  dateLabel?: string
   types: EventType[]
   admission: Admission
   /** Clock time or note shown beside the name. Omit when unpublished. */
@@ -80,14 +83,15 @@ export const EVENTS: ChristmasEvent[] = [
     summary: 'Photos with Santa and Mrs. Claus at the Santa House',
   },
   {
-    name: 'Zionsville Community High School Band Holiday Concert',
-    anchor: 'zchs-holiday-concerts',
-    dates: ['2026-12-03'],
-    types: ['Concerts & Performances'],
-    admission: 'unknown',
-    time: '7:00 p.m.',
-    venue: 'STAR Bank Performing Arts Center',
-    summary: 'Holiday music performed by the ZCHS bands',
+    name: 'Letters to Santa in Zionsville',
+    anchor: 'letters-to-santa-in-zionsville',
+    start: '2026-12-01',
+    end: '2026-12-15',
+    dateLabel: 'Beginning Dec. 1',
+    types: ['Family'],
+    admission: 'free',
+    venue: 'CENTURY 21 Scheetz',
+    summary: 'Santa mailbox where children drop off Christmas letters and receive personalized replies',
   },
   {
     name: 'Jingle in the Park',
@@ -429,7 +433,7 @@ export function buildRows(events: ChristmasEvent[] = EVENTS): DateRow[] {
         byDay.get(d)!.push(e)
       }
     } else if (e.start && e.end && isUpcoming(e)) {
-      runs.push({ key: e.start, label: formatRange(e.start, e.end), events: [e] })
+      runs.push({ key: e.start, label: e.dateLabel ?? formatRange(e.start, e.end), events: [e] })
     }
   }
 
@@ -478,7 +482,7 @@ export function buildFilteredRows(events: ChristmasEvent[]): DateRow[] {
     } else if (dates.length === 1) {
       rows.push({ key: dates[0], label: formatDay(dates[0]), events: [e] })
     } else if (e.start && e.end && isUpcoming(e)) {
-      rows.push({ key: e.start, label: formatRange(e.start, e.end), events: [e] })
+      rows.push({ key: e.start, label: e.dateLabel ?? formatRange(e.start, e.end), events: [e] })
     }
   }
   // merge single-date rows that fall on the same day

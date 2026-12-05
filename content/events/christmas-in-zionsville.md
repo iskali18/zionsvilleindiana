@@ -14,7 +14,7 @@ hero_position: "center 70%"
 photoCredit: "© ZionsvilleIndiana.com"
 featured: true
 tags: [holiday, family, shopping, concerts]
-lastUpdated: "2026-12-03"
+lastUpdated: "2026-12-04"
 faqs:
   - q: "When do Christmas events start in Zionsville in 2026?"
     a: "Christmas in Zionsville runs from Saturday, November 28 through Christmas Eve."
@@ -38,9 +38,11 @@ Christmas in Zionsville runs from late November through Christmas Eve. The seaso
 
 ## Quick Facts
 
-- **Santa is at the Santa House on six dates**, all Saturdays and Sundays, 11:00 a.m.–3:00 p.m.
-- **Zionsville Community High School presents band and choral holiday concerts** at the STAR Bank Performing Arts Center in early December.
+- **Santa visits the Santa House** on December 5–6, 12–13 and 19–20, from 11:00 a.m. to 3:00 p.m.
+- **Children can drop off letters to Santa** at the Santa mailbox inside the CENTURY 21 Scheetz office and receive personalized replies by mail.
+- **Ladies’ Night and Christmas Crawl** feature evening shopping, dining and seasonal specials in downtown Zionsville on December 10 and 17, respectively.
 - **Three Nutcracker productions play the STAR Bank PAC** on consecutive December weekends.
+- **Santa rides through Zionsville neighborhoods on a fire truck** each evening from December 10 through Christmas Eve.
 
 </div>
 
@@ -164,9 +166,8 @@ See the [Teeny Tiny Art Market guide](/events/teeny-tiny-art-market).
 
 **STAR Bank Performing Arts Center, 1000 Mulberry St.**
 
-Zionsville Community High School’s performing arts groups have two holiday concerts scheduled:
+Zionsville Community High School’s choral groups have a holiday concert scheduled:
 
-- **Band Holiday Concert · Thursday, December 3 · 7:00 p.m.**
 - **Choral Holiday Concert · Tuesday, December 8 · 7:00 p.m.**
 
 Tickets and details are on the [STAR Bank PAC calendar](https://zionsvillepac.ludus.com/index.php?sections=events).
@@ -211,6 +212,16 @@ See [The Nutcracker guide](/events/the-nutcracker).
 ## More Christmas Events Around Zionsville
 
 Christmas events elsewhere in Zionsville include those hosted by local businesses, nonprofits and attractions outside the downtown program.
+
+### Letters to Santa in Zionsville
+
+**Beginning Tuesday, December 1, 2026 · CENTURY 21 Scheetz, [135 E. Sycamore St.](https://maps.app.goo.gl/f3tziPAxRXKH1tve8) · Free**
+
+Children can drop off their Christmas letters at the Santa mailbox at CENTURY 21 Scheetz in downtown Zionsville and receive personalized replies from Santa. Each letter must have the child’s name and return mailing address.
+
+See the [Letters to Santa in Zionsville guide](/events/letters-to-santa).
+
+[↑ Back to schedule](#schedule)
 
 ### Jingle in the Park
 

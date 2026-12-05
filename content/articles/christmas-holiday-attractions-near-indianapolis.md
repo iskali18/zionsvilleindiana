@@ -8,7 +8,7 @@ hubOrder: 8
 draft: false
 hero_image: /images/articles/christmas-events-indianapolis-newfields-winterlights.webp
 hero_position: "center 35%"
-lastUpdated: "2026-12-02"
+lastUpdated: "2026-12-04"
 ctas:
   - label: See Christmas events in Zionsville
     href: /events/christmas-in-zionsville
@@ -29,7 +29,9 @@ faqs:
     a: "Zionsville’s holiday season includes Christmas in the Village events downtown, Santa House visits, shopping nights, concerts, three Nutcracker productions, and church events. Those events are covered in the Christmas in Zionsville guide."
 ---
 
-The Christmas season near Zionsville and Indianapolis brings festive light displays, drive-through shows, holiday markets, Christmas events at local farms, live performances, and Santa mailboxes. This guide highlights 25 attractions throughout the Indianapolis area. For Zionsville’s local holiday celebrations, including Santa House visits, the Holiday Home Tour, and other events, see our [Christmas in Zionsville guide](/events/christmas-in-zionsville).
+The Christmas season near Zionsville and Indianapolis features festive light displays, drive-through shows, holiday markets, Christmas events at local farms, and live performances. This guide highlights 25 attractions throughout the Indianapolis area. For Santa House visits, the Holiday Home Tour, and other local holiday celebrations, see our [Christmas in Zionsville guide](/events/christmas-in-zionsville).
+
+Children can also mail letters to Santa and receive personalized replies. [See Santa mailbox locations in Zionsville and nearby communities](#letters-to-santa).
 
 Schedules and activities may change, especially due to weather, so check each destination’s website or social media for updates before visiting.
 
@@ -236,6 +238,42 @@ Families can meet Santa on Saturday, December 5, from 10 a.m. to 1 p.m., with fr
 
 [↑ Back to the list](#christmas-events-at-a-glance)
 
+## Mail a Letter to Santa {#letters-to-santa}
+
+- **Locations:** Multiple locations
+- **Dates:** Mon, Nov. 23 – Tue, Dec. 15 · Varies by location
+
+<figure class="my-8">
+  <img src="/images/articles/christmas-attractions-indianapolis-letters-to-santa.webp" alt="Red metal mailbox with white lettering reading “Letters to Santa” and “Merry Christmas” and a red-and-white striped flag raised against a snowy evergreen background." class="w-full h-auto rounded" />
+  <figcaption class="text-sm text-stone-600 italic mt-2">
+    Local parks and town centers host Santa mailboxes during the holiday season, allowing children to drop off letters and receive replies by mail.
+  </figcaption>
+</figure>
+
+Children can drop off letters to Santa in downtown Zionsville and at several locations throughout the Indianapolis area. Personalized replies from Santa are available at participating locations. The activity is free, with drop-off dates and return mailing instructions varying by location.
+
+**2026 Santa Mailbox Locations**
+
+- **Zionsville (Tue, Dec. 1 – TBD):** CENTURY 21 Scheetz, 135 E. Sycamore St. **For a reply:** Provide a return address with the letter.
+- **Brownsburg (Mon, Nov. 23 – Sun, Dec. 13):** Town Hall, 61 N. Green St. **For a reply:** Write your child’s name and mailing address on the letter. No stamp required.
+- **Fishers (Wed, Nov. 25 – Fri, Dec. 11):** Municipal Center, 1 Municipal Dr., and The 106 Plaza, 8100 E. 106th St. **For a reply:** Write your child’s mailing address on the letter.
+- **Shelbyville (Fri, Dec. 4 – Tue, Dec. 15):** Santa’s Headquarters on Public Square. **For a reply:** Write your child’s mailing address on the letter. Drop off by Sun, Dec. 13 to meet both published reply deadlines.
+- **Westfield (Fri, Nov. 27 – Sun, Dec. 13):** Grand Junction Plaza, 225 S. Union St.; Fire Station 81, 17001 Ditch Rd.; and Westfield Washington Township, 17400 Westfield Blvd. **For a reply:** Enclose a separate stamped envelope addressed to your child.
+- **Whitestown (Fri, Nov. 27 – Mon, Dec. 14):** Whitestown residents only. Municipal Complex, 6210 Veterans Dr., and Santa’s Workshop at Main Street Park, 4286 S. Main St. **For a reply:** Enclose a separate stamped envelope addressed to your child.
+
+<div class="aspect-[4/3] sm:aspect-[16/10] rounded-lg overflow-hidden border border-stone-200 bg-stone-100 my-6">
+  <iframe
+    src="https://www.google.com/maps/d/embed?mid=1fgqmRHnMbUImYXQJ2ixat2nc8q6yXMo&ehbc=2E312F"
+    title="Map of Santa mailbox locations near Zionsville and Indianapolis"
+    loading="lazy"
+    class="w-full h-full"
+  ></iframe>
+</div>
+
+**Official information:** [Zionsville](https://www.facebook.com/share/r/1N4zTy5dfN/) · [Brownsburg](https://brownsburgparks.com/889/Santas-Mailbox) · [Fishers](https://fishersparks.com/winter-activities-events/santas-mailbox/) · [Shelbyville](https://shelbyville.in.gov/224/Santa-Letters) · [Westfield](https://www.westfieldin.gov/387/Westfield-in-Lights) · [Whitestown](https://whitestown.in.gov/community/holiday-events/)
+
+[↑ Back to the list](#christmas-events-at-a-glance)
+
 ## Christmas at Local Farms {#christmas-on-the-farm}
 
 ### Christmas Experience at Dull’s Tree Farm {#dulls-tree-farm}
@@ -414,40 +452,5 @@ Beef & Boards Dinner Theatre on the northwest side of Indianapolis presents two 
 Both productions include a buffet lunch or dinner before the show, with guests seated at tables facing the stage. The buffet opens two hours before each performance and closes 30 minutes before showtime. Advance tickets are required.
 
 [Visit the Beef & Boards website →](https://beefandboards.com/)
-
-[↑ Back to the list](#christmas-events-at-a-glance)
-
-## Mail a Letter to Santa {#letters-to-santa}
-
-- **Locations:** Multiple locations
-- **Dates:** Mon, Nov. 23 – Tue, Dec. 15 · Varies by location
-
-<figure class="my-8">
-  <img src="/images/articles/christmas-attractions-indianapolis-letters-to-santa.webp" alt="Red metal mailbox with white lettering reading “Letters to Santa” and “Merry Christmas” and a red-and-white striped flag raised against a snowy evergreen background." class="w-full h-auto rounded" />
-  <figcaption class="text-sm text-stone-600 italic mt-2">
-    Local parks and town centers host Santa mailboxes during the holiday season, allowing children to drop off letters and receive replies by mail.
-  </figcaption>
-</figure>
-
-Several Indianapolis-area communities offer special mailboxes where children can drop off letters to Santa. Families can write their letters at home and deliver them to a participating location. Children can also receive personalized replies from Santa by mail, provided they follow the instructions for their chosen location. The activity is free, with different drop-off dates and mailing requirements in each community.
-
-**2026 Santa Mailbox Locations**
-
-- **Westfield (Fri, Nov. 27 – Sun, Dec. 13):** Grand Junction Plaza, 225 S. Union St.; Fire Station 81, 17001 Ditch Rd.; and Westfield Washington Township, 17400 Westfield Blvd. **For a reply:** Enclose a separate stamped envelope addressed to your child.
-- **Brownsburg (Mon, Nov. 23 – Sun, Dec. 13):** Town Hall, 61 N. Green St. **For a reply:** Write your child’s name and mailing address on the letter. No stamp required.
-- **Fishers (Wed, Nov. 25 – Fri, Dec. 11):** Municipal Center, 1 Municipal Dr., and The 106 Plaza, 8100 E. 106th St. **For a reply:** Write your child’s mailing address on the letter.
-- **Shelbyville (Fri, Dec. 4 – Tue, Dec. 15):** Santa’s Headquarters on Public Square. **For a reply:** Write your child’s mailing address on the letter. Drop off by Sun, Dec. 13 to meet both published reply deadlines.
-- **Whitestown (Fri, Nov. 27 – Mon, Dec. 14):** Whitestown residents only. Municipal Complex, 6210 Veterans Dr., and Santa’s Workshop at Main Street Park, 4286 S. Main St. **For a reply:** Enclose a separate stamped envelope addressed to your child.
-
-<div class="aspect-[4/3] sm:aspect-[16/10] rounded-lg overflow-hidden border border-stone-200 bg-stone-100 my-6">
-  <iframe
-    src="https://www.google.com/maps/d/embed?mid=1fgqmRHnMbUImYXQJ2ixat2nc8q6yXMo&ehbc=2E312F"
-    title="Map of Santa mailbox locations near Zionsville and Indianapolis"
-    loading="lazy"
-    class="w-full h-full"
-  ></iframe>
-</div>
-
-**Official information:** [Westfield](https://www.westfieldin.gov/387/Westfield-in-Lights) · [Brownsburg](https://brownsburgparks.com/889/Santas-Mailbox) · [Fishers](https://fishersparks.com/winter-activities-events/santas-mailbox/) · [Shelbyville](https://shelbyville.in.gov/224/Santa-Letters) · [Whitestown](https://whitestown.in.gov/community/holiday-events/)
 
 [↑ Back to the list](#christmas-events-at-a-glance)

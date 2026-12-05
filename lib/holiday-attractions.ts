@@ -108,7 +108,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
     name: "Christmas Nights of Lights at the Indiana State Fairgrounds",
     anchor: "christmas-nights-of-lights",
     city: "Indianapolis",
-    highlights: "2-mile drive-through route with lights synchronized to music",
+    highlights: "2-mile drive-through light show synchronized to music broadcast on your car radio",
     types: ["Lights & Displays", "Drive-Through Lights"],
     free: false,
   },
