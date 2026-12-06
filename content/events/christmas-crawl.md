@@ -16,7 +16,7 @@ hero_position: "center 35%"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
 featured: true
 tags: [holiday, shopping]
-lastUpdated: "2026-11-29"
+lastUpdated: "2026-12-06"
 ---
 
 The annual Christmas Crawl is an evening of holiday shopping and dining in Downtown Zionsville. Part of Christmas in the Village, the event is open to adults ages 21 and older.
@@ -48,9 +48,9 @@ The 2026 Christmas Crawl features 24 participating locations, including boutique
 The ugly Christmas sweater contest will take place at participating businesses. Downtown Zionsville is part of a designated outdoor refreshment area (DORA), where adults 21 and older may carry alcoholic beverages purchased from participating businesses. See the [Downtown DORA guide](/articles/dora).
 
 <figure class="my-8">
-  <img src="/images/events/christmas-crawl-zionsville-happy-holidays-cobblestone.webp" alt="Cobblestone restaurant with holiday lights and a painted Happy Holidays window display on Main Street in downtown Zionsville, Indiana." class="rounded-lg shadow-sm w-full h-auto" />
+  <img src="/images/events/christmas-crawl-main-street-zionsville-christmas.webp" alt="Brick-paved Main Street in downtown Zionsville at dusk, with illuminated storefronts, Christmas decorations, and lights reflecting off the wet pavement." class="rounded-lg shadow-sm w-full h-auto" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Visitors enjoy a stroll along Zionsville’s festively decorated Main Street following the 2026 Holiday Parade and Tree Lighting. © ZionsvilleIndiana.com
+    Christmas lights illuminate Main Street in downtown Zionsville, where the annual Christmas Crawl takes place. © ZionsvilleIndiana.com
   </figcaption>
 </figure>
 

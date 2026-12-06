@@ -205,10 +205,10 @@ export default function DowntownPage() {
         {/* Hero */}
         <div className="relative h-72 sm:h-96 bg-stone-900 overflow-hidden">
           <Image
-            src="/images/downtown/zionsville-indiana-main-street.webp"
+            src="/images/downtown/downtown-zionsville-main-street-sidewalk-christmas.webp"
             alt="Main Street in downtown Zionsville, Indiana"
             fill
-            className="object-cover object-[center_55%] opacity-90"
+            className="object-cover object-[center_65%] opacity-90"
             priority
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
@@ -252,7 +252,7 @@ export default function DowntownPage() {
                 className="group block bg-white border border-stone-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md hover:border-brick-300 transition-all"
               >
                 <div className="relative aspect-[3/2] bg-stone-200">
-                  <Image src="/images/downtown/zionsville-downtown-shopping.jpg" alt="Downtown Zionsville shops on Main Street" fill className="object-cover object-top" sizes="(max-width: 640px) 100vw, 436px" />
+                  <Image src="/images/events/ladies-night-zionsville-duo-boutique-parade-night.webp" alt="Downtown Zionsville shops on Main Street" fill className="object-cover object-top" sizes="(max-width: 640px) 100vw, 436px" />
                 </div>
                 <div className="p-5">
                   <h3 className="font-display text-xl text-stone-900 group-hover:text-brick-600 transition-colors mb-2">Shopping</h3>
@@ -416,7 +416,7 @@ export default function DowntownPage() {
                 Street parking is available along Main Street and nearby side streets, but it can fill quickly during busy weekends and major events. Public lots around the Village give visitors additional parking within walking distance of downtown shops and restaurants.
               </p>
               <p className="text-stone-600 leading-relaxed">
-                The largest public parking lot is located at the northwest corner of Main Street and Sycamore Road, with access from both Main Street and First Street. A second lot is located at the southwest corner of Main Street and Pine Street.
+                The largest public parking lot is located at the northwest corner of Main Street and Sycamore Street, with access from both Main Street and First Street. A second lot is located at the southwest corner of Main Street and Pine Street.
               </p>
               <p className="text-stone-600 leading-relaxed">
                 Additional parking is available on nearby side streets and in public lots throughout the Village, including Lions Park, within a short walk of downtown.

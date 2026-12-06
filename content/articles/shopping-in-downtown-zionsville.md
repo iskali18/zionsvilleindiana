@@ -7,7 +7,7 @@ hubOrder: 30
 draft: false
 hero_image: /images/articles/shopping-hero.webp
 hero_position: "center 65%"
-lastUpdated: "2026-06-16"
+lastUpdated: "2026-12-06"
 faqs:
   - q: "Are downtown Zionsville shops open on Sundays?"
     a: "Some downtown shops are open on Sundays, but many independent boutiques are closed on Sundays and Mondays. Check individual business hours or Google listings before making a special trip."
@@ -16,7 +16,7 @@ faqs:
   - q: "Can I carry a drink while shopping in downtown Zionsville?"
     a: "Downtown Zionsville is part of a Designated Outdoor Refreshment Area (DORA), so adults 21+ may carry an alcoholic beverage purchased from a participating restaurant within the district. Individual shops decide whether DORA beverages are allowed inside — look for the official window decal before entering with a drink. See our [DORA guide](/articles/dora) for hours, rules, and participating businesses."
   - q: "Where is the best place to park for shopping on Main Street?"
-    a: "Free street parking is available on Main Street and surrounding side streets. Public lots are located near the corner of Main and Sycamore streets and near Main and Pine streets. See the downtown Zionsville parking guide for details."
+    a: "Free street parking is available on Main Street and surrounding side streets. Public lots are located near the corner of Main and Sycamore streets and near Main and Pine streets. See the [downtown Zionsville parking guide](/downtown#parking) for details."
 ---
 
 Shopping in downtown Zionsville is concentrated in the Village, where brick-paved streets, small storefronts, and locally owned shops give the district its walkable feel. Most shops are on or near Main Street, Cedar Street, Pine Street, Poplar Street, and First Street, with antiques and a few specialty stops a little farther from the main shopping blocks.
@@ -39,9 +39,9 @@ This guide groups downtown Zionsville shops by category, including boutiques, ho
 ---
 
 <figure>
-  <img src="/images/articles/shopping-downtown-zionsville-duo-boutique.webp" alt="A front window display at Duo Boutique in downtown Zionsville showing mannequins and a clothing rack with patterned women's sundresses." class="rounded-lg shadow-sm" />
+  <img src="/images/events/southern-fancy-zionsville.webp" alt="Southern Fancy Boutique window display in downtown Zionsville featuring women’s clothing, evergreen garland, blue and white ornaments, and an illuminated Christmas tree." class="rounded-lg shadow-sm" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Duo Boutique’s front window gives shoppers a look at the colorful dresses and seasonal clothing inside.<br />
+    Southern Fancy Boutique on Main Street showcases winter fashions and festive window decorations during the Christmas shopping season in Zionsville.<br />
     <span class="not-italic">© ZionsvilleIndiana.com.</span>
   </figcaption>
 </figure>
@@ -117,7 +117,7 @@ Downtown gift and home shops cover flowers, furniture, lighting, décor, paper g
 - Fivethirty Home carries hand-painted furniture, home décor, curated gifts, Indiana items, and furniture-paint supplies, with workshops for refinishing projects.
 
 ### From Bud to Blooms
-- **Address:** 275 S Main St, Zionsville, IN 46077
+- **Address:** 275 S. Main St
 - **Phone:** (317) 979-8776
 - **Website:** [frombudtoblooms.com](https://www.frombudtoblooms.com/)
 - From Bud to Blooms is a flower shop on South Main Street offering floral arrangements and consultations for gifts, events, and special occasions.

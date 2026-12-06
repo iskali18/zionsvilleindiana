@@ -16,7 +16,7 @@ hero_position: "center 45%"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
 featured: true
 tags: [holiday, shopping]
-lastUpdated: "2026-11-29"
+lastUpdated: "2026-12-06"
 ---
 
 Ladies’ Night returns to Downtown Zionsville this December for an evening of holiday shopping, dining, and seasonal specials at local businesses. The annual event is part of Christmas in the Village.
@@ -92,9 +92,9 @@ The Zionsville Chamber of Commerce has announced the following participating loc
 </div>
 
 <figure class="my-8">
-  <img src="/images/events/ladies-night-zionsville-duo-boutique-parade-night.webp" alt="Duo Boutique’s Christmas window display featuring holiday fashions, colorful painted Christmas trees and decorative stars in downtown Zionsville." class="rounded-lg shadow-sm w-full h-auto" />
+  <img src="/images/events/southern-fancy-zionsville.webp" alt="Southern Fancy Boutique window display in downtown Zionsville featuring women’s clothing, evergreen garland, blue and white ornaments, and an illuminated Christmas tree." class="rounded-lg shadow-sm w-full h-auto" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Duo Boutique showcases holiday fashions in its Christmas window display on Main Street. © ZionsvilleIndiana.com
+    Southern Fancy Boutique on Main Street showcases winter fashions and festive window decorations during the Christmas shopping season in Zionsville. © ZionsvilleIndiana.com
   </figcaption>
 </figure>
 
