@@ -1,10 +1,11 @@
 ---
 title: "Mulberry Fields Park"
-metaTitle: "Mulberry Fields Park Zionsville: Splash Pad & Trails"
-metaDescription: "Mulberry Fields Park in Zionsville: splash pad hours, pickleball court rules, shelter rentals, sledding hill, trails, amenities, and parking info."
+metaTitle: "Mulberry Fields Park in Zionsville | Visitor Guide"
+metaDescription: "Explore Mulberry Fields Park in Zionsville, Indiana. Find information on park amenities, playgrounds, splash pad, pickleball courts, trails, picnic shelters, and parking."
 hubOrder: 130
-hero_image: /images/parks/mulberry-fields-park.webp
+hero_image: /images/parks/mulberry-fields-view-from-hill.webp
 hero_credit: "© ZionsvilleIndiana.com"
+hero_position: "center 40%"
 park:
   name: "Mulberry Fields Park"
   alternateName: "Mulberry Park"
@@ -24,16 +25,16 @@ park:
     - "Sledding Hill"
     - "Restrooms"
   freeToEnter: true
-lastUpdated: "2026-06-26"
+lastUpdated: "2026-12-06"
 faqs:
-  - q: "What are the splash pad hours at Mulberry Fields?"
-    a: "The splash pad typically runs from Memorial Day weekend through Labor Day. The park is open dawn to dusk. For questions, contact the Zionsville Parks Department at 317-733-2273."
+  - q: "When is the splash pad at Mulberry Fields open?"
+    a: "The splash pad typically operates from Memorial Day weekend through Labor Day. For questions about operating hours, contact the Zionsville Parks Department at 317-733-2273."
   - q: "How do I arrange a Mulberry Fields shelter rental for an event?"
-    a: "Shelter rentals are booked through the Mulberry Fields reservation page. The park has four shelters, and fees depend on residency status, date, and whether you're booking a half-day or full-day slot."
+    a: "The park has four picnic shelters available for half-day or full-day rentals. Fees vary by residency status, day of the week, and rental duration. Reservations can be made through the Mulberry Fields reservation page."
   - q: "Is Mulberry Fields connected to the Rail Trail?"
     a: "Not directly from within the park grounds. Accessing the Rail Trail requires exiting the park and crossing Whitestown Road. However, because it sits just across the street, the park remains a convenient stop for trail users to take a break, use the restrooms, or access the playground."
   - q: "Are the pickleball courts reservable?"
-    a: "The four pickleball courts are open to the public daily until 11:00 PM. Private individuals cannot reserve a court and must use the shared paddle system at the gate. Only registered businesses, nonprofits, and leagues can formalize reservations through the town."
+    a: "The four pickleball courts are open to the public daily until 11:00 p.m. Reservations are limited to organized groups, businesses, and nonprofits. Individual players use the paddle lineup system at the courts."
   - q: "Is there a sledding hill at Mulberry Fields?"
     a: "Yes. The large hill at the west end of the park is open for sledding whenever snow conditions allow. No registration or fee is required."
 ---
@@ -41,7 +42,7 @@ faqs:
 ## At-a-Glance
 
 - **Address:** 9645 Whitestown Road, Zionsville, IN 46077
-- **Hours:** Open daily from dawn to dusk (pickleball courts open until 11:00 PM)
+- **Hours:** Open daily from dawn to 11:00 p.m.
 - **Admission:** Free
 - **Top Amenities:** Playground & Splash Pad, 4 Pickleball Courts, Paved Trails, Basketball Court, Skate Park, Sledding Hill, Maplelawn Farmstead
 - **Current Status:** [Check Zionsville Parks & Rec for Closures & Alerts](https://www.zionsville-in.gov/)
@@ -56,9 +57,9 @@ faqs:
   </figcaption>
 </figure>
 
-Mulberry Fields Park is a 38-acre community park located at Ford Road and Whitestown Road. It's a central gathering place in Zionsville, featuring sports fields, paved paths, a splash pad, pickleball courts, a skate park, a playground, and a large hill. It's also a good anchor for a longer outing — [**Things to Do in Zionsville**](/things-to-do) are within easy reach from here.
+Mulberry Fields Park is a 38-acre community park located at Ford Road and Whitestown Road. The park provides space for outdoor recreation, sports, and community gatherings. Visitors can explore other nearby [things to do in Zionsville](/things-to-do).
 
-The park is also home to Maplelawn Farmstead, which preserves a piece of local agricultural history on the northwestern edge of the grounds. During the warmer months, the splash pad, playground, and picnic shelters are the center of activity. In the winter, the hill becomes the main sledding spot in town.
+The park is home to Maplelawn Farmstead, a historic property on the northwestern edge of the grounds. During the warmer months, the splash pad, playground, and picnic shelters are the center of activity. In the winter, the hill becomes the main sledding spot in town.
 
 <div class="jump-pills">
   <a href="#getting-there">Getting There</a>
@@ -80,9 +81,7 @@ The park is also home to Maplelawn Farmstead, which preserves a piece of local a
 
 ## Getting There
 
-**Address:** 9645 Whitestown Road, Zionsville, IN 46077
-
-The main entrance leads into a large parking lot within a short walk of the playground, splash pad, shelters, and sports fields. Public restrooms are available near the splash pad area. The Town of Zionsville also opened the concession stand restrooms to the public in March 2026, making facilities easier to access during busy weekends and sports events.
+The main entrance leads into a large parking lot within a short walk of the playground, splash pad, shelters, and sports fields.
 
 ## Restrooms, Water & Park Services
 
@@ -94,7 +93,7 @@ The main entrance leads into a large parking lot within a short walk of the play
   </figcaption>
 </figure>
 
-The recently opened concession stand is located beside Shelter A, the picnic shelter closest to the main park entrance. It has public restrooms and a cash-only ($1 and $5 bills) vending machine with drink selections such as bottled water, soda, and energy drinks. A second seasonal restroom is in the building next to the splash pad and playground, which also houses Shelter D.
+The concession building beside Shelter A, the picnic shelter closest to the main park entrance, houses year-round public restrooms. The concession stand and cash-only ($1 and $5 bills) beverage vending machine operate seasonally. Additional seasonal restrooms are located in the Shelter D building next to the splash pad and playground.
 
 Free Wi-Fi is available near the concession stand, with coverage varying by location in the park. Drinking fountains are available throughout Mulberry Fields, including near the skate park, pickleball courts, basketball court, and picnic shelters. Some fountains include a pet-height drinking bowl for dogs.
 
@@ -132,7 +131,7 @@ Pet waste stations with bags and disposal bins are placed around the park. An Au
     </div>
   </a>
 </div>
-<p class="text-xs text-stone-500 italic">Visitor services at Mulberry Fields Park include an AED in Shelter A, drinking fountains with pet-level bowls, pet waste stations, public restrooms, a concession building with a cash-only vending machine, and free community Wi-Fi near the concession stand. <span class="not-italic">© ZionsvilleIndiana.com</span></p>
+<p class="text-xs text-stone-500 italic">Visitor amenities and services at Mulberry Fields Park. <span class="not-italic">© ZionsvilleIndiana.com</span></p>
 
 ---
 
@@ -186,7 +185,7 @@ The splash pad is located right next to the playground and several picnic shelte
 
 ### Splash Pad Season
 
-The splash pad typically runs from Memorial Day weekend through Labor Day. The park is open dawn to dusk year-round.
+The splash pad typically runs from Memorial Day weekend through Labor Day.
 
 ---
 
@@ -195,7 +194,7 @@ The splash pad typically runs from Memorial Day weekend through Labor Day. The p
 <figure>
   <img src="/images/parks/zionsville-mulberry-fields-park-playground.webp" alt="The main playground structure at Mulberry Fields Park includes blue-roofed towers, slides, stairs, and nearby swings on a wood-mulch play surface." class="rounded-lg shadow-sm" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    The playground structure at Mulberry Fields Park has two blue-roofed towers, slides, stairs, with nearby swings on a wood mulch surface.
+    The main playground structure at Mulberry Fields Park features two blue-roofed towers, slides, and stairs, with swings nearby on a wood-mulch surface.
     <span class="not-italic">© ZionsvilleIndiana.com</span>
   </figcaption>
 </figure>
@@ -227,11 +226,13 @@ The largest section is the climbing area, which spans several connected pieces: 
 
 ## Trails & Big-4 Rail Trail Access
 
-<figure style="float: right; max-width: 20rem; margin: 0 0 1rem 1.5rem;">
-  <img src="/images/parks/zionsville-mulberry-fields-park-rail-trail.webp" alt="Two cyclists riding on the paved Rail Trail near the perimeter of Mulberry Fields Park in Zionsville." style="width: 100%; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1);" />
-  <figcaption style="font-size: 0.75rem; color: #78716c; font-style: italic; margin-top: 0.5rem;">
+<figure class="md:float-right md:ml-6 md:mb-4 md:w-80 mb-4">
+  <a href="/images/parks/zionsville-mulberry-fields-park-rail-trail.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image in new tab">
+    <img src="/images/parks/zionsville-mulberry-fields-park-rail-trail.webp" alt="Two cyclists riding on the paved Rail Trail near the perimeter of Mulberry Fields Park in Zionsville." class="rounded-lg shadow-sm cursor-zoom-in" />
+  </a>
+  <figcaption class="text-xs text-stone-500 italic mt-2">
     Paved trail users can transition from the Mulberry Fields loop to the main Rail Trail by crossing Whitestown Road.<br />
-    <span style="font-style: normal;">© ZionsvilleIndiana.com</span>
+    <span class="not-italic">© ZionsvilleIndiana.com</span>
   </figcaption>
 </figure>
 
@@ -253,7 +254,7 @@ While official maps note the park's proximity to the Rail Trail, there is no dir
   </figcaption>
 </figure>
 
-There are four dedicated pickleball courts at Mulberry Fields, open daily from dawn until 11:00 PM. Individual reservations are not available for private players; courts operate first-come, first-served using a paddle-lineup system at the gate. Only organized groups, businesses, and nonprofits can reserve court time through the town's [Mulberry Fields reservation page](https://zionsvillein.myrec.com/info/facilities/details.aspx?FacilityID=14709).
+There are four dedicated pickleball courts at Mulberry Fields, open daily from dawn until 11:00 p.m. Individual reservations are not available for private players; courts operate first-come, first-served using a paddle-lineup system at the gate. Only organized groups, businesses, and nonprofits can reserve court time through the town's [Mulberry Fields reservation page](https://zionsvillein.myrec.com/info/facilities/details.aspx?FacilityID=14709).
 
 To check whether any courts are reserved for a given day, the [town's reservation calendar](https://zionsvillein.myrec.com/info/calendar/) shows each court's schedule and availability. Each court has to be selected individually from the dropdown.
 
@@ -291,7 +292,7 @@ Posted rules allow skateboards and in-line skates only; bicycles, scooters, and 
   </a>
 </div>
 <br />
-<p class="text-xs text-stone-500 italic">Mulberry Fields Skate Park includes a large concrete bowl, rails, ledges, stairs, ramps, open flat space, bleachers, and a drinking fountain within the fenced skate area. <span class="not-italic">© ZionsvilleIndiana.com</span></p>
+<p class="text-xs text-stone-500 italic">The bowl and street-style skating areas at Mulberry Fields Skate Park. <span class="not-italic">© ZionsvilleIndiana.com</span></p>
 
 ---
 
@@ -305,7 +306,7 @@ Posted rules allow skateboards and in-line skates only; bicycles, scooters, and 
   </figcaption>
 </figure>
 
-Mulberry Fields has a full outdoor basketball court with two hoops and marked court lines. The paved surface provides space for shooting, one-on-one play, and full-court games. Open to the public and free to use — no registration required.
+Mulberry Fields has a full outdoor basketball court with two hoops and marked court lines. The paved surface provides space for shooting practice, one-on-one play, and full-court games. The court is open to the public and free to use, with no registration required.
 
 ---
 
@@ -325,16 +326,16 @@ There are four picnic shelters available for community use or formal rental, lab
 
 | Shelter | Tables | Electricity | Water | Grill | Nearby Features |
 |---------|--------|-------------|-------|-------|-----------------|
-| A | 4 | Yes | Yes | No | Restrooms, sports fields, concession stand |
-| B | 4 | Yes | Yes | Yes | Restrooms |
-| C | 4 | Yes | No | Yes | Restrooms, splash pad |
-| D | 4 | No | No | No | Restrooms, splash pad, playground |
+| A | 4 | Yes | Yes | No | Year-round restrooms, sports fields, seasonal concession stand |
+| B | 4 | Yes | Yes | Yes | Seasonal restrooms |
+| C | 4 | Yes | No | Yes | Seasonal restrooms, splash pad |
+| D | 4 | No | No | No | Seasonal restrooms, splash pad, playground |
 
 </div>
 
 For those who want to stay near the splash pad and playground, Shelter C and Shelter D are the closest options, with Shelter B also nearby. Shelter A is located near the athletic fields and the concession building. Refer to the [aerial park map](#park-map) to see the location of each shelter within the park.
 
-Shelters are reserved through the [Mulberry Fields reservation page](https://zionsvillein.myrec.com/info/facilities/details.aspx?FacilityID=14709). The town offers two shifts: dawn to 2:00 PM, and 3:00 PM to dusk. Fees vary by residency status and day of the week.
+Shelters can be reserved through the [Mulberry Fields reservation page](https://zionsvillein.myrec.com/info/facilities/details.aspx?FacilityID=14709). Half-day and full-day rentals are available. Half-day rental periods run from dawn to 2:00 p.m. or from 3:00 p.m. to dusk. Fees vary by residency status, day of the week, and rental duration.
 
 <div class="mt-6 mb-2 grid grid-cols-1 sm:grid-cols-3 gap-4">
   <a href="/images/parks/mulberry-fields-park-shelter-a-concession-stand.webp" target="_blank" rel="noopener" class="block">
@@ -376,7 +377,7 @@ Shelters are reserved through the [Mulberry Fields reservation page](https://zio
     </div>
   </a>
 </div>
-<p class="text-xs text-stone-500 italic">Mulberry Fields Park has four picnic shelters with covered tables, but features differ by shelter, including grills, drinking fountains, electricity, and distance to restrooms. Shelter A is next to athletic fields and the concession stand, while Shelters B, C, and D are near the playground and splash pad. <span class="not-italic">© ZionsvilleIndiana.com</span></p>
+<p class="text-xs text-stone-500 italic">The four picnic shelters at Mulberry Fields Park vary in their amenities and proximity to recreational facilities. <span class="not-italic">© ZionsvilleIndiana.com</span></p>
 
 ---
 
@@ -385,12 +386,12 @@ Shelters are reserved through the [Mulberry Fields reservation page](https://zio
 <figure>
   <img src="/images/parks/zionsville-mulberry-fields-park-sledding-hill.webp" alt="Families climbing and sledding down the snow-covered public sledding hill at Mulberry Fields Park in Zionsville during winter." class="rounded-lg shadow-sm" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    The large hill at Mulberry Fields Park provides an open view of the grounds in summer and serves as the town's primary public sledding hill during the winter.
+    Families sledding down the hill at Mulberry Fields Park after a winter snowfall.
     <span class="not-italic">© ZionsvilleIndiana.com</span>
   </figcaption>
 </figure>
 
-The large hill on the property is a defining feature of the park. In the spring and summer, it provides an open view across the fields and offers a quiet spot to sit. Once there is enough snow in the winter, it becomes the primary sledding hill for the community.
+The large hill on the property is a defining feature of the park. In the spring and summer, it provides an open view across the fields and offers a quiet spot to sit. Once there is enough snow in the winter, the hill is open for sledding.
 
 ---
 
@@ -399,12 +400,12 @@ The large hill on the property is a defining feature of the park. In the spring 
 <figure>
   <img src="/images/parks/zionsville-mulberry-fields-park-creek-prairie-grass.webp" alt="Flat limestone steps and native prairie grasses along the man-made rocky creek bed at Mulberry Fields Park." class="rounded-lg shadow-sm" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Flat limestone slabs line the man-made creek bed, where surrounding native prairie plantings work alongside the landscape to naturally filter stormwater runoff.
+    Flat limestone slabs and native prairie grasses line the man-made creek bed at Mulberry Fields Park.
     <span class="not-italic">© ZionsvilleIndiana.com</span>
   </figcaption>
 </figure>
 
-In addition to the active recreation spaces, a significant portion of Mulberry Fields Park is dedicated to native prairie and natural landscapes. Approximately 11 acres—nearly one-third of the park — are dedicated to native Indiana prairie. The natural spaces span the eastern portion of the property, the southern perimeter, and the slopes of the sledding hill, which feature a mix of native shrubs and trees.
+Approximately 11 acres — nearly one-third of Mulberry Fields Park — are dedicated to native Indiana prairie. These natural areas span the eastern portion of the property, the southern perimeter, and the slopes of the sledding hill, which feature a mix of native shrubs and trees.
 
 The park's landscape was designed by [RATIO](https://ratiodesign.com/project/mulberry-fields-park/), the Indianapolis architecture and landscape firm that led the master plan. The prairie areas were seeded using locally sourced Indiana stock chosen to restore the natural ecosystem, and even the parking lot islands feature mature prairie dropseed.
 
@@ -419,24 +420,13 @@ For more detail on the park's native landscape design, see the [Indiana Native P
 <figure>
   <img src="/images/parks/zionsville-mulberry-fields-park-maplelawn-farmstead.webp" alt="The historic white wooden barns and red roofs of Maplelawn Farmstead at Mulberry Fields Park in Zionsville." class="rounded-lg shadow-sm" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    The historic Maplelawn Farmstead occupies 3.5 acres on the northwest corner of the park, preserving a local 1930s-era agricultural homestead.
+    The historic barns of Maplelawn Farmstead at Mulberry Fields Park.
     <span class="not-italic">© ZionsvilleIndiana.com</span>
   </figcaption>
 </figure>
 
-On the northwestern corner of the park grounds sits Maplelawn Farmstead, located at 9575 Whitestown Road. This historic 3.5-acre site operates as a separate educational area within the park.
+Maplelawn Farmstead occupies a historic 3.5-acre site in the northwestern corner of Mulberry Fields Park at 9575 Whitestown Road. Established in 1835, the original farmstead is now listed on the National Register of Historic Places.
 
-The farmstead preserves and shares the history of Indiana rural life during the 1930s Great Depression era. The original homestead dates back to 1835, and the surrounding acreage was acquired by the town in 2003 to establish Mulberry Fields. Check the [Zionsville events calendar](/events) for upcoming tours, outdoor movies, and seasonal workshops.
+The farmhouse, barns, and outbuildings are preserved by a nonprofit organization dedicated to sharing the history of rural Indiana life during the Great Depression of the 1930s. The farmstead is open to the public during special events and programs and by appointment.
 
----
-
-Mulberry Fields Park remains open year-round from dawn to dusk. Individual amenities, including the splash pad and organized programs, follow separate seasonal schedules.
-
----
-
-
-## Official Resources
-
-- **Park information:** [Town of Zionsville — Mulberry Fields](https://www.zionsville-in.gov/711/Mulberry-Fields)
-- **Shelter reservations:** [Mulberry Fields reservation page](https://zionsvillein.myrec.com/info/facilities/details.aspx?FacilityID=14709)
-- **Maplelawn Farmstead:** [Maplelawn Farmstead Official Site](https://maplelawnfarmstead.org)
+[Learn more about Maplelawn Farmstead.](https://maplelawnfarmstead.org/)

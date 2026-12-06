@@ -9,7 +9,7 @@ hubOrder: 110
 draft: false
 hero_image: /images/articles/indoor-things-to-do-kids-hero.webp
 hero_position: "center 25%"
-lastUpdated: "2026-12-03"
+lastUpdated: "2026-12-06"
 ctas:
   - label: See all Zionsville events
     href: /events
@@ -418,14 +418,14 @@ Pearson Automotive Tennis Club’s youngest players start with red-ball tennis, 
 **Basketball · Ages 5–18**  
 **Location:** [4265 W. 96th St., Indianapolis, IN 46268](https://maps.app.goo.gl/PzHCmd5a4nhXeiDF8)
 
-Elevate3 Basketball’s Little Dribblers program introduces basketball fundamentals to young children, and the Kids Program provides small-group beginner training for grades 1–4. Training covers ball handling, footwork, body positioning, and shooting form through drills. The first session is free.
+Elevate3 Basketball is a family-run business that offers indoor basketball training for young athletes. Its Little Dribblers program introduces basketball fundamentals to young children, while the Kids Program provides small-group beginner training for grades 1–4. Training covers ball handling, footwork, body positioning and shooting form through drills, with an emphasis on positive reinforcement and building confidence. The first session is free.
 
 [Visit Elevate3 Basketball →](https://elevatethreebasketballtraining.com/)
 
 <figure class="my-8">
-  <img src="/images/articles/indoor-things-to-do-kids-basketball.webp" alt="Young basketball players practicing dribbling drills on an indoor gym court during a group training session." width="1800" height="1200" class="w-full h-auto rounded" />
+  <img src="/images/articles/indoor-things-to-do-tweens-teens-elevate3-basketball.webp" alt="Young players practicing dribbling drills at Elevate3 Basketball Training." width="1800" height="1200" class="w-full h-auto rounded" />
   <figcaption class="text-sm text-stone-600 italic mt-2">
-    Youth basketball classes introduce children to dribbling, footwork, and shooting fundamentals through drills and skill-building activities.
+    Young athletes work on ball-handling and dribbling skills during a session at Elevate3 Basketball Training.
   </figcaption>
 </figure>
 

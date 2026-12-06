@@ -9,7 +9,7 @@ draft: false
 hero_image: /images/articles/indoor-activities-tweens-teens-zionsville-go-kart.webp
 hero_credit: "© ZionsvilleIndiana.com"
 hero_position: "center 65%"
-lastUpdated: "2026-12-03"
+lastUpdated: "2026-12-06"
 ctas:
   - label: See all Zionsville events
     href: /events
@@ -93,7 +93,9 @@ Visitors can purchase single or multiple sessions, and reservations are recommen
 
 Fastimes has a two-level indoor go-kart track with racing options for kids, teens and adults. Junior karts are for drivers at least 8 years old and 4 feet 5 inches tall, and teen karts are for drivers at least 13 years old and 4 feet 9 inches tall. Younger children who are at least 44 inches tall can ride as a passenger in a two-seat kart with a parent.
 
-Walk-in racing is available, but Fastimes recommends checking its website or calling ahead because events can affect track availability. Drivers under 18 need a waiver signed by a parent for each visit. Helmets and neck braces are provided, closed-toe shoes are required, and racers using a Fastimes helmet need a head sock, which is sold on-site.
+Walk-in racing is available, but Fastimes recommends checking its website or calling ahead because events can affect track availability. **Drivers under 18 are not permitted to race after 6 p.m. on Saturdays.** This restriction applies to all minors, even though the Fastimes website refers to junior drivers (ages 8–12) when describing Saturday evening racing restrictions.
+
+Drivers under 18 must have a waiver signed by a parent for each visit. Helmets and neck braces are provided, and closed-toe shoes are required. Racers using a Fastimes helmet must wear a head sock, which is available for purchase on-site.
 
 **Accessibility & sensory note:** Fastimes uses gas-powered karts indoors, and some visitor reviews mention noticeable gasoline or exhaust fumes. Anyone who is sensitive to fumes should be aware of this before deciding to visit.
 
@@ -106,9 +108,11 @@ Walk-in racing is available, but Fastimes recommends checking its website or cal
 **Indoor Amusement Park · Recommended ages 3 through adult**  
 **Location:** [2415 Sagamore Pkwy. S., Ste. 1980, Lafayette, IN 47905](https://maps.app.goo.gl/zravBNbaTEvH8BVL9)
 
-Malibu Jack’s is a 135,000-square-foot indoor amusement park at Tippecanoe Mall with electric go-karts, a spinning roller coaster, bumper cars, laser tag, miniature golf, duckpin bowling, motion theater rides, and more than 100 arcade games. The park also has a restaurant and enough attractions for several hours of entertainment. Entry is free, with rides and games purchased through prepaid Play Cards or attraction packages, including unlimited-play passes. Age and height restrictions apply to certain attractions.
+Malibu Jack’s is a 135,000-square-foot indoor amusement park at Tippecanoe Mall with electric go-karts, a spinning roller coaster, bumper cars, laser tag, miniature golf, duckpin bowling, motion theater rides, and more than 100 arcade games. The park also has a restaurant and enough attractions for several hours of entertainment.
 
-**Planning note:** Some attractions, including laser tag, bumper cars, and the Dark Ride, open at 4 PM Monday through Friday.
+Entry is free, with rides and games purchased through prepaid Play Cards or attraction packages, including unlimited-play passes. Minimum height requirements range from 38 to 56 inches, depending on the attraction. Age restrictions also apply to certain rides, and guests ages 17 and younger must be accompanied by a parent or guardian age 21 or older. See the [attraction requirements](https://malibujacks.net/lafayette/attractions/) for specific restrictions.
+
+**Planning note:** Some attractions, including laser tag, bumper cars, and the Dark Ride, open at 4 p.m. Monday through Friday.
 
 [Visit Malibu Jack’s →](https://www.malibujacks.net/lafayette/home)
 
@@ -126,9 +130,30 @@ Malibu Jack’s is a 135,000-square-foot indoor amusement park at Tippecanoe Mal
 **Gaming & Active Entertainment · Recommended ages 8 through adult**  
 **Location:** [1004 E. Main St., Brownsburg, IN 46112](https://maps.app.goo.gl/Ng28BaAEqLqKH6Xy9)
 
-Press Play is an indoor gaming and entertainment center with virtual reality, Foam Wars using Nerf-style blasters, arcade games, Xbox gaming and a 3-point basketball challenge. The center welcomes all ages, and some attractions have their own participation requirements, such as a 4-foot-2-inch minimum height for Omni Arena VR.
+Press Play is an indoor gaming and entertainment center for children and adults, with virtual reality, Foam Wars using Nerf-style blasters, arcade games, Xbox gaming, a golf simulator and a 3-point basketball challenge. Some attractions have their own participation requirements, such as a 4-foot-2-inch minimum height for Omni Arena VR. The center also features lounge seating with large television screens, a café serving stadium-style food and a sports bar.
 
-Visitors can choose one-hour, two-hour, day or weekend passes that include unlimited virtual reality, Foam Wars and the 3-point basketball challenge during the pass period. Passes cost less for ages 7 and under. A waiver is required, and passes are purchased on-site.
+Visitors can choose one-hour, two-hour, day or weekend passes with unlimited virtual reality, Foam Wars and the 3-point basketball challenge during the pass period. Passes cost less for ages 7 and under. A waiver is required, and passes are purchased on-site. The King of the Green Golf Simulator is rented separately for groups of up to six players, with advance reservations recommended.
+
+[View attractions and pricing on the Press Play website.](https://pressplaylounge.com/pricing/)
+
+<div class="my-8 grid gap-6 sm:grid-cols-2">
+  <figure class="m-0">
+    <a href="/images/articles/indoor-things-to-do-tweens-teens-press-play-gaming-lounge-lounge-area-med.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image in new tab">
+      <img src="/images/articles/indoor-things-to-do-tweens-teens-press-play-gaming-lounge-lounge-area-med.webp" alt="Lounge seating area at Press Play Gaming Lounge in Brownsburg, Indiana, with couches, tables and large television screens." width="1800" height="1200" class="w-full h-auto rounded-lg shadow-sm cursor-zoom-in" />
+    </a>
+    <figcaption class="text-xs text-stone-500 italic mt-2">
+      The lounge area at Press Play Gaming Lounge in Brownsburg features spacious couches, tables and large television screens where parents can relax while their children play. Photo by © ZionsvilleIndiana.com
+    </figcaption>
+  </figure>
+  <figure class="m-0">
+    <a href="/images/articles/indoor-things-to-do-tweens-teens-press-play-gaming-lounge-arcade-med.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image in new tab">
+      <img src="/images/articles/indoor-things-to-do-tweens-teens-press-play-gaming-lounge-arcade-med.webp" alt="Arcade at Press Play Gaming Lounge in Brownsburg, Indiana, with bowling, basketball, water shooting and racing games." width="1800" height="1200" class="w-full h-auto rounded-lg shadow-sm cursor-zoom-in" />
+    </a>
+    <figcaption class="text-xs text-stone-500 italic mt-2">
+      The arcade at Press Play Gaming Lounge features a variety of games, from basketball and bowling to racing simulators and water shooting games. Photo by © ZionsvilleIndiana.com
+    </figcaption>
+  </figure>
+</div>
 
 [Visit Press Play Gaming Lounge →](http://www.pressplaylounge.com/)
 
@@ -597,11 +622,18 @@ For children and teens who want more structured training, the Junior Academy off
 **Basketball Training · Recommended ages 5–18**  
 **Location:** [4265 W. 96th St., Indianapolis, IN 46268](https://maps.app.goo.gl/PzHCmd5a4nhXeiDF8)
 
-Elevate3 Basketball offers indoor basketball training for beginners through advanced players. Programs are matched to each player’s skill level rather than age alone, and private training is available one-on-one or in small groups.
+Elevate3 Basketball is a family-run business specializing in indoor basketball training for beginners through advanced players. Programs are matched to each player’s skill level rather than age alone, and private training is available one-on-one or in small groups.
 
-Training covers ball handling, shooting, passing, finishing, footwork and game development. For players who aren’t sure where to start, the first session is free.
+Training covers ball handling, shooting, passing, finishing, footwork and game development, with an emphasis on positive reinforcement, skill development and building confidence on and off the court. For players who aren’t sure where to start, the first session is free.
 
 [Visit Elevate3 Basketball →](https://elevatethreebasketballtraining.com/)
+
+<figure class="my-8">
+  <img src="/images/articles/indoor-things-to-do-tweens-teens-elevate3-basketball.webp" alt="Young players practicing dribbling drills at Elevate3 Basketball Training." width="1800" height="1200" class="w-full h-auto rounded" />
+  <figcaption class="text-sm text-stone-600 italic mt-2">
+    Young athletes work on ball-handling and dribbling skills during a session at Elevate3 Basketball Training.
+  </figcaption>
+</figure>
 
 [↑ Back to activities](#at-a-glance)
 
