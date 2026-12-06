@@ -47,17 +47,6 @@ export interface FallActivity {
 
 export const FALL_ACTIVITIES: FallActivity[] = [
   {
-    name: 'Fall Races',
-    anchor: 'race-through-zionsville-this-fall',
-    when: 'Nov. 21\u201326',
-    sortDate: '2026-11-21',
-    endDate: '2026-11-26',
-    what: 'Two community running and walking events in November, including Thanksgiving morning',
-    types: ['Family', 'Outdoors', 'Downtown'],
-    free: false,
-    featured: 130,
-  },
-  {
     name: 'Zionsville Eagles Games',
     anchor: 'catch-a-zionsville-eagles-game',
     when: 'Throughout fall',

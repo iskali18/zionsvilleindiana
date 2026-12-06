@@ -1,14 +1,14 @@
 ---
 title: "Fall Activities in Zionsville 2026"
 metaTitle: "Fall Activities & Things to Do in Zionsville 2026"
-metaDescription: "Fall events and things to do in Zionsville, Indiana — races, nature programs, art markets, farm visits and fall walks through November."
-description: "A guide to fall in Zionsville, Indiana, covering outdoor and nature programs, community races, art events, farm visits and seasonal traditions through November 2026."
+metaDescription: "Fall events and things to do in Zionsville, Indiana — nature programs, art markets, farm visits, and fall walks through November."
+description: "A guide to fall in Zionsville, Indiana, covering outdoor and nature programs, art events, farm visits, and seasonal traditions through November 2026."
 category: "discovery"
 hubOrder: 920
 draft: false
 hero_image: /images/articles/fall-activities-zionsville.webp
 hero_position: "center 75%"
-lastUpdated: "2026-11-21"
+lastUpdated: "2026-12-06"
 ctas:
   - label: See all Zionsville events
     href: /events
@@ -16,46 +16,26 @@ ctas:
     href: /downtown
 faqs:
   - q: "What is there to do in Zionsville in the fall?"
-    a: "Fall in Zionsville includes outdoor and nature activities, community races, high school sports, art events, farm visits, and traditional fall activities through November. Scheduled events include the Zionsville Half Marathon & 5K and the Gravy Chase."
-  - q: "What fall races take place in Zionsville?"
-    a: "Two community running events take place in November: the Zionsville Half Marathon & 5K on November 21 and the Gravy Chase on Thanksgiving morning, November 26."
+    a: "Fall in Zionsville includes outdoor and nature activities, high school sports, art events, farm visits, and traditional fall activities through November."
   - q: "Where can I see fall colors in Zionsville?"
-    a: "Starkey Nature Park has wooded trails through approximately 80 acres along Eagle Creek. Overley-Worman Park adds trails, mountain biking and disc golf, and the Zionsville Rail Trail provides a longer paved route for walking, running and cycling through Zionsville."
+    a: "Starkey Nature Park has wooded trails through approximately 80 acres along Eagle Creek. Overley-Worman Park adds trails, mountain biking, and disc golf, and the Zionsville Rail Trail provides a longer paved route for walking, running, and cycling through Zionsville."
   - q: "Are there indoor fall activities in Zionsville?"
-    a: "Yes. The Teeny Tiny Art Market opens at SullivanMunce Cultural Center on November 20."
+    a: "Yes. The Teeny Tiny Art Market runs at SullivanMunce Cultural Center through December 19."
 ---
-
-Fall in Zionsville includes outdoor and nature activities, community races, high school sports, art events, farm visits, and traditional fall activities through November.
-
-This guide focuses on things to do in Zionsville throughout the fall season, including both scheduled events and activities that can be enjoyed on your own. For farm visits, see our guide to [pumpkin patches, corn mazes and orchards near Indianapolis](/articles/pumpkin-patches-corn-mazes-near-indianapolis).
 
 <div class="bg-amber-50 border-l-4 border-amber-400 rounded-r-lg px-6 py-5 my-8">
 
-**Updated November 21, 2026.**
+Zionsville’s 2026 fall event season has ended. This guide will be updated as 2027 event dates and details are announced.
 
-Most of Zionsville’s 2026 fall events have concluded. This guide will be updated with 2027 dates and activities as they become available.
+For winter events and activities, explore [Christmas in Zionsville](/events/christmas-in-zionsville) and [Things to Do in Zionsville in Winter](/things-to-do).
 
 </div>
 
+Fall in Zionsville includes outdoor and nature activities, high school sports, art events, farm visits, and traditional fall activities through November.
+
+This guide focuses on things to do in Zionsville throughout the fall season, including both scheduled events and activities that can be enjoyed on your own. For farm visits, see our guide to [pumpkin patches, corn mazes, and orchards near Indianapolis](/articles/pumpkin-patches-corn-mazes-near-indianapolis).
+
 <!-- FALL_ACTIVITIES_TABLE -->
-
-## Race Through Zionsville This Fall
-
-Two community running events take place in November, ranging from a 2.2-mile run/walk to a half marathon.
-
-### Zionsville Half Marathon & 5K
-
-The **Zionsville Half Marathon & 5K** returns **November 21**, offering both a 13.1-mile race and a 5K.
-
-[See the Zionsville Half-Marathon & 5K guide.](/events/zionsville-half-marathon)
-
-### Gravy Chase
-
-On **Thanksgiving morning, November 26**, the [Gravy Chase](/events/gravy-chase) offers 2.2-mile and 4-mile run/walk routes through [historic downtown Zionsville](/downtown).
-
-The event is the **Boys & Girls Club of Boone County’s largest annual fundraiser**, with 100% of proceeds supporting programs, camps and sports for local youth. The Zionsville Gravy Chase enters its 10th year in 2026.
-
-[↑ Back to activities](#at-a-glance)
 
 ## Catch a Zionsville Eagles Game
 
@@ -70,7 +50,7 @@ As fall moves into November, **basketball and wrestling** begin their seasons, w
 Fall is a good time to explore the farm at **Traders Point Creamery**, where visitors can see the working dairy farm and walk through the property along Eagle Creek.
 
 <figure class="md:float-right md:ml-6 md:mb-4 md:w-72 mb-4">
-  <a href="/images/articles/traders-point-creamery-zionsville-tour-map.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size flyer in new tab">
+  <a href="/images/articles/traders-point-creamery-zionsville-tour-map.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image in new tab">
     <img src="/images/articles/traders-point-creamery-zionsville-tour-map.webp" alt="Illustrated map of Traders Point Creamery showing the 1.5-mile farm walk trail, red barn, milking parlor, and pastures along Eagle Creek in Zionsville, Indiana."  class="rounded-lg shadow-sm cursor-zoom-in" />
   </a>
   <figcaption class="text-xs text-stone-500 italic mt-2">
@@ -78,11 +58,11 @@ Fall is a good time to explore the farm at **Traders Point Creamery**, where vis
   </figcaption>
 </figure>
 
-The self-guided farm walk follows approximately 1.5 miles of paths through the pastures and farm grounds. A walking pass costs $5 per person and can be purchased from the Farm Store. Guided farm tours are offered April through October.
+The self-guided farm walk follows approximately 1.5 miles of paths through the pastures and farm grounds. A walking pass can be purchased from the Farm Store. Guided farm tours are offered April through October.
 
-Visitors can also watch the cows being milked at 6:30 PM Tuesday through Saturday.
+Visitors can also watch the cows being milked at 6:30 p.m. Tuesday through Saturday.
 
-The farm can be combined with a stop at the Farm Store or a meal at The Loft, making it an outing that can last anywhere from an hour to much of an afternoon.
+The farm walk can be combined with a stop at the Farm Store or a meal at The Loft.
 
 [See Traders Point Creamery farm tour details and hours.](https://www.traderspointcreamery.com/events/tours/)
 
@@ -92,14 +72,14 @@ The farm can be combined with a stop at the Farm Store or a meal at The Loft, ma
 
 Not every fall outing needs a scheduled start time. Zionsville’s parks and trails provide several places to get outside as temperatures cool and leaves begin changing.
 
-[Starkey Nature Park](https://www.zionsville-in.gov/714/Starkey-Nature-Park) has wooded trails through approximately 80 acres along Eagle Creek. [Overley-Worman Park](https://www.zionsville-in.gov/712/Overley-Worman-Park) adds trails, mountain biking and disc golf, while the Zionsville Rail Trail provides a paved multi-use route for walking, running and cycling through Zionsville.
+[Starkey Nature Park](https://www.zionsville-in.gov/714/Starkey-Nature-Park) has wooded trails through approximately 80 acres along Eagle Creek. [Overley-Worman Park](https://www.zionsville-in.gov/712/Overley-Worman-Park) adds trails, mountain biking, and disc golf, while the Zionsville Rail Trail provides a paved multi-use route for walking, running, and cycling through Zionsville.
 
 [See the Zionsville Rail Trail guide.](/articles/big-4-rail-trail)
 
 <figure class="my-8">
   <img src="/images/articles/fall-activities-zionsville-rail-trail.webp" alt="Vibrant red and orange autumn foliage lining the paved Zionsville Rail Trail with fallen leaves scattered along the path in Zionsville, Indiana." width="1400" height="933" class="w-full h-auto rounded" />
   <figcaption class="text-sm text-stone-600 italic mt-2">
-    Peak fall colors framing the paved Zionsville Rail Trail in Zionsville. <span class="not-italic">© ZionsvilleIndiana.com</span>
+    Peak fall colors framing the paved Zionsville Rail Trail. <span class="not-italic">© ZionsvilleIndiana.com</span>
   </figcaption>
 </figure>
 
@@ -107,7 +87,7 @@ Not every fall outing needs a scheduled start time. Zionsville’s parks and tra
 
 ## Browse the Teeny Tiny Art Market
 
-The [Teeny Tiny Art Market](/events/teeny-tiny-art-market) opens at SullivanMunce Cultural Center on **November 20** and continues through December 19.
+The [Teeny Tiny Art Market](/events/teeny-tiny-art-market) runs at SullivanMunce Cultural Center through December 19.
 
 The juried market features miniature works by local and regional artists, with each piece measuring **6 x 6 inches or smaller**. The small-scale format makes the exhibit easy to browse, with original artwork sized for collecting or holiday gift-giving.
 
