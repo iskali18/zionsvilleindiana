@@ -179,7 +179,7 @@ export default function SantaFireTruckMap() {
           .addTo(m)
         m.setView([coords.latitude, coords.longitude], 15)
       },
-      () => setLocError('Location wasn’t shared. You can still select a date above the map.'),
+      () => setLocError('Your location couldn’t be found. Location access may be blocked or turned off, or your device took too long to respond. Search for your neighborhood in the schedule below the map.'),
       { enableHighAccuracy: false, maximumAge: 60000, timeout: 10000 }
     )
   }
