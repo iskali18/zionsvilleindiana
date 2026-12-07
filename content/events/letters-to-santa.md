@@ -5,8 +5,7 @@ metaTitle: "Letters to Santa in Zionsville 2026 | Santa Mailbox"
 metaDescription: "Children can drop off letters at the Santa mailbox at CENTURY 21 Scheetz in downtown Zionsville and receive personalized replies from Santa."
 eventType: oneoff
 startDate: "2026-12-01"
-endDate: "2026-12-15"
-recurrenceLabel: "Ongoing · End date TBD"
+endDate: "2026-12-23"
 location: "CENTURY 21 Scheetz"
 address: "135 E. Sycamore St"
 organizer: "CENTURY 21 Scheetz"
@@ -14,8 +13,9 @@ isAccessibleForFree: true
 image: /images/articles/christmas-attractions-indianapolis-letters-to-santa.webp
 imageAlt: "Red metal mailbox with white lettering reading “Letters to Santa” and “Merry Christmas” and a red-and-white striped flag raised against a snowy evergreen background."
 featured: true
+pinned: true
 tags: [holiday, family, free]
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 ---
 
 CENTURY 21 Scheetz is hosting a Santa mailbox at its downtown Zionsville office for the Christmas season. Children can drop off their Christmas letters and receive personalized replies from Santa. Each letter must have the child’s name and return mailing address.
@@ -26,7 +26,7 @@ CENTURY 21 Scheetz is hosting a Santa mailbox at its downtown Zionsville office 
 
 | Detail | Information |
 | :--- | :--- |
-| **Dates** | December 1, 2026 – TBD |
+| **Dates** | December 1–23, 2026 |
 | **Location** | CENTURY 21 Scheetz |
 | **Address** | [135 E. Sycamore Street, Zionsville](https://maps.app.goo.gl/f3tziPAxRXKH1tve8) |
 | **Admission** | Free |

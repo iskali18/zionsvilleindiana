@@ -1,6 +1,6 @@
 ---
 title: "Christmas in Zionsville"
-description: "A season of holiday events across Zionsville from late November through Christmas Eve, including Santa visits, holiday markets, concerts, three Nutcracker productions and church Christmas events."
+description: "A season of holiday events across Zionsville from late November through Christmas Eve, including Santa visits, holiday markets, concerts, Nutcracker productions and church Christmas events."
 metaTitle: "Christmas in Zionsville 2026: Holiday Events & Activities"
 metaDescription: "Find 2026 Christmas events in Zionsville — Santa visits, holiday markets, concerts, The Nutcracker, shopping nights and family events."
 eventType: annual
@@ -14,34 +14,32 @@ hero_position: "center 70%"
 photoCredit: "© ZionsvilleIndiana.com"
 featured: true
 tags: [holiday, family, shopping, concerts]
-lastUpdated: "2026-12-04"
+lastUpdated: "2026-12-06"
 faqs:
   - q: "When do Christmas events start in Zionsville in 2026?"
     a: "Christmas in Zionsville runs from Saturday, November 28 through Christmas Eve."
   - q: "When can I see Santa in Zionsville?"
-    a: "Santa and Mrs. Claus are scheduled at the Santa House at Cedar and Main on the weekends of December 5–6, 12–13 and 19–20, from 11:00 a.m. to 3:00 p.m."
-  - q: "What Christmas events are on December 5 in Zionsville?"
-    a: "Saturday, December 5 has six: the Zionsville Show Choirs Holiday Home Tour, the Tri Kappa Santa Breakfast, the Winterfest Open-Air Maker’s Market, Santa House Selfies, Vintage Village Carriage Rides and Christmas on the Farm at Traders Point Creamery."
+    a: "Santa and Mrs. Claus are scheduled at the Santa House at Cedar and Main on the weekends of December 12–13 and 19–20, from 11:00 a.m. to 3:00 p.m."
   - q: "Are there Nutcracker performances in Zionsville in 2026?"
-    a: "Yes. Village Dance Studio presents Nutcracker Short & Suite on December 6, Central Indiana Dance Ensemble performs The Nutcracker December 11–13, and Metropolitan Youth Ballet follows December 18–20. All three productions are at the STAR Bank Performing Arts Center, and tickets for each are sold through the company’s own ticket page."
+    a: "Yes. Central Indiana Dance Ensemble performs The Nutcracker December 11–13, and Metropolitan Youth Ballet follows December 18–20. Both productions are at the STAR Bank Performing Arts Center, and tickets for each are sold through the company’s own ticket page."
   - q: "Are Christmas events in Zionsville free?"
-    a: "The calendar includes both free and ticketed events. Santa House Selfies, Ladies’ Night, the Christmas Crawl, Lincoln Lights, Santa’s Fire Truck Ride, the Luminary Walk at Elm Street Green, and the Winter Solstice Hike are free to attend. The Holiday Home Tour, Tri Kappa Santa Breakfast, Jingle in the Park, Christmas on the Farm at Traders Point Creamery, all three Nutcracker productions, An Afternoon with Santa and Back to Bethlehem are ticketed."
+    a: "The calendar includes both free and ticketed events. Santa House Selfies, Ladies’ Night, the Christmas Crawl, Lincoln Lights, Santa’s Fire Truck Ride, the Luminary Walk at Elm Street Green, and the Winter Solstice Hike are free to attend. Both Nutcracker productions, An Afternoon with Santa and Back to Bethlehem are ticketed."
   - q: "Where do Christmas events in Zionsville take place?"
-    a: "Christmas in the Village events are held downtown along Main Street and the surrounding Village streets. The ZCHS holiday concerts and all three Nutcracker productions are at the STAR Bank Performing Arts Center on Mulberry Street, the Teeny Tiny Art Market is at SullivanMunce Cultural Center, An Afternoon with Santa is at Traders Point Creamery, and church events are at their own venues."
+    a: "Christmas in the Village events are held downtown along Main Street and the surrounding Village streets. The ZCHS holiday concert and both Nutcracker productions are at the STAR Bank Performing Arts Center on Mulberry Street, the Teeny Tiny Art Market is at SullivanMunce Cultural Center, An Afternoon with Santa is at Traders Point Creamery, and church events are at their own venues."
   - q: "Who organizes Christmas in the Village?"
-    a: "The Zionsville Chamber of Commerce organizes Christmas in the Village, with individual events hosted by the Chamber, Main Street Zionsville, Zionsville Tri Kappa, Zionsville Parks & Recreation, and the Zionsville Show Choirs."
+    a: "The Zionsville Chamber of Commerce organizes Christmas in the Village, with individual events hosted by the Chamber, Main Street Zionsville, and Zionsville Parks & Recreation."
 ---
 
-Christmas in Zionsville runs from late November through Christmas Eve. The season takes in the Chamber of Commerce’s downtown **Christmas in the Village** program, Zionsville Parks and Recreation’s **Winterfest** events, holiday concerts and three productions of *The Nutcracker* at the STAR Bank Performing Arts Center, a seasonal art market at SullivanMunce Cultural Center, and Christmas events hosted by local churches.
+Christmas in Zionsville runs from late November through Christmas Eve. The season takes in the Chamber of Commerce’s downtown **Christmas in the Village** program, Zionsville Parks and Recreation’s **Winterfest** events, holiday concerts and productions of *The Nutcracker* at the STAR Bank Performing Arts Center, a seasonal art market at SullivanMunce Cultural Center, and Christmas events hosted by local churches.
 
 <div class="bg-amber-50 border-l-4 border-amber-400 rounded-r-lg px-6 py-5 my-8">
 
 ## Quick Facts
 
-- **Santa visits the Santa House** on December 5–6, 12–13 and 19–20, from 11:00 a.m. to 3:00 p.m.
+- **Santa visits the Santa House** on December 12–13 and 19–20, from 11:00 a.m. to 3:00 p.m.
 - **Children can drop off letters to Santa** at the Santa mailbox inside the CENTURY 21 Scheetz office and receive personalized replies by mail.
 - **Ladies’ Night and Christmas Crawl** feature evening shopping, dining and seasonal specials in downtown Zionsville on December 10 and 17, respectively.
-- **Three Nutcracker productions play the STAR Bank PAC** on consecutive December weekends.
+- **Two Nutcracker productions play the STAR Bank PAC** on consecutive December weekends.
 - **Santa rides through Zionsville neighborhoods on a fire truck** each evening from December 10 through Christmas Eve.
 
 </div>
@@ -61,7 +59,7 @@ The Zionsville Chamber of Commerce’s Christmas in the Village program begins T
 
 ### Santa House Selfies {#selfies-with-santa}
 
-**Saturdays and Sundays, December 5–6, 12–13, 19–20 · 11:00 a.m.–3:00 p.m. · Santa House, Cedar and Main Streets**
+**Saturdays and Sundays, December 12–13 and 19–20 · 11:00 a.m.–3:00 p.m. · Santa House, Cedar and Main Streets**
 
 <figure class="md:float-right md:ml-6 md:mb-4 md:w-72 mb-4">
   <img src="/images/events/christmas-in-zionsville-santa-house.webp" alt="Small red and white Santa House with a red mailbox on a snow-dusted brick sidewalk at Cedar and Main Streets in downtown Zionsville." class="rounded-lg shadow-sm" />
@@ -76,37 +74,9 @@ See the [Santa House Selfies guide](/events/selfies-with-santa).
 
 [↑ Back to schedule](#schedule)
 
-### Zionsville Show Choirs Holiday Home Tour
-
-**Saturday, December 5, 2026 · 10:00 a.m.–4:00 p.m. · Ticketed**
-
-Presented by Zionsville Show Choirs and historically known as Carol of Homes, the tour features six festively decorated private homes, with Zionsville Community High School show choir students performing holiday solos and small-group arrangements inside.
-
-Tickets are $25, and children 10 and under are free. Advance tickets are sold at Fivethirty Home, Great Lakes Ace Hardware, Village Mattress, and by show choir students. Cash-only tickets are also sold at the homes on the day of the tour. See the [Holiday Home Tour guide](/events/show-choirs-holiday-home-tour).
-
-[↑ Back to schedule](#schedule)
-
-### Tri Kappa Santa Breakfast
-
-**Saturday, December 5, 2026 · 9:00–11:00 a.m. · Ticketed**
-
-Zionsville Tri Kappa, a women’s philanthropic organization that supports Boone County nonprofits and Zionsville Community Schools, hosts its annual Santa Breakfast. Tickets are sold through [Eventbrite](https://www.eventbrite.com/e/santa-breakfast-hosted-by-the-zionsville-tri-kappa-elves-tickets-2004177478790?aff=oddtdtcreator).
-
-[↑ Back to schedule](#schedule)
-
-### Winterfest Open-Air Maker’s Market
-
-**Saturday, December 5, 2026 · 9:00 a.m.–noon**
-
-Zionsville Parks and Recreation’s Open-Air Maker’s Market features local makers and artists, food trucks, seasonal music, and carolers in the parking lot at Main Street and Sycamore Street.
-
-See the [Winterfest Open-Air Maker’s Market guide](/events/winterfest-makers-market).
-
-[↑ Back to schedule](#schedule)
-
 ### Vintage Village Carriage Rides
 
-**Saturdays and Sundays, December 5–6 and 19–20, 2026 · 3:00–5:00 p.m. · Santa House, Cedar and Main Streets**
+**Saturday and Sunday, December 19–20, 2026 · 3:00–5:00 p.m. · Santa House, Cedar and Main Streets**
 
 The Zionsville Chamber of Commerce offers horse-drawn carriage rides through the Village, presented by Sylo Apartments – Zionsville in partnership with SullivanMunce Cultural Center. The route starts at the Santa House at Cedar and Main and loops along Elm, Walnut, Fifth and Cedar Streets before returning to Main Street, passing Village homes and Century Structures, homes at least 100 years old.
 
@@ -174,21 +144,14 @@ Tickets and details are on the [STAR Bank PAC calendar](https://zionsvillepac.lu
 
 [↑ Back to schedule](#schedule)
 
-### Three Nutcracker Productions
+### Nutcracker Productions {#three-nutcracker-productions}
 
-Zionsville hosts three separate productions of *The Nutcracker* at the STAR Bank Performing Arts Center on consecutive December weekends.
+Zionsville hosts two separate productions of *The Nutcracker* at the STAR Bank Performing Arts Center on consecutive December weekends.
 
 | Production | Performances |
 | --- | --- |
-| **Village Dance Studio** | Sun, Dec. 6 · 1:00 and 4:00 p.m. |
 | **Central Indiana Dance Ensemble** | Fri, Dec. 11 · 7:30 p.m.<br>Sat, Dec. 12 · 2:00 and 7:30 p.m.<br>Sun, Dec. 13 · 2:00 p.m. |
 | **Metropolitan Youth Ballet** | Fri, Dec. 18 · 7:30 p.m.<br>Sat, Dec. 19 · 2:00 and 7:30 p.m.<br>Sun, Dec. 20 · 2:00 p.m. |
-
-**Village Dance Studio** presents *Nutcracker Short & Suite*, a shorter adaptation that pairs classical ballet excerpts with jazz, modern, tap, and hip-hop.
-
-- **Nutcracker Sweets:** After the 1:00 p.m. show and before the 4:00 p.m. show · High school commons · $15 per child · Accompanying adults free
-
-**[Buy Village Dance Studio tickets](https://32601.danceticketing.com/)**
 
 **Central Indiana Dance Ensemble** presents its annual production of *The Nutcracker*, featuring vocal performances by the Indianapolis Children’s Choir.
 
@@ -215,32 +178,11 @@ Christmas events elsewhere in Zionsville include those hosted by local businesse
 
 ### Letters to Santa in Zionsville
 
-**Beginning Tuesday, December 1, 2026 · CENTURY 21 Scheetz, [135 E. Sycamore St.](https://maps.app.goo.gl/f3tziPAxRXKH1tve8) · Free**
+**Tuesday, December 1 – Wednesday, December 23, 2026 · CENTURY 21 Scheetz, [135 E. Sycamore St.](https://maps.app.goo.gl/f3tziPAxRXKH1tve8) · Free**
 
 Children can drop off their Christmas letters at the Santa mailbox at CENTURY 21 Scheetz in downtown Zionsville and receive personalized replies from Santa. Each letter must have the child’s name and return mailing address.
 
 See the [Letters to Santa in Zionsville guide](/events/letters-to-santa).
-
-[↑ Back to schedule](#schedule)
-
-### Jingle in the Park
-
-**Friday, December 4, 2026 · 4:00–6:00 p.m. · Lincoln Park, [100 W. Oak St.](https://maps.app.goo.gl/zKcxidf1e4uVR2UF7)**
-
-<figure class="md:float-right md:ml-6 md:mb-4 md:w-72 mb-4">
-  <a href="/images/events/jingle-in-the-park-zionsville-reindeer.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image in new tab">
-    <img src="/images/events/jingle-in-the-park-zionsville-reindeer.webp" alt="Harnessed reindeer and wooden sleigh in deep snow surrounded by winter pine trees" class="rounded-lg shadow-sm cursor-zoom-in" />
-  </a>
-  <figcaption class="text-xs text-stone-500 italic mt-2">
-    Visitors can see live reindeer at Lincoln Park during the annual Jingle in the Park celebration in Zionsville.
-  </figcaption>
-</figure>
-
-Zionsville Parks & Recreation hosts Jingle in the Park, an evening at Lincoln Park with visits with Santa, live reindeer, and holiday crafts and activities, along with the annual Lincoln Park lighting sponsored by Hometown Lawns.
-
-The event is for children ages 12 and under. Each child must be registered in advance. Space is limited, and the registration fee is $5 for residents and $7 for nonresidents.
-
-See the [Jingle in the Park guide](/events/jingle-in-the-park).
 
 [↑ Back to schedule](#schedule)
 
@@ -251,14 +193,6 @@ See the [Jingle in the Park guide](/events/jingle-in-the-park).
 Zionsville Parks & Recreation’s Lincoln Lights holiday display, sponsored by Hometown Lawns, lights Lincoln Park and its gazebo each evening through Valentine’s Day.
 
 See the [Winterfest page](https://www.zionsville-in.gov/737/Winterfest).
-
-[↑ Back to schedule](#schedule)
-
-### Christmas on the Farm at Traders Point Creamery
-
-**Saturday, December 5, 2026 · Traders Point Creamery, 9101 Moore Road · Sold Out**
-
-Christmas on the Farm is a one-day holiday event at Traders Point Creamery, the organic dairy farm in Zionsville. The event includes farm-animal encounters, wagon rides, holiday crafts, Santa activities, campfires with s’mores, seasonal food and drinks, music, and holiday decorations across the historic farm. Tickets for the 2026 event are sold out.
 
 [↑ Back to schedule](#schedule)
 

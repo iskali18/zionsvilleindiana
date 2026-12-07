@@ -1,14 +1,13 @@
 ---
 title: "The Nutcracker"
-description: "Three productions at the STAR Bank Performing Arts Center by Village Dance Studio, Central Indiana Dance Ensemble, and Metropolitan Youth Ballet."
+description: "Two productions at the STAR Bank Performing Arts Center by Central Indiana Dance Ensemble and Metropolitan Youth Ballet."
 metaTitle: "The Nutcracker in Zionsville 2026"
-metaDescription: "See The Nutcracker in Zionsville, December 6–20, 2026: ten performances by Village Dance Studio, Central Indiana Dance Ensemble, and Metropolitan Youth Ballet."
+metaDescription: "See The Nutcracker in Zionsville, December 11–20, 2026: eight performances by Central Indiana Dance Ensemble and Metropolitan Youth Ballet."
 eventType: annual
-startDate: "2026-12-06"
+startDate: "2026-12-11"
 endDate: "2026-12-20"
-occurrences: ["2026-12-06", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-20"]
+occurrences: ["2026-12-11", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-20"]
 hoursByDay:
-  "2026-12-06": "1 PM and 4 PM"
   "2026-12-11": "7:30 PM"
   "2026-12-12": "2 PM and 7:30 PM"
   "2026-12-13": "2 PM"
@@ -21,15 +20,15 @@ image: /images/events/nutcracker-ballet-zionsville.webp
 imageAlt: "Ballet dancers in classical tutus performing under blue stage lighting."
 hero_position: "center 75%"
 featured: true
+pinned: true
 tags: [holiday, family, concerts]
-lastUpdated: "2026-12-02"
+lastUpdated: "2026-12-07"
 ---
 
-The STAR Bank Performing Arts Center in Zionsville will host three productions of *The Nutcracker* this December, presented by Village Dance Studio, Central Indiana Dance Ensemble, and Metropolitan Youth Ballet.
+The STAR Bank Performing Arts Center in Zionsville will host two productions of *The Nutcracker* this December, presented by Central Indiana Dance Ensemble and Metropolitan Youth Ballet.
 
 | Presented By | Dates | Performance Times |
 | :--- | :--- | :--- |
-| [Village Dance Studio](#village-dance-studio) | December 6, 2026 | Sun 1:00 and 4:00 p.m. |
 | [Central Indiana Dance Ensemble](#central-indiana-dance-ensemble) | December 11–13, 2026 | Fri 7:30 p.m. · Sat 2:00 and 7:30 p.m. · Sun 2:00 p.m. |
 | [Metropolitan Youth Ballet](#metropolitan-youth-ballet) | December 18–20, 2026 | Fri 7:30 p.m. · Sat 2:00 and 7:30 p.m. · Sun 2:00 p.m. |
 
@@ -37,7 +36,6 @@ The STAR Bank Performing Arts Center in Zionsville will host three productions o
 
 ## Quick Facts
 
-- Village Dance Studio offers Nutcracker Sweets, a children’s meet-and-greet with dancers, between its two performances.
 - Central Indiana Dance Ensemble offers Sugar Plum Fairy Dessert Parties before its afternoon performances.
 - Metropolitan Youth Ballet features holiday shopping, sweet treats, and opportunities to meet costumed dancers.
 
@@ -49,7 +47,7 @@ The STAR Bank Performing Arts Center in Zionsville will host three productions o
 
 | Detail | Information |
 | :--- | :--- |
-| **Dates** | December 6, 11–13, and 18–20, 2026 |
+| **Dates** | December 11–13 and 18–20, 2026 |
 | **Location** | STAR Bank Performing Arts Center at Zionsville Community High School · [1000 Mulberry St., Zionsville](https://maps.app.goo.gl/zjbxWahMeGF4nwUJA) |
 | **Admission & Parking** | Ticketed · Free parking |
 
@@ -67,24 +65,6 @@ Visitors enter through Door 1 on the south side of Zionsville Community High Sch
 ## Event Overview
 
 Set to Tchaikovsky’s celebrated score, *The Nutcracker* tells the story of Clara, a young girl whose Christmas Eve takes a magical turn when her nutcracker doll comes to life. After a battle between toy soldiers and mice, Clara journeys through the Kingdom of Snow to the Land of Sweets, where she meets the Sugar Plum Fairy.
-
-## Village Dance Studio {#village-dance-studio}
-
-Village Dance Studio presents *Nutcracker Short & Suite*, a shorter, family-oriented adaptation of *The Nutcracker* that pairs classical ballet excerpts with jazz, modern, tap, and hip-hop.
-
-### Performance Schedule
-
-| Date | Performance Times |
-| :--- | :--- |
-| Sunday, December 6 | 1:00 p.m. and 4:00 p.m. |
-
-### Nutcracker Sweets
-
-Nutcracker Sweets takes place in the high school commons after the 1:00 p.m. performance and before the 4:00 p.m. performance. Children can meet dancers, get photos and autographs, make a craft, and enjoy treats. Separate tickets are required, and accompanying adults attend free.
-
-**[Buy Village Dance Studio tickets →](https://32601.danceticketing.com/)**
-
-**[Learn more about Nutcracker Short & Suite →](https://www.villagedancestudio.com/nutcracker-short-suite.html)**
 
 ## Central Indiana Dance Ensemble {#central-indiana-dance-ensemble}
 

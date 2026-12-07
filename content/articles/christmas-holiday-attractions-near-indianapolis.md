@@ -8,7 +8,7 @@ hubOrder: 8
 draft: false
 hero_image: /images/articles/christmas-events-indianapolis-newfields-winterlights.webp
 hero_position: "center 35%"
-lastUpdated: "2026-12-04"
+lastUpdated: "2026-12-06"
 ctas:
   - label: See Christmas events in Zionsville
     href: /events/christmas-in-zionsville
@@ -24,7 +24,7 @@ faqs:
   - q: "Where can families see Santa at a farm near Zionsville?"
     a: "Santa visits during Glimmer Lights at Piney Acres Farm in Fortville, the Ultimate Country Christmas at Lark Ranch in Greenfield, and Breakfast with Santa and the Santa Express at Stuckey Farm in Sheridan. At Dull’s Tree Farm in Thorntown, Mrs. Claus appears on select dates."
   - q: "Are there sensory-friendly holiday events near Indianapolis?"
-    a: "Christmas at the Zoo holds two sensory-friendly evenings on Wednesdays, December 2 and 16, with reduced sound, smells, and lighting. Free sensory bags and quiet rooms are available."
+    a: "Christmas at the Zoo holds a sensory-friendly evening on Wednesday, December 16, with reduced sound, smells, and lighting. Free sensory bags and quiet rooms are available."
   - q: "What Christmas events take place in Zionsville?"
     a: "Zionsville’s holiday season includes Christmas in the Village events downtown, Santa House visits, shopping nights, concerts, three Nutcracker productions, and church events. Those events are covered in the Christmas in Zionsville guide."
 ---
@@ -77,7 +77,7 @@ Winterlights illuminates The Garden at Newfields with millions of lights along a
 
 Christmas at the Zoo lights up the Indianapolis Zoo on scheduled evenings throughout the holidays. Families can visit Santa, Mrs. Claus, and the elves at Santa’s Magic Cottage and see animals including tigers, penguins, sea lions, and Santa’s reindeer. The event is included with Zoo admission. Children under 2 are admitted free.
 
-Two sensory-friendly evenings, on Wednesdays, December 2 and 16, offer reduced sound, smells, and lighting, with free sensory bags and quiet rooms.
+A sensory-friendly evening on Wednesday, December 16, offers reduced sound, smells, and lighting, with free sensory bags and quiet rooms.
 
 **Pro Tip:** The line for Santa’s Magic Cottage closes one hour before the Zoo closes.
 
@@ -167,7 +167,7 @@ The Festival of Trees fills the Eugene and Marilyn Glick Indiana History Center 
 ### Trees of Plainfield {#trees-of-plainfield}
 
 - **Location:** [Al & Jan Barker Sports Complex, Plainfield, IN](https://maps.app.goo.gl/YXezdQqbr2v6wWGc6)
-- **Dates:** Fri, Dec. 4 – Sun, Dec. 6 · Fri, Dec. 11 – Sun, Dec. 13
+- **Dates:** Fri, Dec. 11 – Sun, Dec. 13
 
 Trees of Plainfield is a free walking trail of Christmas trees decorated by local businesses, organizations, and families at the Al & Jan Barker Sports Complex. Activities include treats with Mrs. Claus, photos with the Grinch, snowball fights, fireside s’mores, and community tree decorating.
 
@@ -232,7 +232,7 @@ Jingle Rails is a large holiday model railroad at the Eiteljorg Museum, with G-s
 
 Conservatory Crossing transforms Garfield Park Conservatory into an indoor Christmas display with colorful poinsettias, thousands of twinkling lights, model trains, and a miniature holiday village. A scavenger hunt accompanies the train display. The 10,000-square-foot conservatory offers a smaller, self-guided holiday attraction that visitors can explore at their own pace.
 
-Families can meet Santa on Saturday, December 5, from 10 a.m. to 1 p.m., with free admission to the conservatory during these hours. At other times, admission tickets are purchased at the door. Children 2 and under are admitted free. The conservatory also stays open until 8 p.m. on Sundays.
+Admission tickets are purchased at the door. Children 2 and under are admitted free. The conservatory also stays open until 8 p.m. on Sundays.
 
 [Visit the Garfield Park Conservatory website →](https://www.garfieldgardensconservatory.org/)
 
@@ -246,7 +246,7 @@ Families can meet Santa on Saturday, December 5, from 10 a.m. to 1 p.m., with fr
 <figure class="my-8">
   <img src="/images/articles/christmas-attractions-indianapolis-letters-to-santa.webp" alt="Red metal mailbox with white lettering reading “Letters to Santa” and “Merry Christmas” and a red-and-white striped flag raised against a snowy evergreen background." class="w-full h-auto rounded" />
   <figcaption class="text-sm text-stone-600 italic mt-2">
-    Local parks and town centers host Santa mailboxes during the holiday season, allowing children to drop off letters and receive replies by mail.
+    Santa mailboxes in Zionsville and surrounding communities give children a chance to send their Christmas letters and receive replies from Santa.
   </figcaption>
 </figure>
 
@@ -254,7 +254,7 @@ Children can drop off letters to Santa in downtown Zionsville and at several loc
 
 **2026 Santa Mailbox Locations**
 
-- **Zionsville (Tue, Dec. 1 – TBD):** CENTURY 21 Scheetz, 135 E. Sycamore St. **For a reply:** Provide a return address with the letter.
+- **Zionsville (Tue, Dec. 1 – Wed, Dec. 23):** CENTURY 21 Scheetz, 135 E. Sycamore St. **For a reply:** Write your child’s name and return address on the letter.
 - **Brownsburg (Mon, Nov. 23 – Sun, Dec. 13):** Town Hall, 61 N. Green St. **For a reply:** Write your child’s name and mailing address on the letter. No stamp required.
 - **Fishers (Wed, Nov. 25 – Fri, Dec. 11):** Municipal Center, 1 Municipal Dr., and The 106 Plaza, 8100 E. 106th St. **For a reply:** Write your child’s mailing address on the letter.
 - **Shelbyville (Fri, Dec. 4 – Tue, Dec. 15):** Santa’s Headquarters on Public Square. **For a reply:** Write your child’s mailing address on the letter. Drop off by Sun, Dec. 13 to meet both published reply deadlines.
@@ -374,7 +374,7 @@ The Nickel Plate Express offers several holiday train excursions departing from 
 
 The Carmel Christkindlmarkt is a free German-style holiday market featuring artisan vendors, German food and drinks, seasonal entertainment, and children’s crafts.
 
-Families can visit Santa at the Spielhaus, a children’s entertainment hut with holiday characters and activities. Santa offers free photos on Sundays from November 22 through December 20, from noon to 6 p.m. On Saturday, December 5, visitors can also meet St. Nikolaus (St. Nicholas) during a traditional German Christmas celebration.
+Families can visit Santa at the Spielhaus, a children’s entertainment hut with holiday characters and activities. Santa offers free photos on Sundays from November 22 through December 20, from noon to 6 p.m.
 
 Three additional attractions are nearby. The Ice at Carter Green offers outdoor skating for a fee, while the free Magnificent Monon features holiday lights along the Monon Greenway. Palladiscope, also free, projects a 12-minute holiday light show onto the Palladium every half hour in the evening.
 
@@ -392,8 +392,6 @@ The Athenaeum Foundation hosts a free German-style Christmas market in the outdo
 [Visit the Athenaeum Christkindlmarkt website →](https://athenaeumindy.org/event-guide/christkindlmarkt/)
 
 [↑ Back to the list](#christmas-events-at-a-glance)
-
-Zionsville’s Winterfest Open-Air Maker’s Market is on Saturday, December 5, from 9 a.m. to noon downtown. See the [Winterfest Open-Air Maker’s Market guide](/events/winterfest-makers-market) for details.
 
 ## Live Performances {#live-performances}
 
