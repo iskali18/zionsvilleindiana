@@ -13,12 +13,12 @@ image: /images/events/christmas-church-candles.webp
 imageAlt: "Three lit pillar candles on a wooden surface with warm golden lights and softly blurred stained-glass windows in the background."
 featured: true
 tags: [holiday]
-lastUpdated: "2026-12-04"
+lastUpdated: "2026-12-07"
 faqs:
   - q: "Where can I attend a candlelight Christmas Eve service in Zionsville or Whitestown?"
     a: "Salem Methodist Church and Zionsville United Methodist Church offer candlelight services in Zionsville. Eagle Church and New Hope Christian Church offer candlelight services in Whitestown."
   - q: "Which churches hold Christmas services before Christmas Eve?"
-    a: "Zionsville Christian Church, Zionsville Presbyterian Church, Zionsville United Methodist Church, New Hope Christian Church, and Traders Point Christian Church have special worship services scheduled between December 13 and 23."
+    a: "Zionsville Christian Church, Zionsville Presbyterian Church, Zionsville United Methodist Church, Salt & Light Christian Church, New Hope Christian Church, and Traders Point Christian Church have special worship services scheduled between December 13 and 23."
   - q: "Are there Christmas services for those experiencing grief or loss?"
     a: "Zionsville Christian Church holds its Longest Night service on December 16, and Zionsville United Methodist Church holds its Longest Night service on December 21. New Hope Christian Church also offers a special worship service on December 20 for those experiencing loss or hardship during the holidays."
   - q: "Which churches offer childcare during Christmas services?"
@@ -55,19 +55,43 @@ Select a town below to view Christmas service times and church information.
     <tr style="background-color: rgb(255 255 255);"><td><a href="#zionsville-presbyterian-church">Zionsville Presbyterian</a></td><td>9 and 10:45 a.m.</td><td>Worship with cantata</td></tr>
     <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Monday, December 21</th></tr>
     <tr style="background-color: rgb(255 255 255);"><td><a href="#zionsville-united-methodist-church">Zionsville United Methodist</a></td><td>7 p.m.</td><td>The Longest Night</td></tr>
+    <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Wednesday, December 23</th></tr>
+    <tr style="background-color: rgb(255 255 255);"><td><a href="#salt--light-christian-church">Salt &amp; Light Christian</a></td><td>6:30–7:45 p.m.</td><td>Christmas Eve-Eve</td></tr>
     <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Thursday, December 24</th></tr>
     <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#st-alphonsus-liguori-catholic-church">St. Alphonsus Liguori</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">4, 6:30 and 10 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Mass</td></tr>
     <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#zionsville-christian-church">Zionsville Christian</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">4–5 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Worship service</td></tr>
     <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#zionsville-united-methodist-church">Zionsville United Methodist</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">4 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Family candlelight</td></tr>
+    <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#advent-lutheran-church">Advent Lutheran</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">5, 7 and 11 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Christmas Eve worship</td></tr>
     <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#zionsville-fellowship">Zionsville Fellowship</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">5–6 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Worship service</td></tr>
     <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#zionsville-presbyterian-church">Zionsville Presbyterian</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">5, 7 and 9 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Worship service</td></tr>
     <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#zionsville-united-methodist-church">Zionsville United Methodist</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">6 and 8 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Traditional candlelight</td></tr>
+    <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#mts-runn-baptist-church">Mts. Runn Baptist</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">7–8 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Christmas Eve Communion Service</td></tr>
     <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#salem-methodist-church">Salem Methodist</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">9–10 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Candlelight service</td></tr>
     <tr style="background-color: rgb(255 255 255); border-bottom: none;"><td style="border-bottom: 1px solid rgb(245 245 244);"><a href="#zionsville-united-methodist-church">Zionsville United Methodist</a></td><td style="border-bottom: 1px solid rgb(245 245 244);">11 p.m.</td><td style="border-bottom: 1px solid rgb(245 245 244);">Late-night candlelight</td></tr>
     <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Friday, December 25</th></tr>
+    <tr style="background-color: rgb(255 255 255);"><td><a href="#advent-lutheran-church">Advent Lutheran</a></td><td>10 a.m.</td><td>Christmas Day worship</td></tr>
     <tr style="background-color: rgb(255 255 255);"><td><a href="#st-alphonsus-liguori-catholic-church">St. Alphonsus Liguori</a></td><td>10:30 a.m.</td><td>Mass</td></tr>
   </tbody>
 </table>
+
+### Advent Lutheran Church
+
+[11250 N. Michigan Road, Zionsville](https://maps.app.goo.gl/HhBAXG2cvmMoykju7)  
+**Christmas Eve:** December 24 · 5, 7 and 11 p.m.  
+**Christmas Day:** December 25 · 10 a.m.
+
+Advent Lutheran Church has three Christmas Eve worship services and a Christmas morning service.
+
+[Visit the church website →](https://www.adventlutheran.org/)
+
+### Mts. Runn Baptist Church
+
+[250 S. 775 E., Zionsville](https://maps.app.goo.gl/mMs4SXAmvKQSZYV39)  
+**Christmas Eve:** December 24 · 7–8 p.m.
+
+Mts. Runn Baptist Church holds a Christmas Eve Communion Service.
+
+[See the church calendar →](https://mtsrunn.org/)
 
 ### Salem Methodist Church
 
@@ -77,6 +101,15 @@ Select a town below to view Christmas service times and church information.
 Salem Methodist Church holds its annual Christmas Eve candlelight service in its sanctuary dating to 1885. The service features special music and concludes with the congregation singing “Silent Night” by candlelight.
 
 [See Christmas Eve service details →](https://www.salemchurchzionsville.org/events/christmas-eve-service-by-candlelight-2025)
+
+### Salt & Light Christian Church
+
+[5901 Technology Center Drive, Zionsville](https://maps.app.goo.gl/4qj3kyi4JNfDtvdb8)  
+**Christmas Eve-Eve:** December 23 · 6:30–7:45 p.m.
+
+Salt & Light Christian Church celebrates Christmas with an evening family worship gathering featuring Christmas carols and reflections on Scripture. Children are invited to join their families in the sanctuary, where quiet activity bags will be available for them.
+
+[See Christmas Eve-Eve details →](https://saltlightcc.com/)
 
 ### St. Alphonsus Liguori Catholic Church
 
