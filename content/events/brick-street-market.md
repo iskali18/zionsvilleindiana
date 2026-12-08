@@ -1,125 +1,108 @@
 ---
 title: "Brick Street Market"
-description: "An annual outdoor market on Main Street featuring over 140 local makers, artisans, food vendors, and small businesses in the heart of the Village."
-metaTitle: "Brick Street Market 2026 | Zionsville, IN — May 2"
-metaDescription: "The Brick Street Market returns to Main Street in Zionsville on Saturday, May 2, 2026, 10 AM–4 PM. Over 140 artisan vendors, food trucks, and live music."
+description: "An annual artisan and craft market on Zionsville’s historic brick Main Street."
+metaTitle: "Brick Street Market 2027 | Zionsville, IN — May 1"
+metaDescription: "The 42nd annual Brick Street Market takes place on Main Street in Zionsville on Saturday, May 1, 2027, from 10 a.m. to 4 p.m. Admission is free."
 eventType: annual
-startDate: "2026-05-02"
+startDate: "2027-05-01"
+startDateTime: "2027-05-01T10:00:00-04:00"
+endDateTime: "2027-05-01T16:00:00-04:00"
 location: "Main Street, Downtown Zionsville"
-address: "S Main St"
-externalUrl: "https://www.zionsvillechamber.org/brick-street-market/"
+address: "340 S Main St"
+externalUrl: "https://business.zionsvillechamber.org/calendar/Details/2027-brick-street-market-1948640"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1oPINFddvaZW7YbNwGHytCoQpQVjN0no&ehbc=2E312F"
-mapTitle: "Brick Street Market 2026 — Map of Downtown Zionsville with Parking & Restaurants"
-image: /images/events/zionsville-brick-street-market.jpg
-imageAlt: "Vendors and shoppers at the Brick Street Market along Main Street in Zionsville"
-photoCredit: "Photo by Town of Zionsville"
-photoCreditHeroOnly: false
+mapTitle: "Brick Street Market — Map of Downtown Zionsville with Parking & Restaurants"
+image: /images/events/brick-street-market-zionsville-hero.webp
+imageAlt: "Shoppers walking between vendor tents at Brick Street Market in downtown Zionsville, with a church steeple visible in the background."
+photoCredit: "© ZionsvilleIndiana.com"
+hero_position: "center 60%"
 featured: true
 tags: [market, shopping, outdoor, free, family, spring]
-lastUpdated: "2026-08-08"
+lastUpdated: "2026-12-08"
 faqs:
-  - q: "When is the Brick Street Market 2026?"
-    a: "Saturday, May 2, 2026 from 10 AM to 4 PM."
-  - q: "Where is the Brick Street Market held?"
-    a: "On Main Street in downtown Zionsville, Indiana."
-  - q: "Is admission to the Brick Street Market free?"
-    a: "Yes — completely free. No tickets, no fees."
-  - q: "What kind of vendors are at the Brick Street Market?"
-    a: "Over 140 artisans including handmade jewelry, pottery, wood crafts, clothing, bath products, and food trucks."
-  - q: "Can I bring my dog to the Brick Street Market?"
-    a: "Yes — leashed pets are welcome."
-  - q: "Is there parking at the Brick Street Market?"
-    a: "Yes, on side streets and nearby lots. The closest lot is at Main Street and Sycamore Road, accessible via First Street."
-  - q: "What if it rains?"
-    a: "The Brick Street Market runs rain or shine. Booths are covered."
-  - q: "How many years has the Brick Street Market been running?"
-    a: "2026 marks the 41st annual Brick Street Market."
+  - q: "When is Brick Street Market in 2027?"
+    a: "Brick Street Market takes place Saturday, May 1, 2027, from 10:00 a.m. to 4:00 p.m."
+  - q: "Where is Brick Street Market held?"
+    a: "The market takes place along Main Street in downtown Zionsville, Indiana."
+  - q: "Is admission to Brick Street Market free?"
+    a: "Yes. Admission is free, and no tickets are needed."
+  - q: "What kinds of products are sold at Brick Street Market?"
+    a: "The market specializes in handcrafted goods, such as original artwork, jewelry, pottery, clothing, home decor, woodworking, and specialty foods."
+  - q: "How many years has Brick Street Market been running?"
+    a: "2027 marks the 42nd annual Brick Street Market."
 ---
 
-The 2026 Brick Street Market takes place on Saturday, May 2, from 10:00 AM to 4:00 PM along Main Street in downtown Zionsville. This year’s event features more than 140 artisan and craft vendors showcasing handmade goods, fine art, and specialty items. Food booths are located within the market area, and the Brick Street Smoke Off—a barbecue competition—takes place as part of the event.
+The 42nd annual Brick Street Market is scheduled for Saturday, May 1, 2027, along Zionsville’s historic brick Main Street. Described by the Zionsville Chamber of Commerce as one of the largest artisan and craft fairs in the Midwest, the outdoor market features handcrafted goods, original artwork, and specialty foods. Visitors can also browse downtown Zionsville’s shops and galleries and dine at local restaurants.
 
-## Plan your visit
+<div class="bg-amber-50 border-l-4 border-amber-400 rounded-r-lg px-6 py-5 my-8">
 
-**When:** Saturday, May 2, 2026  
-**Hours:** 10:00 AM – 4:00 PM  
-**Location:** Main Street, downtown Zionsville  
-**Admission:** Free  
-**Rain or shine:** The market takes place outdoors. Vendor booths are covered, but much of the event is in open-air areas.  
-**Dogs:** Leashed pets are welcome.
+## Quick Facts
+
+- Admission is free, and tickets are not required.
+
+</div>
+
+## Event Details
+
+| Detail | Information |
+| :--- | :--- |
+| **Date** | Saturday, May 1, 2027 |
+| **Time** | 10:00 a.m.–4:00 p.m. |
+| **Location** | Main Street, downtown Zionsville |
+| **Admission** | Free |
+| **Organizer** | Zionsville Chamber of Commerce |
+
+<figure class="my-8">
+  <img src="/images/events/brick-street-market-zionsville-booths-friendly-tavern.webp" alt="Colorful handmade goods and textiles displayed at outdoor vendor booths along Zionsville’s brick Main Street." class="rounded-lg shadow-sm w-full h-auto" />
+  <figcaption class="text-xs text-stone-500 italic mt-2">
+    Artisan vendors display handcrafted goods along Main Street during Zionsville’s annual Brick Street Market. © ZionsvilleIndiana.com
+  </figcaption>
+</figure>
+
+## What to Expect at Brick Street Market
+
+The Zionsville Chamber of Commerce carefully selects vendors specializing in handcrafted and handmade products. Previous markets have featured goods across a wide range of categories:
+
+- **Art & Photography:** Original paintings, watercolors, photography, and mixed-media artwork.
+- **Ceramics & Pottery:** Handmade pottery and decorative ceramics.
+- **Jewelry:** Handcrafted necklaces, bracelets, earrings, and permanent jewelry.
+- **Clothing & Fiber Art:** Crochet, macramé, embroidery, and handmade clothing and accessories.
+- **Home Decor:** Art glass, candles, wood signs, metalwork, and decorative pieces.
+- **Bath & Beauty:** Handmade soaps, skincare, and lavender products.
+- **Specialty Food & Beverages:** Baked goods, honey, specialty teas, and locally produced foods.
+- **Books & Toys:** Children’s books, sensory toys, and educational products.
+- **Woodworking:** Handcrafted wooden household and decorative items.
+
+## Food Vendors
+
+Food vendors at previous markets have served barbecue, pizza, sandwiches, international dishes, coffee, desserts, and other refreshments.
+
+[See more information about the 2027 Brick Street Market →](https://business.zionsvillechamber.org/calendar/Details/2027-brick-street-market-1948640)
 
 ## Parking
 
-**Arrive early if you prefer to park nearby.**
+Public parking in downtown Zionsville is available along side streets and in several lots throughout the Village. The public parking lot at the northwest corner of Main Street and Sycamore Street is accessible from First Street. Additional public parking is available at Lions Park.
 
-Main Street is closed to vehicles during market hours. Street parking is available on **Main Street north of the market area** and along **nearby streets**, but fills quickly.
+See the [downtown parking guide](/downtown#parking) for parking locations.
 
-The largest public parking lot is located at the northwest corner of **Main Street and Sycamore Road**, with access from First Street.  
+## Where to Eat Near Brick Street Market
 
-Additional parking is available on **nearby streets** and in **public lots throughout the Village**, including **Lions Park**, all within a short walk from the market. See the [downtown parking section](/downtown#parking) for details.
+Downtown Zionsville has several restaurants, cafés, and dessert shops within walking distance of the market.
 
-## What to expect
+- **Coffee:** [Roasted in the Village](/businesses/roasted-in-the-village).
+- **Breakfast & Brunch:** [Rosie’s Place](/businesses/rosies-place).
+- **Casual Dining:** [Greek’s Pizzeria](/businesses/greeks-pizzeria), [Zionsville Pizzeria](/businesses/zionsville-pizzeria), Rush on Main, and [The Friendly Tavern](/businesses/friendly-tavern).
+- **Sit-Down Dining:** [Auberge](/businesses/auberge), [Cobblestone](/businesses/cobblestone), [Convivio](/businesses/convivio), and [Noah Grant’s](/businesses/noah-grants).
+- **Sweets & Desserts:** [Truffles & Creams](/businesses/truffles-and-creams) and [The Scoop](/businesses/the-scoop).
 
-Over 140 vendors across a wide range of categories:
+See the [downtown Zionsville restaurants guide](/articles/downtown-zionsville-restaurants) for additional dining options.
 
-**Art & Photography** — original paintings, watercolors, photography, acrylics, and mixed media from local artists including AppleGarth Botanical Arts, Be Still And Watercolor Art, Taylor Acrylics, The Artsy Bee, and more.
+## Downtown Zionsville Map
 
-**Ceramics & Pottery** — handmade pottery and ceramic work from Creative Clay Studio, Lyndiland Pottery, Mourfield Ceramics, Zukes Cave Pottery, Brighton Ceramics, and others.
-
-**Jewelry** — handcrafted and fine jewelry from over a dozen makers including Berkeley Faith Designs, Garden Gate Jewelry & Gifts, Made By Maddox, and permanent jewelry from Love Links by Rae and Stuck On You.
-
-**Clothing & Fiber Art** — boutique clothing, crochet, macramé, embroidery, and handmade wearables from KnottyLola Macrame, Pink Poppy Embroidery, Boutique Elise, Variety Row Boutique, and many more.
-
-**Home Decor** — art glass, wood signs, candles, metalwork, and decorative pieces from Thomas Critchlow Art Glass, Gingersnaps Glass, Sign After Sign, Wind And Fire Chimes, and others.
-
-**Bath & Beauty** — natural soaps, skincare, honey, and lavender products from Sugar Creek Lavender Farm, Lainie's Goats and Company, The Hart Ranch Goat Milk Soaps, and more.
-
-**Packaged Food & Beverages** — local baked goods, specialty foods, and beverages including The Circle Bakery, The Cookie Pub, Royally Iced Cookies & Confections, Kerusso Tea & Co., Heagy Vineyards, and more.
-
-**Books & Toys** — children's books, sensory toys, and educational items from Fleck Adventure Stories, Julia Kolouch Books, and Talking Tots Sensory Co.
-
-**Woodworking** — handcrafted wood pieces from A.J. Schnell Wood Works, BakerMakes Woodworking, Landshark & Co., and others.
-
-## Food Court
-
-The food court features local and regional vendors, including Greek's Pizzeria, Chick-fil-A West Carmel, Willy's Wagyu, Lumpia Creations, Grilliant Foods, The Brew Lab Canteen, Travelin' Tom's Coffee, Vino Mobile Bar, Georgia's Kitchen, and more.
-
-## Kids Area
-
-The kids area, sponsored by Restore Life Chiropractic, includes activities and appearances from Hussey-Mayfield Memorial Public Library, Metropolitan Youth Ballet of Indiana, Bach to Rock, and The PlayLab Co.
-
-## Live music
-
-Live music plays throughout the day along the market route.
-
-## Where to eat near the market
-
-Beyond the on-site food court, most Main Street restaurants are a short walk from the market. 
-
-**Coffee & breakfast** — [Roasted in the Village](/businesses/roasted-in-the-village) is a Main Street coffee stop, good for arrival or an afternoon break.
-
-**Brunch** — [Rosie's Place](/businesses/rosies-place) is a long-standing brunch favorite, a natural choice if you arrive at 10 AM and want to start with a meal.
-
-**Casual lunch** — [Greek's Pizzeria](/businesses/greeks-pizzeria) for pizza and Greek classics (also a vendor in the market food court). [Zionsville Pizzeria](/businesses/zionsville-pizzeria) is another Main Street pizza option.
-
-**Elevated dining** — [Cobblestone](/businesses/cobblestone) for refined American or [Convivio](/businesses/convivio) for Italian, both on Main Street and well-suited for a sit-down meal during or after the market.
-
-**Sweets** — [Truffles & Creams](/businesses/truffles-and-creams) for handmade chocolates and [The Scoop](/businesses/the-scoop) for ice cream on warm afternoons.
-
-**Take home** — [Angelo's Italian Market](/businesses/angelos-italian-market) carries housemade pasta, sauces, and prepared foods.
-
-## This year
-
-2026 marks the 41st Brick Street Market.
-
-After the market, Main Street shops begin opening around 10 AM, making it easy to extend your visit into [downtown Zionsville](/downtown).
-
-## Downtown map
-
-Save the [downtown Zionsville map](/articles/downtown-zionsville-map) to your phone before you go. It shows the Main Street area, including nearby restaurants, shops, public parking, restrooms, and landmarks.
-
+The [downtown Zionsville map](/articles/downtown-zionsville-map) shows local shops, restaurants, public parking lots, restrooms, and landmarks near the market.
 
 ## Looking for the Zionsville Farmers Market?
 
-The Brick Street Market and the [Zionsville Farmers Market](/events/farmers-market) are two different events. The Brick Street Market is a one-day annual artisan and craft market held on a Saturday in early May, featuring over 140 makers, food vendors, and live music. The Zionsville Farmers Market is a weekly Saturday market running mid-May through late September, focused on local produce, baked goods, and prepared foods.
+Brick Street Market and the [Zionsville Farmers Market](/events/farmers-market) are two separate events held in downtown Zionsville.
 
-[Visit the Brick Street Market website →](https://www.zionsvillechamber.org/brick-street-market/)
+Brick Street Market is an annual spring market focused on handcrafted goods, artwork, and specialty products. The Zionsville Farmers Market is a weekly Saturday market held from spring through early fall, specializing in local produce, baked goods, and prepared foods.
