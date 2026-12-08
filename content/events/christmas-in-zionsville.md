@@ -80,6 +80,8 @@ See the [Santa House Selfies guide](/events/selfies-with-santa).
 
 The Zionsville Chamber of Commerce offers horse-drawn carriage rides through the Village, presented by Sylo Apartments – Zionsville in partnership with SullivanMunce Cultural Center. The route starts at the Santa House at Cedar and Main and loops along Elm, Walnut, Fifth and Cedar Streets before returning to Main Street, passing Village homes and Century Structures, homes at least 100 years old.
 
+The December 13 rides replace the December 6 rides, which were canceled due to weather.
+
 See the [Vintage Village Carriage Rides guide](/events/vintage-village-carriage-rides).
 
 [↑ Back to schedule](#schedule)
