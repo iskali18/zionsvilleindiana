@@ -14,7 +14,7 @@ hero_position: "center 70%"
 photoCredit: "© ZionsvilleIndiana.com"
 featured: true
 tags: [holiday, family, shopping, concerts]
-lastUpdated: "2026-12-06"
+lastUpdated: "2026-12-07"
 faqs:
   - q: "When do Christmas events start in Zionsville in 2026?"
     a: "Christmas in Zionsville runs from Saturday, November 28 through Christmas Eve."
@@ -76,7 +76,7 @@ See the [Santa House Selfies guide](/events/selfies-with-santa).
 
 ### Vintage Village Carriage Rides
 
-**Saturday and Sunday, December 19–20, 2026 · 3:00–5:00 p.m. · Santa House, Cedar and Main Streets**
+**Sunday, December 13, and Saturday and Sunday, December 19–20, 2026 · 3:00–5:00 p.m. · Santa House, Cedar and Main Streets**
 
 The Zionsville Chamber of Commerce offers horse-drawn carriage rides through the Village, presented by Sylo Apartments – Zionsville in partnership with SullivanMunce Cultural Center. The route starts at the Santa House at Cedar and Main and loops along Elm, Walnut, Fifth and Cedar Streets before returning to Main Street, passing Village homes and Century Structures, homes at least 100 years old.
 
