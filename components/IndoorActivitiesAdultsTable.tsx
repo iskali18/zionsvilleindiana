@@ -17,7 +17,8 @@ import {
  *  Chips sit in two labeled rows. The first row (Drop-In, Classes and the free
  *  toggle) shortens the list; the "Activities" row is OR within
  *  itself. See filterActivities in
- *  lib/indoor-activities-adults.ts. Opens A to Z by name. The Destination and
+ *  lib/indoor-activities-adults.ts. Opens in the article's order (the `featured`
+ *  numbers), so each chip lists its entries in article order. The Destination and
  *  Where headers sort by their column; clicking the active header again flips
  *  between A to Z and Z to A. No Ages column: the guide is for adults, and the
  *  21+ places say so in their What to Expect line.
@@ -40,7 +41,7 @@ function SortIcon({ state }: { state: 'asc' | 'desc' | 'none' }) {
   )
 }
 export default function IndoorActivitiesAdultsTable() {
-  const [sortKey, setSortKey] = useState<SortKey>('name')
+  const [sortKey, setSortKey] = useState<SortKey | null>(null)
   const [sortDir, setSortDir] = useState<SortDir>('asc')
   const [active, setActive] = useState<Filter[]>([])
   const [freeOnly, setFreeOnly] = useState(false)
@@ -105,10 +106,9 @@ export default function IndoorActivitiesAdultsTable() {
       <div className="mb-5 space-y-3">
         <div>
           <p className="mb-1.5 text-sm text-stone-500">
-            <strong className="font-medium text-stone-700">Drop-In</strong> places don&rsquo;t
-            require signing up for a class.{' '}
-            <strong className="font-medium text-stone-700">Classes</strong> are ongoing programs
-            that need enrollment.
+            <strong className="font-medium text-stone-700">Drop-In:</strong> No sign-up needed.{' '}
+            <strong className="font-medium text-stone-700">Classes:</strong> Ongoing programs that
+            require enrollment.
           </p>
           <div className="flex flex-wrap items-center gap-2">
             {MODES.map((f) => (

@@ -23,7 +23,7 @@ export const CATEGORIES = [
   'Movies',
   'Museums',
   'Music Lessons',
-  'Shopping',
+  'Shopping & Browsing',
   'Sports & Fitness',
   'Volunteering',
 ] as const
@@ -57,7 +57,7 @@ export const INDOOR_ACTIVITIES: IndoorActivity[] = [
     name: 'Pins Mechanical Co.',
     anchor: 'pins-mechanical-co',
     where: 'Indianapolis',
-    what: 'Duckpin bowling and social games in the Bottleworks District',
+    what: 'Duckpin bowling and social games in the Bottleworks District, with select games available for free',
     types: ['Drop-In', 'Games & Arcades'],
     free: true,
     featured: 10,
@@ -120,7 +120,7 @@ export const INDOOR_ACTIVITIES: IndoorActivity[] = [
     name: 'Valkyrie\u2019s Vault',
     anchor: 'valkyries-vault',
     where: 'Brownsburg',
-    what: 'Tabletop gaming with rentable gaming tables and organized events',
+    what: 'Board games, card games & role-playing games',
     types: ['Drop-In', 'Games & Arcades'],
     free: false,
     featured: 60,
@@ -176,7 +176,7 @@ export const INDOOR_ACTIVITIES: IndoorActivity[] = [
     name: 'The Garage Food Hall',
     anchor: 'the-garage-food-hall',
     where: 'Indianapolis',
-    what: 'Explore international cuisines inside the former Coca-Cola bottling plant',
+    what: 'Choose from a variety of local and international cuisines inside the former Coca-Cola bottling plant',
     types: ['Drop-In', 'Food & Drink'],
     free: false,
     featured: 150,
@@ -204,7 +204,7 @@ export const INDOOR_ACTIVITIES: IndoorActivity[] = [
     anchor: 'twigs--tea',
     where: 'Fishers',
     what: 'Traditional afternoon tea with an adjoining boutique',
-    types: ['Drop-In', 'Food & Drink', 'Shopping'],
+    types: ['Drop-In', 'Food & Drink', 'Shopping & Browsing'],
     free: false,
     featured: 170,
   },
@@ -214,7 +214,7 @@ export const INDOOR_ACTIVITIES: IndoorActivity[] = [
     anchor: 'midland-arts--antiques-market',
     where: 'Indianapolis',
     what: 'A warehouse-style market featuring antiques and artwork from dealers across the Midwest',
-    types: ['Drop-In', 'Shopping'],
+    types: ['Drop-In', 'Shopping & Browsing'],
     free: false,
     featured: 190,
   },
@@ -223,7 +223,7 @@ export const INDOOR_ACTIVITIES: IndoorActivity[] = [
     anchor: 'gilleys-antique--decorator-mall',
     where: 'Plainfield',
     what: 'Discover vintage furnishings and architectural salvage for creative home projects',
-    types: ['Drop-In', 'Shopping'],
+    types: ['Drop-In', 'Shopping & Browsing'],
     free: false,
     featured: 200,
   },
@@ -231,8 +231,8 @@ export const INDOOR_ACTIVITIES: IndoorActivity[] = [
     name: 'Square Cat Vinyl',
     anchor: 'square-cat-vinyl',
     where: 'Indianapolis',
-    what: 'Browse records over coffee or catch a live musical performance',
-    types: ['Drop-In', 'Shopping', 'Concerts & Shows'],
+    what: 'Browse vinyl records, visit the coffee bar or attend live music performances',
+    types: ['Drop-In', 'Shopping & Browsing', 'Concerts & Shows'],
     free: false,
     featured: 210,
   },
@@ -240,8 +240,8 @@ export const INDOOR_ACTIVITIES: IndoorActivity[] = [
     name: 'Indy CD & Vinyl',
     anchor: 'indy-cd--vinyl',
     where: 'Indianapolis',
-    what: 'Browse new and used vinyl records or attend live music performances at the adjoining concert venue, The 808',
-    types: ['Drop-In', 'Shopping', 'Concerts & Shows'],
+    what: 'Shop for new and used vinyl records or catch a live performance at the adjoining concert venue, The 808',
+    types: ['Drop-In', 'Shopping & Browsing', 'Concerts & Shows'],
     free: false,
     featured: 220,
   },
@@ -250,7 +250,7 @@ export const INDOOR_ACTIVITIES: IndoorActivity[] = [
     anchor: 'comic-carnival',
     where: 'Indianapolis',
     what: 'Browse nearly half a million comic book back issues alongside new releases',
-    types: ['Drop-In', 'Shopping'],
+    types: ['Drop-In', 'Shopping & Browsing'],
     free: false,
     featured: 230,
   },
@@ -388,7 +388,7 @@ export const INDOOR_ACTIVITIES: IndoorActivity[] = [
     name: 'Newfields \u2014 Indianapolis Museum of Art',
     anchor: 'newfields--indianapolis-museum-of-art',
     where: 'Indianapolis',
-    what: 'Explore centuries of fine art alongside contemporary works and rotating exhibitions',
+    what: 'Explore fine art and rotating exhibitions, with pay-what-you-wish admission on first Thursdays',
     types: ['Drop-In', 'Museums'],
     free: true,
     featured: 380,
@@ -501,7 +501,7 @@ export const INDOOR_ACTIVITIES: IndoorActivity[] = [
     name: 'Hussey-Mayfield Memorial Public Library',
     anchor: 'hussey-mayfield-memorial-public-library',
     where: 'Zionsville \u00b7 Whitestown',
-    what: 'Free adult programs ranging from social gatherings to hands-on MakerStudio workshops',
+    what: 'Attend free adult programs and social gatherings or create projects in the MakerStudio',
     types: ['Drop-In', 'Classes', 'Libraries', 'Arts & Crafts'],
     free: true,
     featured: 520,
@@ -510,7 +510,7 @@ export const INDOOR_ACTIVITIES: IndoorActivity[] = [
     name: 'Carmel Clay Public Library',
     anchor: 'carmel-clay-public-library',
     where: 'Carmel',
-    what: 'Join crafting groups, attend literary programs or create projects in the Digital Media Lab',
+    what: 'Attend free literary programs, join crafting groups or create projects in the Digital Media Lab',
     types: ['Drop-In', 'Classes', 'Libraries', 'Arts & Crafts'],
     free: true,
     featured: 530,
@@ -519,7 +519,7 @@ export const INDOOR_ACTIVITIES: IndoorActivity[] = [
     name: 'Ignite Studio at Hamilton East Public Library',
     anchor: 'ignite-studio-at-hamilton-east-public-library',
     where: 'Fishers',
-    what: 'Experiment with art materials and specialized creative equipment in a 15,000-square-foot public studio',
+    what: 'Create art with free project kits, attend workshops or use specialized creative equipment',
     types: ['Drop-In', 'Classes', 'Libraries', 'Arts & Crafts'],
     free: true,
     featured: 540,
@@ -582,8 +582,12 @@ export type SortKey = 'name' | 'where'
 export type SortDir = 'asc' | 'desc'
 
 /** Sorted copy on the chosen column, A to Z ('asc') or Z to A ('desc'), with
- *  numbers read as numbers. Ties fall back to the name, A to Z. */
-export function sortActivities(key: SortKey, dir: SortDir = 'asc'): IndoorActivity[] {
+ *  numbers read as numbers. Ties fall back to the name, A to Z. With no column
+ *  chosen (null), the list follows `featured`, which matches the article order. */
+export function sortActivities(key: SortKey | null, dir: SortDir = 'asc'): IndoorActivity[] {
+  if (key === null) {
+    return [...INDOOR_ACTIVITIES].sort((a, b) => a.featured - b.featured)
+  }
   const compare = (x: string, y: string) =>
     x.localeCompare(y, 'en', { numeric: true, sensitivity: 'base' })
   const sign = dir === 'asc' ? 1 : -1
