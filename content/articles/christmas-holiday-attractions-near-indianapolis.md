@@ -8,7 +8,8 @@ hubOrder: 8
 draft: false
 hero_image: /images/articles/christmas-events-indianapolis-newfields-winterlights.webp
 hero_position: "center 35%"
-lastUpdated: "2026-12-06"
+hero_credit: "Winterlights at Newfields, Indianapolis · © ZionsvilleIndiana.com"
+lastUpdated: "2026-12-08"
 ctas:
   - label: See Christmas events in Zionsville
     href: /events/christmas-in-zionsville

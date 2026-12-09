@@ -39,7 +39,7 @@ This guide groups downtown Zionsville shops by category, including boutiques, ho
 ---
 
 <figure>
-  <img src="/images/events/southern-fancy-zionsville.webp" alt="Southern Fancy Boutique window display in downtown Zionsville featuring women’s clothing, evergreen garland, blue and white ornaments, and an illuminated Christmas tree." class="rounded-lg shadow-sm" />
+  <img src="/images/articles/southern-fancy-zionsville.webp" alt="Southern Fancy Boutique window display in downtown Zionsville featuring women’s clothing, evergreen garland, blue and white ornaments, and an illuminated Christmas tree." class="rounded-lg shadow-sm" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
     Southern Fancy Boutique on Main Street showcases winter fashions and festive window decorations during the Christmas shopping season in Zionsville.<br />
     <span class="not-italic">© ZionsvilleIndiana.com.</span>

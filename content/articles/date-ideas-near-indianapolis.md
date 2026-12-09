@@ -8,7 +8,8 @@ hubOrder: 110
 draft: false
 hero_image: /images/articles/candlelight-concert-scottish-rite-cathedral-indianapolis.webp
 hero_position: "center 47%"
-lastUpdated: "2026-11-13"
+hero_credit: "Candlelight Concert at the Scottish Rite Cathedral, Indianapolis · © ZionsvilleIndiana.com"
+lastUpdated: "2026-12-08"
 ctas:
   - label: See upcoming Zionsville events
     href: /events

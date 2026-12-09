@@ -8,10 +8,12 @@ import FallFarmComparison from '@/components/FallFarmComparison'
 import FallActivitiesTable from '@/components/FallActivitiesTable'
 import IndoorActivitiesTeensTable from '@/components/IndoorActivitiesTeensTable'
 import IndoorActivitiesKidsTable from '@/components/IndoorActivitiesKidsTable'
+import IndoorActivitiesAdultsTable from '@/components/IndoorActivitiesAdultsTable'
 import HolidayAttractionsTable from '@/components/HolidayAttractionsTable'
 import { DESTINATIONS } from '@/lib/fall-farms'
 import { INDOOR_ACTIVITIES } from '@/lib/indoor-activities-teens'
 import { INDOOR_ACTIVITIES as INDOOR_ACTIVITIES_KIDS } from '@/lib/indoor-activities-kids'
+import { INDOOR_ACTIVITIES as INDOOR_ACTIVITIES_ADULTS } from '@/lib/indoor-activities-adults'
 import { ATTRACTIONS } from '@/lib/holiday-attractions'
 import { ZCS_YEAR_PAGES } from '@/lib/zcs-calendar'
 import SeasonalGuidesStrip from '@/components/SeasonalGuidesStrip'
@@ -94,22 +96,33 @@ export default async function ArticlePage({ params }: Props) {
                     description: a.what,
                   })),
                 }
-              : slug === 'christmas-holiday-attractions-near-indianapolis'
+              : slug === 'indoor-things-to-do-adults'
                 ? {
-                    itemListName: 'Christmas lights and holiday attractions near Zionsville and Indianapolis',
-                    itemList: ATTRACTIONS.map((a) => ({
+                    itemListName: 'Indoor things to do for adults near Zionsville and NW Indianapolis',
+                    itemList: INDOOR_ACTIVITIES_ADULTS.map((a) => ({
                       name: a.name,
                       href: `#${a.anchor}`,
-                      description: a.highlights,
+                      description: a.what,
                     })),
                   }
-                : {})}
+                : slug === 'christmas-holiday-attractions-near-indianapolis'
+                  ? {
+                      itemListName: 'Christmas lights and holiday attractions near Zionsville and Indianapolis',
+                      itemList: ATTRACTIONS.map((a) => ({
+                        name: a.name,
+                        href: `#${a.anchor}`,
+                        description: a.highlights,
+                      })),
+                    }
+                  : {})}
         injectAt={
           slug === 'pumpkin-patches-corn-mazes-near-indianapolis'
             ? '<!-- FALL_FARM_COMPARISON -->'
             : slug === 'fall-activities-zionsville'
               ? '<!-- FALL_ACTIVITIES_TABLE -->'
-              : slug === 'indoor-things-to-do-tweens-teens' || slug === 'indoor-things-to-do-kids'
+              : slug === 'indoor-things-to-do-tweens-teens' ||
+                  slug === 'indoor-things-to-do-kids' ||
+                  slug === 'indoor-things-to-do-adults'
                 ? '<!-- INDOOR_ACTIVITIES_TABLE -->'
                 : slug === 'christmas-holiday-attractions-near-indianapolis'
                   ? '<!-- HOLIDAY_ATTRACTIONS_TABLE -->'
@@ -136,6 +149,7 @@ export default async function ArticlePage({ params }: Props) {
         )}
         {slug === 'indoor-things-to-do-tweens-teens' && <IndoorActivitiesTeensTable />}
         {slug === 'indoor-things-to-do-kids' && <IndoorActivitiesKidsTable />}
+        {slug === 'indoor-things-to-do-adults' && <IndoorActivitiesAdultsTable />}
         {slug === 'christmas-holiday-attractions-near-indianapolis' && <HolidayAttractionsTable />}
       </ArticleLayout>
     )

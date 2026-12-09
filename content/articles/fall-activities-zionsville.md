@@ -8,6 +8,7 @@ hubOrder: 920
 draft: false
 hero_image: /images/articles/fall-activities-zionsville.webp
 hero_position: "center 75%"
+hero_credit: "Zionsville Rail Trail, Zionsville · © ZionsvilleIndiana.com"
 lastUpdated: "2026-12-06"
 ctas:
   - label: See all Zionsville events
