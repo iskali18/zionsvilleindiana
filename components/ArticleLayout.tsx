@@ -163,6 +163,7 @@ export default function ArticleLayout({ meta, contentHtml, pathPrefix = '', chil
       <Header />
       <main>
         {meta.hero_image && !meta.hide_hero && (
+          <>
           <div className="relative h-72 sm:h-96 bg-stone-900 overflow-hidden">
             <Image
               src={meta.hero_image}
@@ -185,9 +186,10 @@ export default function ArticleLayout({ meta, contentHtml, pathPrefix = '', chil
               <h1 className="font-display text-3xl sm:text-4xl text-white font-bold leading-tight">
                 {meta.title}
               </h1>
+              {/* Desktop: credit sits on the photo, bottom right. */}
               {meta.hero_credit && (
                 <p
-                  className="absolute bottom-2 right-3 text-white/60 text-xs"
+                  className="hidden sm:block absolute bottom-2 right-3 text-white/60 text-xs"
                   style={{ textShadow: '0 1px 3px rgba(0,0,0,0.8)' }}
                 >
                   {meta.hero_credit}
@@ -195,6 +197,14 @@ export default function ArticleLayout({ meta, contentHtml, pathPrefix = '', chil
               )}
             </div>
           </div>
+          {/* Mobile: credit goes below the photo so a long credit can't run
+              into the H1. */}
+          {meta.hero_credit && (
+            <p className="sm:hidden px-4 pt-1.5 text-right text-xs text-stone-500">
+              {meta.hero_credit}
+            </p>
+          )}
+          </>
         )}
 
         <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10 print:py-0">
