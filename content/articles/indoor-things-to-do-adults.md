@@ -2,14 +2,14 @@
 title: "54 Indoor Things to Do for Adults Near Zionsville and Indianapolis"
 metaTitle: "54 Indoor Activities for Adults Near Zionsville & Indianapolis"
 metaDescription: "Discover 54 indoor activities for adults near Zionsville and Indianapolis, from social games and concerts to creative workshops, sports, and unique attractions."
-description: "A guide to indoor activities for adults near Zionsville and Indianapolis, featuring entertainment venues, recreational sports, creative classes, cultural attractions, and volunteer opportunities."
+description: "Drop-in activities, social games, indoor sports, specialty shops, museums, live performances, creative workshops, free library programs, and volunteer opportunities."
 category: "discovery"
 hubOrder: 85
 draft: false
 hero_image: /images/articles/indoor-things-to-do-adults-indianapolis-pins-mechanical.webp
 hero_position: "center 45%"
 hero_credit: "Pins Mechanical Co., Indianapolis · © ZionsvilleIndiana.com"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-10"
 ctas:
   - label: Explore more things to do in Zionsville
     href: /things-to-do

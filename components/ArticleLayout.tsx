@@ -3,7 +3,7 @@ import Image from 'next/image'
 import Header from '@/components/layout/Header'
 import Footer from '@/components/layout/Footer'
 import Breadcrumb from '@/components/ui/Breadcrumb'
-import FaqSection from '@/components/FaqSection'
+import FaqSection, { stripFaqLinks } from '@/components/FaqSection'
 import type { ArticleMeta, ItemListEntry } from '@/types'
 
 interface ArticleLayoutProps {
@@ -132,7 +132,7 @@ export default function ArticleLayout({ meta, contentHtml, pathPrefix = '', chil
         mainEntity: meta.faqs.map(({ q, a }) => ({
           '@type': 'Question',
           name: q,
-          acceptedAnswer: { '@type': 'Answer', text: a },
+          acceptedAnswer: { '@type': 'Answer', text: stripFaqLinks(a) },
         })),
       }
     : null
