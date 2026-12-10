@@ -9,7 +9,7 @@ startDate: "2026-12-13"
 endDate: "2026-12-25"
 occurrences: ["2026-12-13", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
 location: "Churches in Zionsville and Whitestown"
-image: /images/events/christmas-church-candles.webp
+image: /images/events/christmas-church-services-nativity-hero.webp
 imageAlt: "Three lit pillar candles on a wooden surface with warm golden lights and softly blurred stained-glass windows in the background."
 featured: true
 tags: [holiday]
