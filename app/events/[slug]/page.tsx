@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import type { ReactNode } from 'react'
 import { notFound, permanentRedirect } from 'next/navigation'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -368,6 +369,31 @@ function DowntownRestrooms() {
   )
 }
 
+/** Turns [text](url) in a map description into a link. Links to other sites
+ *  open in a new tab; everything else stays plain text. */
+function renderMapDescription(text: string): ReactNode[] {
+  const parts: ReactNode[] = []
+  let last = 0
+  for (const m of text.matchAll(/\[([^\]]+)\]\(([^)\s]+)\)/g)) {
+    const i = m.index ?? 0
+    if (i > last) parts.push(text.slice(last, i))
+    const external = m[2].startsWith('http')
+    parts.push(
+      <a
+        key={i}
+        href={m[2]}
+        className="text-brick-600 hover:underline"
+        {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+      >
+        {m[1]}
+      </a>
+    )
+    last = i + m[0].length
+  }
+  if (last < text.length) parts.push(text.slice(last))
+  return parts
+}
+
 const getLinkText = (url: string) => {
   const clean = url
     .replace(/^https?:\/\//, '')
@@ -623,7 +649,11 @@ export default async function EventPage({ params }: Props) {
                   (meta.mapHeading
                     ? null
                     : 'Use the map below to find public lots, street parking areas, and nearby restaurants. Blue P icons mark public parking lots, while green P icons mark street parking areas. Tap any pin for details or directions in Google Maps.')
-                return line ? <p className="text-sm text-stone-600 mb-4">{line}</p> : <div className="mb-4" />
+                return line ? (
+                  <p className="text-sm text-stone-600 mb-4">{renderMapDescription(line)}</p>
+                ) : (
+                  <div className="mb-4" />
+                )
               })()}
               <div className="aspect-video w-full overflow-hidden rounded-lg border border-stone-200 shadow-sm">
                 <iframe

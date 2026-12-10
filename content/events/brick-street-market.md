@@ -12,13 +12,14 @@ address: "340 S Main St"
 externalUrl: "https://business.zionsvillechamber.org/calendar/Details/2027-brick-street-market-1948640"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1oPINFddvaZW7YbNwGHytCoQpQVjN0no&ehbc=2E312F"
 mapTitle: "Brick Street Market — Map of Downtown Zionsville with Parking & Restaurants"
+mapDescription: "The map marks the stretch of Main Street where Brick Street Market takes place in orange. For additional parking locations and street parking information, see our [downtown parking map](https://www.google.com/maps/d/viewer?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA)."
 image: /images/events/brick-street-market-zionsville-hero.webp
 imageAlt: "Shoppers walking between vendor tents at Brick Street Market in downtown Zionsville, with a church steeple visible in the background."
 photoCredit: "© ZionsvilleIndiana.com"
 hero_position: "center 60%"
 featured: true
 tags: [market, shopping, outdoor, free, family, spring]
-lastUpdated: "2026-12-08"
+lastUpdated: "2026-12-10"
 faqs:
   - q: "When is Brick Street Market in 2027?"
     a: "Brick Street Market takes place Saturday, May 1, 2027, from 10:00 a.m. to 4:00 p.m."
