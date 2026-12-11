@@ -1,13 +1,13 @@
 ---
 title: "Brick Street Market"
-description: "An annual artisan and craft market on Zionsville’s historic brick Main Street."
+description: "An annual artisan and craft market in downtown Zionsville."
 metaTitle: "Brick Street Market 2027 | Zionsville, IN — May 1"
 metaDescription: "The 42nd annual Brick Street Market takes place on Main Street in Zionsville on Saturday, May 1, 2027, from 10 a.m. to 4 p.m. Admission is free."
 eventType: annual
 startDate: "2027-05-01"
 startDateTime: "2027-05-01T10:00:00-04:00"
 endDateTime: "2027-05-01T16:00:00-04:00"
-location: "Main Street, Downtown Zionsville"
+location: "Downtown Zionsville"
 address: "340 S Main St"
 externalUrl: "https://business.zionsvillechamber.org/calendar/Details/2027-brick-street-market-1948640"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1oPINFddvaZW7YbNwGHytCoQpQVjN0no&ehbc=2E312F"
@@ -43,13 +43,14 @@ The 42nd annual Brick Street Market is scheduled for Saturday, May 1, 2027, alon
 
 </div>
 
+<!-- SEASONAL_STRIP -->
+
 ## Event Details
 
 | Detail | Information |
 | :--- | :--- |
-| **Date** | Saturday, May 1, 2027 |
-| **Time** | 10:00 a.m.–4:00 p.m. |
-| **Location** | Main Street, downtown Zionsville |
+| **Date & Time** | Saturday, May 1, 2027 · 10:00 a.m.–4:00 p.m. |
+| **Location** | [Downtown Zionsville](https://maps.app.goo.gl/KSYAVrP4pJHrcZXS7) |
 | **Admission** | Free |
 | **Organizer** | Zionsville Chamber of Commerce |
 
@@ -79,12 +80,6 @@ The Zionsville Chamber of Commerce carefully selects vendors specializing in han
 Food vendors at previous markets have served barbecue, pizza, sandwiches, international dishes, coffee, desserts, and other refreshments.
 
 [See more information about the 2027 Brick Street Market →](https://business.zionsvillechamber.org/calendar/Details/2027-brick-street-market-1948640)
-
-## Parking
-
-Public parking in downtown Zionsville is available along side streets and in several lots throughout the Village. The public parking lot at the northwest corner of Main Street and Sycamore Street is accessible from First Street. Additional public parking is available at Lions Park.
-
-See the [downtown parking guide](/downtown#parking) for parking locations.
 
 ## Where to Eat Near Brick Street Market
 

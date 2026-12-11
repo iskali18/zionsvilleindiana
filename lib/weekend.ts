@@ -97,6 +97,27 @@ function clockTime(iso?: string): string | undefined {
   return `${hours % 12 || 12}:${match[2]} ${hours < 12 ? 'AM' : 'PM'}`
 }
 
+/** Indiana's UTC offset on a date: "-04:00" during daylight saving time,
+ *  "-05:00" otherwise. */
+export function indianaOffset(ymd: string): string {
+  const name = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Indiana/Indianapolis',
+    timeZoneName: 'longOffset',
+  })
+    .formatToParts(new Date(`${ymd}T17:00:00Z`))
+    .find((part) => part.type === 'timeZoneName')?.value
+  return name?.match(/[+-]\d{2}:\d{2}/)?.[0] ?? '-05:00'
+}
+
+/** A frontmatter datetime moved to another date, keeping its time of day and
+ *  using that date's own offset, so a March event repeated in June isn't an
+ *  hour off: "2027-03-11T16:00:00-05:00" on 2027-06-10 ->
+ *  "2027-06-10T16:00:00-04:00". */
+export function moveToDate(dateTime: string, ymd: string): string {
+  const time = dateTime.match(/T\d{2}:\d{2}(?::\d{2})?/)?.[0]
+  return time ? `${ymd}${time}${indianaOffset(ymd)}` : ymd
+}
+
 /** The time for an event card or Coming Up row ("5–9 PM"), only for a
  *  one-day event with a set time. Events with several dates, repeating
  *  dates, or hours that differ by day show the date alone, since one time
@@ -233,7 +254,7 @@ const GUIDE_PAGES = ['christmas-in-zionsville', 'christmas-church-services']
  *  schema on /events/[slug]. A repeating event is marked up for its first
  *  date this weekend, at its usual time of day. */
 function featuredEventSchema(event: EventMeta, firstDate: string, repeats: boolean) {
-  const onDate = (dt?: string) => (dt ? `${firstDate}${dt.slice(10)}` : undefined)
+  const onDate = (dt?: string) => (dt ? moveToDate(dt, firstDate) : undefined)
   const startDate = repeats ? onDate(event.startDateTime) ?? firstDate : event.startDateTime ?? toIso(event.startDate)
   const endDate = repeats
     ? onDate(event.endDateTime)
@@ -265,11 +286,15 @@ function featuredEventSchema(event: EventMeta, firstDate: string, repeats: boole
     },
     ...(event.image && { image: `${SITE}${event.image}` }),
     url: href.startsWith('http') ? href : `${SITE}${href}`,
-    organizer: {
-      '@type': 'Organization',
-      name: 'Zionsville Indiana',
-      url: SITE,
-    },
+    // The event's real organizer from frontmatter, as on /events/[slug]. Left
+    // out when the event doesn't name one, rather than crediting this website.
+    ...(event.organizer && {
+      organizer: {
+        '@type': 'Organization',
+        name: event.organizer,
+        ...(event.organizerUrl && { url: event.organizerUrl }),
+      },
+    }),
   }
 }
 

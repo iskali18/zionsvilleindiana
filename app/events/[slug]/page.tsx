@@ -23,7 +23,7 @@ import {
   relatedEventAnchor,
   relatedEventDays,
 } from '@/lib/content'
-import { timeRange, toIso, todayIso } from '@/lib/weekend'
+import { timeRange, toIso, todayIso, moveToDate } from '@/lib/weekend'
 import type { RelatedEvent } from '@/types'
 import ChristmasEventTable from '@/components/ChristmasEventTable'
 import SantaFireTruckSchedule from '@/components/SantaFireTruckSchedule'
@@ -119,8 +119,9 @@ function resolveOccurrenceDates(
   const next = nextOccurrence(meta.occurrences)
   if (!next) return meta
 
-  // "2026-08-29T09:00:00-04:00" -> "2026-09-26T09:00:00-04:00"
-  const withDate = (dt?: string) => (dt ? next + dt.slice(10) : dt)
+  // "2027-03-11T16:00:00-05:00" -> "2027-06-10T16:00:00-04:00": same time of
+  // day, with the new date's daylight saving offset.
+  const withDate = (dt?: string) => (dt ? moveToDate(dt, next) : dt)
 
   return {
     ...meta,

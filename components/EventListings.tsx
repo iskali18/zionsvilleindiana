@@ -87,7 +87,7 @@ export function ComingUpList({ events }: { events: EventMeta[] }) {
               {event.soldOut && (
                 <p className="text-xs font-semibold uppercase tracking-wide text-brick-600 mb-0.5">Sold Out</p>
               )}
-              <p className="text-xs text-brick-600 font-medium mb-0.5">
+              <p className="text-xs text-stone-500 font-medium mb-0.5">
                 {(event.occurrences?.length ? formatOccurrenceList(event.occurrences) : null) ??
                   event.recurrenceLabel ??
                   formatRunDates(event.startDate, event.endDate)}

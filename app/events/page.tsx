@@ -18,15 +18,35 @@ import { getUpcomingEvents, buildEventSchema, indianaDate, matchEventToSlug } fr
 import { formatShortDate, formatDateRange, todayIso, toIso, fitNames, timeRange, eventCardTime } from '@/lib/weekend'
 import SeasonalGuidesStrip from '@/components/SeasonalGuidesStrip'
 
-const FALLBACK_DESCRIPTION =
-  'Find upcoming events in Zionsville, Indiana for 2026 — the Farmers Market, Fall Festival, Brick Street Market, community gatherings, and more.'
+/** The year or years the listed events fall in: "2026", or "2026–2027" once
+ *  next year's events are listed. Starts at the current year and runs to the
+ *  latest year among the featured events, so it updates on its own. */
+function eventYears(): string {
+  const today = todayIso()
+  const first = Number(today.slice(0, 4))
+  let last = first
+  for (const e of getFeaturedEvents(30).filter((e) => !e.perennial)) {
+    const dates = [
+      toIso(e.startDate),
+      ...(e.endDate ? [toIso(e.endDate)] : []),
+      ...(e.occurrences ?? []).map(toIso),
+    ]
+    for (const d of dates) {
+      if (d >= today) last = Math.max(last, Number(d.slice(0, 4)))
+    }
+  }
+  return last > first ? `${first}–${last}` : `${first}`
+}
+
+const fallbackDescription = () =>
+  `Find upcoming events in Zionsville, Indiana for ${eventYears()} — the Farmers Market, Fall Festival, Brick Street Market, community gatherings, and more.`
 
 /** Longest description that shows in full in Google results. */
 const DESCRIPTION_LIMIT = 160
 
 /** Names the next few featured events with their dates, so the Google snippet
  *  shows what's actually coming up. Rebuilt with the page once a day. Falls
- *  back to the fixed description when no dated events are listed. */
+ *  back to a general description when no dated events are listed. */
 function upcomingDescription(): string {
   const today = todayIso()
   const events = getFeaturedEvents(30)
@@ -61,13 +81,13 @@ function upcomingDescription(): string {
       (shown) =>
         `Upcoming Zionsville events: ${shown.join(', ')}${shown.length > 1 ? ',' : ''} and more, plus the community calendar.`,
       3
-    ) ?? FALLBACK_DESCRIPTION
+    ) ?? fallbackDescription()
   )
 }
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: 'Zionsville Indiana Events 2026 Calendar',
+    title: `Zionsville Indiana Events ${eventYears()} Calendar`,
     description: upcomingDescription(),
     alternates: { canonical: 'https://zionsvilleindiana.com/events' },
   }
@@ -80,6 +100,7 @@ const BADGE_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'S
 
 export default async function EventsPage() {
   const featuredEvents = getFeaturedEvents(30, { featuredFirst: true })
+  const years = eventYears()
   const calendarEvents = await getUpcomingEvents(24)
   // Includes series items whose cards aren't showing yet, so their calendar
   // entries still link.
@@ -97,7 +118,7 @@ export default async function EventsPage() {
   const featuredSchema = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'Zionsville Indiana Events 2026',
+    name: `Zionsville Indiana Events ${years}`,
     itemListElement: featuredEvents.map((e, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -125,7 +146,7 @@ export default async function EventsPage() {
         <Breadcrumb items={[{ label: 'Events', href: '/events' }]} />
 
         <div className="mt-6 mb-4">
-          <h1 className="font-display text-4xl text-stone-900">Zionsville Events 2026</h1>
+          <h1 className="font-display text-4xl text-stone-900">Zionsville Events {years}</h1>
         </div>
 
         {/* Intro — targets "zionsville indiana events" */}
