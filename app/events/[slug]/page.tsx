@@ -363,7 +363,7 @@ function DowntownRestrooms() {
         Street and Sycamore Street, just south of The Friendly Tavern. They are open daily from
         7:00 a.m. to 10:00 p.m., with extended hours during special events. The facilities include
         separate men’s and women’s restrooms and a wheelchair-accessible restroom with a baby
-        changing table.
+        changing table. Additional portable restrooms are typically available during major events.
       </p>
       <div className="clear-both" />
     </div>
