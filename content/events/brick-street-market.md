@@ -16,7 +16,7 @@ mapDescription: "The map marks the stretch of Main Street where Brick Street Mar
 image: /images/events/brick-street-market-zionsville-hero.webp
 imageAlt: "Shoppers walking between vendor tents at Brick Street Market in downtown Zionsville, with a church steeple visible in the background."
 photoCredit: "© ZionsvilleIndiana.com"
-hero_position: "center 60%"
+hero_position: "center 70%"
 featured: true
 tags: [market, shopping, outdoor, free, family, spring]
 lastUpdated: "2026-12-10"

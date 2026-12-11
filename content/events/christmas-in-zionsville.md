@@ -1,8 +1,8 @@
 ---
 title: "Christmas in Zionsville"
-description: "A season of holiday events across Zionsville from late November through Christmas Eve, including Santa visits, holiday markets, concerts, Nutcracker productions and church Christmas events."
+description: "A season of holiday events across Zionsville from late November through Christmas Eve, including Santa visits, holiday markets, Nutcracker productions and church Christmas events."
 metaTitle: "Christmas in Zionsville 2026: Holiday Events & Activities"
-metaDescription: "Find 2026 Christmas events in Zionsville — Santa visits, holiday markets, concerts, The Nutcracker, shopping nights and family events."
+metaDescription: "Find 2026 Christmas events in Zionsville — Santa visits, holiday markets, The Nutcracker, shopping nights and family events."
 eventType: annual
 schemaType: WebPage
 startDate: "2026-11-28"
@@ -13,8 +13,8 @@ imageAlt: "Exterior of the Brick Street Inn at night in Zionsville, Indiana, dec
 hero_position: "center 70%"
 photoCredit: "© ZionsvilleIndiana.com"
 featured: true
-tags: [holiday, family, shopping, concerts]
-lastUpdated: "2026-12-07"
+tags: [holiday, family, shopping]
+lastUpdated: "2026-12-11"
 faqs:
   - q: "When do Christmas events start in Zionsville in 2026?"
     a: "Christmas in Zionsville runs from Saturday, November 28 through Christmas Eve."
@@ -23,14 +23,14 @@ faqs:
   - q: "Are there Nutcracker performances in Zionsville in 2026?"
     a: "Yes. Central Indiana Dance Ensemble performs The Nutcracker December 11–13, and Metropolitan Youth Ballet follows December 18–20. Both productions are at the STAR Bank Performing Arts Center, and tickets for each are sold through the company’s own ticket page."
   - q: "Are Christmas events in Zionsville free?"
-    a: "The calendar includes both free and ticketed events. Santa House Selfies, Ladies’ Night, the Christmas Crawl, Lincoln Lights, Santa’s Fire Truck Ride, the Luminary Walk at Elm Street Green, and the Winter Solstice Hike are free to attend. Both Nutcracker productions, An Afternoon with Santa and Back to Bethlehem are ticketed."
+    a: "The calendar includes both free and ticketed events. Santa House Selfies, the Christmas Crawl, Lincoln Lights, Santa’s Fire Truck Ride, the Luminary Walk at Elm Street Green, and the Winter Solstice Hike are free to attend. Both Nutcracker productions, An Afternoon with Santa and Back to Bethlehem are ticketed."
   - q: "Where do Christmas events in Zionsville take place?"
-    a: "Christmas in the Village events are held downtown along Main Street and the surrounding Village streets. The ZCHS holiday concert and both Nutcracker productions are at the STAR Bank Performing Arts Center on Mulberry Street, the Teeny Tiny Art Market is at SullivanMunce Cultural Center, An Afternoon with Santa is at Traders Point Creamery, and church events are at their own venues."
+    a: "Christmas in the Village events are held downtown along Main Street and the surrounding Village streets. Both Nutcracker productions are at the STAR Bank Performing Arts Center on Mulberry Street, the Teeny Tiny Art Market is at SullivanMunce Cultural Center, An Afternoon with Santa is at Traders Point Creamery, and church events are at their own venues."
   - q: "Who organizes Christmas in the Village?"
     a: "The Zionsville Chamber of Commerce organizes Christmas in the Village, with individual events hosted by the Chamber, Main Street Zionsville, and Zionsville Parks & Recreation."
 ---
 
-Christmas in Zionsville runs from late November through Christmas Eve. The season takes in the Chamber of Commerce’s downtown **Christmas in the Village** program, Zionsville Parks and Recreation’s **Winterfest** events, holiday concerts and productions of *The Nutcracker* at the STAR Bank Performing Arts Center, a seasonal art market at SullivanMunce Cultural Center, and Christmas events hosted by local churches.
+Christmas in Zionsville runs from late November through Christmas Eve. The season takes in the Chamber of Commerce’s downtown **Christmas in the Village** program, Zionsville Parks and Recreation’s **Winterfest** events, productions of *The Nutcracker* at the STAR Bank Performing Arts Center, a seasonal art market at SullivanMunce Cultural Center, and Christmas events hosted by local churches.
 
 <div class="bg-amber-50 border-l-4 border-amber-400 rounded-r-lg px-6 py-5 my-8">
 
@@ -38,7 +38,7 @@ Christmas in Zionsville runs from late November through Christmas Eve. The seaso
 
 - **Santa visits the Santa House** on December 12–13 and 19–20, from 11:00 a.m. to 3:00 p.m.
 - **Children can drop off letters to Santa** at the Santa mailbox inside the CENTURY 21 Scheetz office and receive personalized replies by mail.
-- **Ladies’ Night and Christmas Crawl** feature evening shopping, dining and seasonal specials in downtown Zionsville on December 10 and 17, respectively.
+- **Christmas Crawl** features evening shopping, dining and seasonal specials in downtown Zionsville on December 17.
 - **Two Nutcracker productions play the STAR Bank PAC** on consecutive December weekends.
 - **Santa rides through Zionsville neighborhoods on a fire truck** each evening from December 10 through Christmas Eve.
 
@@ -86,26 +86,6 @@ See the [Vintage Village Carriage Rides guide](/events/vintage-village-carriage-
 
 [↑ Back to schedule](#schedule)
 
-### Ladies’ Night {#ladies-night}
-
-**Thursday, December 10, 2026 · 5:00–9:00 p.m.**
-
-Ladies’ Night is an evening shopping and dining event hosted by the Zionsville Chamber of Commerce as part of Christmas in the Village. Participating businesses offer Ladies’ Night specials, and visitors can stop at [Downtown Zionsville restaurants](/articles/downtown-zionsville-restaurants) for an appetizer, dinner, or dessert.
-
-See the [Ladies’ Night guide](/events/ladies-night).
-
-[↑ Back to schedule](#schedule)
-
-### Santa’s Stag Night {#santas-stag-night}
-
-**Thursday, December 10, 2026 · 5:00–9:00 p.m. · Zionsville Underground**
-
-Santa’s Stag Night is an evening for men at Zionsville Underground, located beneath Noah Grant’s in the Carter Building. Cocktails, beer, wine, and football viewing are part of the event, which takes place alongside Ladies’ Night.
-
-See the [Santa’s Stag Night guide](/events/santas-stag-night).
-
-[↑ Back to schedule](#schedule)
-
 ### Christmas Crawl
 
 **Thursday, December 17, 2026 · 5:00–9:00 p.m. · Ages 21+**
@@ -116,7 +96,7 @@ See the [Christmas Crawl guide](/events/christmas-crawl).
 
 [↑ Back to schedule](#schedule)
 
-## Holiday Art, Concerts and Performances
+## Holiday Art and Performances
 
 Several of the season’s larger events take place away from Main Street.
 
@@ -131,18 +111,6 @@ SullivanMunce Cultural Center
 SullivanMunce Cultural Center’s Teeny Tiny Art Market features original artwork measuring 6 by 6 inches or smaller.
 
 See the [Teeny Tiny Art Market guide](/events/teeny-tiny-art-market).
-
-[↑ Back to schedule](#schedule)
-
-### ZCHS Holiday Concerts
-
-**STAR Bank Performing Arts Center, 1000 Mulberry St.**
-
-Zionsville Community High School’s choral groups have a holiday concert scheduled:
-
-- **Choral Holiday Concert · Tuesday, December 8 · 7:00 p.m.**
-
-Tickets and details are on the [STAR Bank PAC calendar](https://zionsvillepac.ludus.com/index.php?sections=events).
 
 [↑ Back to schedule](#schedule)
 
@@ -302,7 +270,7 @@ See the [Back to Bethlehem event page](https://www.zpc.org/event/24467474-2026-1
 
 On most days, free public parking is available in lots at the northwest corner of **Main Street and Sycamore Street** and the southwest corner of **Main Street and Pine Street**. Additional parking is available along nearby streets and in public lots throughout the Village. See the [downtown parking section](/downtown#parking) for details.
 
-Public restrooms are located in the public lot at the northwest corner of Main Street and Sycamore Street, just south of the Friendly Tavern, and are open daily from 7:00 a.m. to 10:00 p.m., with extended hours during special events. The facilities include separate men’s and women’s restrooms and a wheelchair-accessible restroom with a baby changing table.
+Public restrooms are located in the public lot at the northwest corner of Main Street and Sycamore Street, just south of the Friendly Tavern, and are open daily from 7:00 a.m. to 10:00 p.m., with extended hours during special events. The facilities include separate men’s and women’s restrooms and a wheelchair-accessible restroom with a baby changing table. Additional portable restrooms are typically available during major events.
 
 The STAR Bank Performing Arts Center and area churches are outside the Main Street event area and offer on-site parking. SullivanMunce Cultural Center is also outside the Main Street event area, with street parking nearby.
 
