@@ -18,10 +18,8 @@ location: "Downtown Zionsville"
 address: "Main Street"
 externalUrl: "https://www.facebook.com/mainstreetZionsville"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
-image: /images/events/zionsville-sip-stroll-and-shop.webp
-imageAlt: "Evening shopping along Main Street in downtown Zionsville"
-photoCredit: "© ZionsvilleIndiana.com"
-photoCreditHeroOnly: false
+image: /images/events/sip-stroll-and-shop-hero.webp
+imageAlt: "Three women walking along a sidewalk with drinks and colorful shopping bags."
 featured: true
 tags: [shopping, free, food]
 lastUpdated: "2026-12-10"

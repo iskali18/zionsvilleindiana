@@ -1,5 +1,5 @@
 ---
-title: "Noon Year’s Eve in Zionsville"
+title: "Noon Year’s Eve"
 description: "Count down to 2027 at noon with music, dancing, snacks, and family activities at Zionsville Town Hall."
 metaTitle: "Noon Year’s Eve 2026 | Dec. 31 at Zionsville Town Hall"
 metaDescription: "Noon Year’s Eve at Zionsville Town Hall, Dec. 31, 11:00 a.m.–1:00 p.m.: music, dancing, snacks, and a countdown to noon for families. Registration required."
