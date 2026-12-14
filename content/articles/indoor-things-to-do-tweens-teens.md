@@ -9,13 +9,13 @@ draft: false
 hero_image: /images/articles/indoor-activities-tweens-teens-zionsville-go-kart.webp
 hero_credit: "© ZionsvilleIndiana.com"
 hero_position: "center 65%"
-lastUpdated: "2026-12-06"
+lastUpdated: "2026-12-13"
 ctas:
   - label: See all Zionsville events
     href: /events
 faqs:
   - q: "What are some indoor things to do for older kids and teens near Zionsville?"
-    a: "Options near Zionsville and Indianapolis include indoor slides at Slick City in Brownsburg, climbing at Hoosier Heights, laser tag at Laser Flash in Carmel, karting at Fastimes, escape rooms, bowling, pottery painting, cat cafes and indoor sports such as pickleball and batting cages."
+    a: "Options near Zionsville and Indianapolis range from indoor slides, climbing, laser tag, and go-karts to escape rooms, bowling, pottery painting, cat cafés, and indoor sports. Libraries offer free teen programs, and local studios and schools offer ongoing classes in music, dance, theater, cooking, and martial arts."
   - q: "Are there free indoor activities for teens near Zionsville?"
     a: "Yes. Hussey-Mayfield Memorial Public Library in Zionsville, Carmel Clay Public Library, Westfield Washington Public Library, Lebanon Public Library and Brownsburg Public Library all offer free teen programs, and SullivanMunce Cultural Center in Zionsville has free museum and gallery admission."
   - q: "Which indoor activities can teens do without signing up for a class?"
@@ -33,6 +33,17 @@ Whether you’re looking for indoor activities for older kids and teens on a rai
 Ages are based on published guidelines when available. Many locations also offer activities for younger children, making them useful for families with siblings of different ages. For activities geared toward younger children, explore our guide to [indoor things to do for kids near Zionsville](/articles/indoor-things-to-do-kids).
 
 <!-- INDOOR_ACTIVITIES_TABLE -->
+
+Use the interactive map below to explore indoor activities near Zionsville and Indianapolis. Select a marker to view the location and details.
+
+<div class="aspect-[4/3] sm:aspect-[16/10] rounded-lg overflow-hidden border border-stone-200 bg-stone-100 my-6">
+  <iframe
+    src="https://www.google.com/maps/d/embed?mid=1T6QM2MFfeU-rEULZNIaNe98aiTZLM9E&ehbc=2E312F"
+    title="Map of indoor things to do for older kids and teens near Zionsville and Indianapolis"
+    loading="lazy"
+    class="w-full h-full"
+  ></iframe>
+</div>
 
 ## Drop-In & One-Time Activities
 
@@ -61,7 +72,7 @@ Tickets are sold in 90- or 120-minute sessions, and guests under 18 need a waive
     <img src="/images/articles/indoor-activities-tweens-teens-zionsville-hoosier-heights.webp" alt="Young climber bouldering on an overhang wall while another child uses an auto-belay at Hoosier Heights near Zionsville." class="rounded-lg shadow-sm cursor-zoom-in" />
   </a>
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Hoosier Heights in Carmel offers unroped bouldering on overhangs and automated belay systems, providing an indoor climbing option for tweens and teens near Zionsville. Photo by © ZionsvilleIndiana.com
+    Hoosier Heights in Carmel offers unroped bouldering on overhangs and automated belay systems, providing an indoor climbing option near Zionsville. © ZionsvilleIndiana.com
   </figcaption>
 </figure>
 
@@ -119,7 +130,7 @@ Entry is free, with rides and games purchased through prepaid Play Cards or attr
 <figure class="my-8">
   <video src="/videos/articles/indoor-things-to-do-kids-malibu-jacks-rides.mp4" poster="/images/articles/indoor-things-to-do-kids-malibu-jacks-rides-poster.webp" autoplay muted loop playsinline controls preload="metadata" aria-label="Riders on the Twist N’ Shout coaster circling a lighted track at Malibu Jack’s indoor amusement park in Lafayette." class="w-full h-auto rounded"></video>
   <figcaption class="text-sm text-stone-600 italic mt-2">
-    The Twist N’ Shout coaster at Malibu Jack’s, an indoor amusement park in Lafayette. Video by © ZionsvilleIndiana.com
+    The Twist N’ Shout coaster at Malibu Jack’s, an indoor amusement park in Lafayette. © ZionsvilleIndiana.com
   </figcaption>
 </figure>
 
@@ -142,7 +153,7 @@ Visitors can choose one-hour, two-hour, day or weekend passes with unlimited vir
       <img src="/images/articles/indoor-things-to-do-tweens-teens-press-play-gaming-lounge-lounge-area-med.webp" alt="Lounge seating area at Press Play Gaming Lounge in Brownsburg, Indiana, with couches, tables and large television screens." width="1800" height="1200" class="w-full h-auto rounded-lg shadow-sm cursor-zoom-in" />
     </a>
     <figcaption class="text-xs text-stone-500 italic mt-2">
-      The lounge area at Press Play Gaming Lounge in Brownsburg features spacious couches, tables and large television screens where parents can relax while their children play. Photo by © ZionsvilleIndiana.com
+      The lounge area at Press Play Gaming Lounge in Brownsburg features spacious couches, tables and large television screens where parents can relax while their children play. © ZionsvilleIndiana.com
     </figcaption>
   </figure>
   <figure class="m-0">
@@ -150,7 +161,7 @@ Visitors can choose one-hour, two-hour, day or weekend passes with unlimited vir
       <img src="/images/articles/indoor-things-to-do-tweens-teens-press-play-gaming-lounge-arcade-med.webp" alt="Arcade at Press Play Gaming Lounge in Brownsburg, Indiana, with bowling, basketball, water shooting and racing games." width="1800" height="1200" class="w-full h-auto rounded-lg shadow-sm cursor-zoom-in" />
     </a>
     <figcaption class="text-xs text-stone-500 italic mt-2">
-      The arcade at Press Play Gaming Lounge features a variety of games, from basketball and bowling to racing simulators and water shooting games. Photo by © ZionsvilleIndiana.com
+      The arcade at Press Play Gaming Lounge features a variety of games, from basketball and bowling to racing simulators and water shooting games. © ZionsvilleIndiana.com
     </figcaption>
   </figure>
 </div>
@@ -211,7 +222,7 @@ Royal Pin Woodland has 70 bowling lanes, an arcade with more than 40 games, a tw
     <img src="/images/articles/indoor-activities-tweens-teens-zionsville-imax.webp" alt="Giant IMAX screen inside the Indiana State Museum theater in Indianapolis." class="rounded-lg shadow-sm cursor-zoom-in" />
   </a>
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    A view from inside the IMAX Theater at the Indiana State Museum in Indianapolis. Photo by © ZionsvilleIndiana.com
+    A view from inside the IMAX Theater at the Indiana State Museum in Indianapolis. © ZionsvilleIndiana.com
   </figcaption>
 </figure>
 
@@ -230,7 +241,7 @@ The oversized screen and powerful surround sound are noticeably different from a
 **Racing History & STEM · Recommended ages 6 through adult**  
 **Location:** [4750 W. 16th St., Indianapolis, IN 46222](https://maps.app.goo.gl/nHh2yBVLVjYGd2Zj6)
 
-The Indianapolis Motor Speedway Museum reopened in 2025 after a major renovation, with galleries exploring the cars, drivers, engineering and history of the Indianapolis 500. The Qualifying Zone is the most interactive area, with racing simulators, a pit stop challenge, a strategy challenge and a dissected race car that shows how its components work together. The Starting Line Experience recreates the beginning of the race on a large LED screen.
+The Indianapolis Motor Speedway Museum reopened after a major renovation, with galleries exploring the cars, drivers, engineering and history of the Indianapolis 500. The Qualifying Zone is the most interactive area, with racing simulators, a pit stop challenge, a strategy challenge and a dissected race car that shows how its components work together. The Starting Line Experience recreates the beginning of the race on a large LED screen.
 
 The Innovation Workshop hosts scheduled K–12 STEAM programs, including field trips and camps, and track tours such as Kiss the Bricks run when track activity allows. Children under 5 are admitted free, Indiana Access Pass holders pay $5 in person, and Bank of America cardholders get free admission the first full weekend of each month through Museums on Us.
 
@@ -252,7 +263,7 @@ Nine Lives Cat Cafe · [1315 Shelby St., Indianapolis, IN 46203](https://maps.ap
     <img src="/images/articles/indoor-activities-tweens-teens-zionsville-smitten-kitten.webp" alt="Child interacts with cats inside the Smitten Kitten cat lounge in Fishers, Indiana." class="rounded-lg shadow-sm cursor-zoom-in" />
   </a>
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    The cat lounge at Smitten Kitten in Fishers gives visitors time to relax and interact with adoptable cats. Photo by © ZionsvilleIndiana.com
+    The cat lounge at Smitten Kitten in Fishers gives visitors time to relax and interact with adoptable cats. © ZionsvilleIndiana.com
   </figcaption>
 </figure>
 
@@ -297,7 +308,7 @@ The reservable batting lanes are intended for individual or team practice rather
 
 Pottery By You is a walk-in art studio where visitors choose a project and create at their own pace. Pottery painting is the studio’s main activity, with more than 400 ready-to-paint pottery pieces to choose from, along with paints and specialty glazes. Staff glaze and fire finished pottery, which is typically ready to pick up about a week later. Project prices vary, with pottery pricing including the piece, supplies and firing.
 
-Tweens and teens can also try fused glass, make distressed wood signs or pour their own candles in a choice of more than 100 scents. For fused glass, children 8 and older can work independently at the glass table. Younger children can work on projects with a parent, but for families bringing a younger sibling, we recommend ages 5 and older as a practical starting point.
+Visitors can also try fused glass, make distressed wood signs or pour their own candles in a choice of more than 100 scents. For fused glass, children 8 and older can work independently at the glass table. Younger children can work on projects with a parent, but for families bringing a younger sibling, we recommend ages 5 and older as a practical starting point.
 
 [Visit Pottery By You →](https://potterybyyou.com/)
 
@@ -440,7 +451,7 @@ Programs progress by age: Rookies is designed for ages 6–7, Rock 101 for ages 
 <figure class="my-8">
   <img src="/images/articles/indoor-activities-tweens-teens-zionsville-bach2rock.webp" alt="Students perform together on stage at Bach to Rock music school in Zionsville." width="1800" height="1200" class="w-full h-auto rounded" />
   <figcaption class="text-sm text-stone-600 italic mt-2">
-    Students perform as a band at Bach to Rock in Zionsville, where group programs include bands, Glee Club, songwriting and music production. Photo by © ZionsvilleIndiana.com
+    Students perform as a band at Bach to Rock in Zionsville, where group programs include bands, Glee Club, songwriting and music production. © ZionsvilleIndiana.com
   </figcaption>
 </figure>
 
@@ -460,7 +471,7 @@ The school also offers workshops, camps and opportunities to record music in the
 **Music Instruction · Ages 6 months through adult**  
 **Location:** [271 Merchants Square Dr., A-118, Carmel, IN 46032](https://maps.app.goo.gl/utUn8aieGuUE75PQ9)
 
-Musicologie emphasizes individualized private instruction while giving tweens and teens several ways to perform and play with other musicians. Students work with the same teacher each week on a curriculum based on their goals, whether they are learning for fun, preparing for a competition or developing more advanced skills. Private lessons are available in piano, voice, guitar, bass, drums, violin, ukulele and other instruments.
+Musicologie emphasizes individualized private instruction while giving students several ways to perform and play with other musicians. Students work with the same teacher each week on a curriculum based on their goals, whether they are learning for fun, preparing for a competition or developing more advanced skills. Private lessons are available in piano, voice, guitar, bass, drums, violin, ukulele and other instruments.
 
 Students who want a group experience can join RockStars beginning at age 7, where they rehearse and perform with a band. Musicologie also offers open mics, concerts, workshops and an All Stars concert for more advanced students. Its Musicologie Junior program serves younger children beginning at 6 months. Scholarships are also available for music lessons.
 
@@ -516,7 +527,7 @@ Teens can also start ballet without entering the leveled youth program. Teen/Adu
 **Dance · Ages 2–18**  
 **Location:** [1630 E. Northfield Dr., Ste. 100, Brownsburg, IN 46112](https://maps.app.goo.gl/VCegmWWDJbBgnqCg6)
 
-Sister Act Dance Academy offers ballet, tap, jazz, hip hop, contemporary and lyrical dance, with instruction beginning at age 2 and extending through pre-professional levels. Older kids and teens can take recreational classes across several styles and progress into more advanced training as their skills develop.
+Sister Act Dance Academy offers ballet, tap, jazz, hip hop, contemporary and lyrical dance, with instruction beginning at age 2 and extending through pre-professional levels. Students can take recreational classes across several styles and progress into more advanced training as their skills develop.
 
 Students looking for additional performance opportunities can participate in recitals, camps and competitive dance through Sister Act Dance Company. The studio has served Brownsburg since 2010 and offers programs for both recreational and competitive dancers.
 
@@ -605,7 +616,7 @@ For tweens and younger teens, the Tween Chef program is designed for ages 10–1
     <img src="/images/articles/indoor-activities-tweens-teens-zionsville-badminton.webp" alt="Badminton player reaches for a shot on an indoor court." class="rounded-lg shadow-sm cursor-zoom-in" />
   </a>
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Indoor badminton offers both casual play and more structured instruction for tweens and teens.
+    Indoor badminton offers both casual play and more structured instruction.
   </figcaption>
 </figure>
 
