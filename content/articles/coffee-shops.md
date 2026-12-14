@@ -63,6 +63,17 @@ Zionsville’s café scene includes options for different routines and tastes, w
   </tbody>
 </table>
 
+Use the interactive map below to see where each coffee shop is located across Zionsville and nearby Whitestown. Select any pin for the address and a direct link to Google Maps directions.
+
+<div class="aspect-[4/3] sm:aspect-[16/10] rounded-lg overflow-hidden border border-stone-200 bg-stone-100 my-6">
+  <iframe
+    src="https://www.google.com/maps/d/embed?mid=1C5V39FotOjnH9w4Kgz4-v7bx2EXUjbk&ehbc=2E312F"
+    title="Map of coffee shops in Zionsville and Whitestown"
+    loading="lazy"
+    class="w-full h-full"
+  ></iframe>
+</div>
+
 <div class="bg-stone-50 border-l-4 border-brick-600 pl-4 pr-4 py-3 my-6">
 <p class="text-xs uppercase tracking-widest text-brick-600 font-medium mb-2">Zionsville Area Cafés</p>
 <p class="mb-0">Many of the area’s cafés are third-wave coffee shops, which treat coffee as an artisanal craft rather than a commodity and highlight the distinct flavor profiles of each bean.</p>
