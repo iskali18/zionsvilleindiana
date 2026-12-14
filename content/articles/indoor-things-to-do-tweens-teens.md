@@ -1,15 +1,15 @@
 ---
 title: "37 Indoor Things to Do for Older Kids & Teens Near Zionsville and NW Indianapolis"
-metaTitle: "37 Indoor Activities for Older Kids & Teens: NW Indianapolis"
-metaDescription: "37 indoor places for older kids and teens in Zionsville, Carmel, Westfield, Brownsburg, Lebanon, and NW Indy, from climbing and karting to free libraries."
-description: "A guide to indoor outings and activities for older kids, tweens, and teens near Zionsville and NW Indianapolis, covering drop-in spots, specialized classes, and free library spaces."
+metaTitle: "37 Indoor Activities for Older Kids & Teens Near Zionsville"
+metaDescription: "37 indoor activities for older kids and teens near Zionsville and Indianapolis, from climbing and karting to classes and free library programs, with a map."
+description: "Drop-in outings, ongoing classes, and free library programs in Zionsville, Carmel, Westfield, Brownsburg, Lebanon, and beyond, with a map of every location."
 category: "family"
 hubOrder: 90
 draft: false
 hero_image: /images/articles/indoor-activities-tweens-teens-zionsville-go-kart.webp
 hero_credit: "© ZionsvilleIndiana.com"
 hero_position: "center 65%"
-lastUpdated: "2026-12-13"
+lastUpdated: "2026-12-14"
 ctas:
   - label: See all Zionsville events
     href: /events

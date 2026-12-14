@@ -15,6 +15,7 @@ imageAlt: "Two women carrying shopping bags beneath illuminated Christmas decora
 hero_position: "center 35%"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
 featured: true
+pinned: true
 tags: [holiday, shopping]
 lastUpdated: "2026-12-06"
 ---

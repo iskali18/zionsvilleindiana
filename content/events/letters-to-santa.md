@@ -13,7 +13,7 @@ isAccessibleForFree: true
 image: /images/articles/christmas-attractions-indianapolis-letters-to-santa.webp
 imageAlt: "Red metal mailbox with white lettering reading “Letters to Santa” and “Merry Christmas” and a red-and-white striped flag raised against a snowy evergreen background."
 featured: true
-pinned: true
+pinned: false
 tags: [holiday, family, free]
 lastUpdated: "2026-12-06"
 ---
