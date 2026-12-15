@@ -16,7 +16,7 @@ hero_position: "center 45%"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
 featured: true
 tags: [holiday, shopping]
-lastUpdated: "2026-12-06"
+lastUpdated: "2026-12-14"
 ---
 
 Ladies’ Night returns to Downtown Zionsville this December for an evening of holiday shopping, dining, and seasonal specials at local businesses. The annual event is part of Christmas in the Village.
@@ -67,8 +67,8 @@ The Zionsville Chamber of Commerce has announced the following participating loc
 - Curious Squirrel
 - [Duo Boutique](/businesses/duo-boutique)
 - [Fivethirty Home](/businesses/fivethirty-home)
-- Frances + Parke
-- Green Apple Boutique / Core Apparel
+- [Frances + Parke](/businesses/frances-parke)
+- [Green Apple Boutique / Core Apparel](/businesses/green-apple-boutique)
 - [Jewel Box Jewelers](/businesses/jewel-box-jewelers)
 - Meet at Mahj
 - [Midwest Jewelers](/businesses/midwest-jewelers)
@@ -77,7 +77,7 @@ The Zionsville Chamber of Commerce has announced the following participating loc
 - Radiant Skin
 - Rush on Main
 - Salty Cowboy
-- Southern Fancy
+- [Southern Fancy](/businesses/southern-fancy-boutique)
 - [The Friendly Tavern](/businesses/friendly-tavern)
 - [The Gifted Shoppe](/businesses/gifted)
 - [The Scoop](/businesses/the-scoop)

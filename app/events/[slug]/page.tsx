@@ -324,6 +324,17 @@ function formatEventDate(meta: Awaited<ReturnType<typeof getEvent>>['meta']): st
   return `${WEEKDAYS_LONG[weekday]}, ${MONTHS[m - 1]} ${d}, ${y}`
 }
 
+/** True when the page's own text already links to this address. Ignores a
+ *  trailing slash and the &amp; that HTML puts in place of &. */
+function bodyLinksTo(html: string, url: string): boolean {
+  const clean = (u: string) => u.replace(/&amp;/g, '&').replace(/\/+$/, '')
+  const target = clean(url)
+  for (const match of html.matchAll(/href="([^"]+)"/g)) {
+    if (clean(match[1]) === target) return true
+  }
+  return false
+}
+
 /** Matches ArticleLayout's formatter so the freshness date reads the same on
  *  both page types. Parsed as local time — new Date('2026-09-16') is UTC
  *  midnight, which lands on the previous day west of Greenwich. */
@@ -578,19 +589,6 @@ export default async function EventPage({ params }: Props) {
               <span className="inline-block w-28 sm:w-32 text-stone-500 font-medium">Where</span>
               <span className="text-stone-900 font-semibold">{meta.location}</span>
             </div>
-            {meta.externalUrl && !meta.perennial && (
-              <div>
-                <span className="inline-block w-28 sm:w-32 text-stone-500 font-medium">More info</span>
-                <a
-                  href={meta.externalUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-semibold text-brick-600 hover:text-brick-700"
-                >
-                  {getLinkText(meta.externalUrl)}
-                </a>
-              </div>
-            )}
           </dl>
 
           {/* Freshness date, in the same position and style as ArticleLayout. */}
@@ -671,6 +669,24 @@ export default async function EventPage({ params }: Props) {
           {/* FAQs — the visible counterpart to the FAQPage JSON-LD above.
               Renders nothing when frontmatter has no `faqs`. */}
           <FaqSection faqs={meta.faqs} />
+
+          {/* External link, moved here from the info box at the top. Skipped
+              when the page's own text already links to the same address. */}
+          {meta.externalUrl &&
+            !meta.perennial &&
+            !bodyLinksTo(contentHtml, meta.externalUrl) && (
+            <p className="mt-10 text-stone-700">
+              <strong className="text-stone-900">More info:</strong>{' '}
+              <a
+                href={meta.externalUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-brick-600 hover:text-brick-700"
+              >
+                {getLinkText(meta.externalUrl)}
+              </a>
+            </p>
+          )}
 
           {/* ── CTA ──────────────────────────────────────────────────── */}
           <div className="mt-10 pt-6 border-t border-stone-200 flex flex-wrap gap-6">

@@ -126,45 +126,7 @@ export default async function BusinessPage({ params }: Props) {
             {categoryLabels[meta.category as BusinessCategory]}
           </p>
           <h1 className="font-display text-4xl text-stone-900 mb-2">{meta.name} — Zionsville, Indiana</h1>
-          <p className="text-stone-500">{meta.address}</p>
         </div>
-
-        <dl className="font-mono text-sm leading-7 mb-10 bg-stone-50 border border-stone-200 rounded-lg px-5 py-4 space-y-1">
-          {meta.phone && (
-            <div>
-              <span className="inline-block w-32 sm:w-40 text-stone-500 font-medium">Phone</span>
-              <a href={`tel:${meta.phone}`} className="text-stone-900 font-semibold hover:text-brick-600">
-                {meta.phone}
-              </a>
-            </div>
-          )}
-          {meta.website && (
-            <div>
-              <span className="inline-block w-32 sm:w-40 text-stone-500 font-medium">Website</span>
-              <a
-                href={meta.website}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-semibold text-brick-600 hover:text-brick-700"
-              >
-                {getLinkText(meta.website)}
-              </a>
-            </div>
-          )}
-          {meta.googleMapsUrl && (
-            <div>
-              <span className="inline-block w-32 sm:w-40 text-stone-500 font-medium">Hours</span>
-              <a
-                href={meta.googleMapsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-semibold text-brick-600 hover:text-brick-700"
-              >
-                View on Google Maps →
-              </a>
-            </div>
-          )}
-        </dl>
 
         {galleryImages[0] && (
           <div className="relative aspect-[4/3] rounded-lg overflow-hidden bg-stone-200 shadow-sm mb-8">
@@ -181,7 +143,7 @@ export default async function BusinessPage({ params }: Props) {
 
         {contentHtml && (
           <div
-            className="prose-village mb-6"
+            className="prose-village prose-h2:text-xl prose-h2:mt-8 prose-h3:text-lg prose-h3:mt-6 mb-6"
             dangerouslySetInnerHTML={{ __html: contentHtml }}
           />
         )}
@@ -205,7 +167,7 @@ export default async function BusinessPage({ params }: Props) {
           </div>
         )}
 
-        {(meta.address || meta.website || meta.googleMapsUrl) && (
+        {(meta.address || meta.phone || meta.website || meta.googleMapsUrl) && (
           <div className="mt-10 pt-8 border-t border-stone-100">
             <h2 className="font-display text-xl text-stone-900 mb-4">Plan your visit</h2>
             <div className="space-y-2 text-stone-700">
@@ -222,6 +184,14 @@ export default async function BusinessPage({ params }: Props) {
                     className="text-brick-600 hover:text-brick-700"
                   >
                     {meta.address} →
+                  </a>
+                </p>
+              )}
+              {meta.phone && (
+                <p>
+                  <strong className="text-stone-900">Phone:</strong>{' '}
+                  <a href={`tel:${meta.phone}`} className="text-brick-600 hover:text-brick-700">
+                    {meta.phone}
                   </a>
                 </p>
               )}

@@ -7,7 +7,7 @@ hubOrder: 30
 draft: false
 hero_image: /images/articles/shopping-hero.webp
 hero_position: "center 65%"
-lastUpdated: "2026-12-06"
+lastUpdated: "2026-12-14"
 faqs:
   - q: "Are downtown Zionsville shops open on Sundays?"
     a: "Some downtown shops are open on Sundays, but many independent boutiques are closed on Sundays and Mondays. Check individual business hours or Google listings before making a special trip."
@@ -52,11 +52,12 @@ Downtown clothing shops cover everyday boutique pieces, activewear, accessories,
 
 ### Boutique 33
 - **Address:** 33 E. Pine St
+- **Local guide:** [Boutique 33](/businesses/boutique-33)
 - Boutique 33 carries women's clothing, jewelry, and accessories in a small East Pine Street storefront.
 
 ### Brick Street Bridal
 - **Address:** 40 N. Main St
-- **Website:** [brickstreetbridal.com](https://brickstreetbridal.com/)
+- **Local guide:** [Brick Street Bridal](/businesses/brick-street-bridal)
 - Brick Street Bridal is a private bridal boutique offering wedding dresses and accessories in an appointment-based setting.
 
 ### Duo Boutique
@@ -66,30 +67,32 @@ Downtown clothing shops cover everyday boutique pieces, activewear, accessories,
 
 ### Frances+Parke
 - **Address:** 98 S. Main St
-- **Website:** [francesparke.com](https://francesparke.com/)
+- **Local guide:** [Frances+Parke](/businesses/frances-parke)
 - Frances+Parke carries classically current clothing and accessories for men and women, including well-known apparel brands.
 
 ### Green Apple Boutique
 - **Address:** 20 N. Main St
-- **Website:** [thegreenappleboutique.com](https://www.thegreenappleboutique.com/)
+- **Local guide:** [Green Apple Boutique](/businesses/green-apple-boutique)
 - Green Apple Boutique/Core Apparel carries activewear and lifestyle clothing for men and women.
 
 ### Nikki Blaine Couture
 - **Address:** 99 N. First St, Suite 100
+- **Local guide:** [Nikki Blaine Couture](/businesses/nikki-blaine-couture)
 - Nikki Blaine Couture specializes in women’s evening wear, prom looks, glam-chic pieces, and bridal designs.
 
 ### Southern Fancy Boutique
 - **Address:** 140 S. Main St
-- **Website:** [southernfancyboutique.com](https://southernfancyboutique.com/)
+- **Local guide:** [Southern Fancy Boutique](/businesses/southern-fancy-boutique)
 - Southern Fancy Boutique carries affordable women’s fashion, including tops, dresses, denim, accessories, and new arrivals.
 
 ### Village Mercantile
 - **Address:** 285 S. Main St
+- **Local guide:** [Village Mercantile](/businesses/village-mercantile)
 - Village Mercantile carries women’s clothing, accessories, gifts, and locally themed goods.
 
 ### Vintage Charm
 - **Address:** 130 S. Main St
-- **Website:** [shopvintagecharm.com](https://www.shopvintagecharm.com/)
+- **Local guide:** [Vintage Charm](/businesses/vintage-charm)
 - Vintage Charm carries on-trend women’s clothing, accessories, and gift items on South Main Street.
 
 ---

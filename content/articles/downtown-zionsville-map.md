@@ -13,7 +13,7 @@ ctas:
     href: /downtown
   - label: See upcoming events
     href: /events
-lastUpdated: "2026-08-08"
+lastUpdated: "2026-12-14"
 faqs:
   - q: "What does this downtown Zionsville map show?"
     a: "The map covers the brick-paved Village district along Main Street and nearby side streets. It includes numbered markers for restaurants, cafés, retail shops, and galleries, plus locations for public parking lots, public restrooms, the SullivanMunce Cultural Center, and Lions Park."
@@ -84,16 +84,16 @@ The PDF is best for printing. Use the JPEG when you want a phone copy for walkin
 
 **Clothing & Accessories**
 
-- 28 • Boutique 33 — women's clothing, jewelry, and accessories
+- 28 • [Boutique 33](/businesses/boutique-33) — women's clothing, jewelry, and accessories
 - 30 • [Midwest Jewelers](/businesses/midwest-jewelers) — new and estate jewelry and watches
 - 33 • [Duo Boutique](/businesses/duo-boutique) — women's apparel for work and events
-- 34 • Southern Fancy Boutique — affordable women's fashion
+- 34 • [Southern Fancy Boutique](/businesses/southern-fancy-boutique) — affordable women's fashion
 - 35 • Vintage Charm — on-trend women's clothing and gifts
 - 38 • [Jewel Box Jewelers](/businesses/jewel-box-jewelers) — diamonds, gemstones, and custom jewelry and watches
-- 41 • Frances+Parke — clothing and accessories for men and women
-- 47 • Green Apple Active Apparel — activewear and lifestyle clothing
-- 48 • Brick Street Bridal — private bridal boutique
-- 53 • Nikki Blaine Couture — evening wear, prom, and bridal
+- 41 • [Frances+Parke](/businesses/frances-parke) — clothing and accessories for men and women
+- 47 • [Green Apple Active Apparel](/businesses/green-apple-boutique) — activewear and lifestyle clothing
+- 48 • [Brick Street Bridal](/businesses/brick-street-bridal) — private bridal boutique
+- 53 • [Nikki Blaine Couture](/businesses/nikki-blaine-couture) — evening wear, prom, and bridal
 - 54 • Robert Goodman Jewelers — ethically sourced jewelry and custom design
 
 **Gifts, Home, Books & Art**

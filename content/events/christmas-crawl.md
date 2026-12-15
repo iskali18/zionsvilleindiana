@@ -17,7 +17,7 @@ mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwY
 featured: true
 pinned: true
 tags: [holiday, shopping]
-lastUpdated: "2026-12-06"
+lastUpdated: "2026-12-14"
 ---
 
 The annual Christmas Crawl is an evening of holiday shopping and dining in Downtown Zionsville. Part of Christmas in the Village, the event is open to adults ages 21 and older.
@@ -66,7 +66,7 @@ The ugly Christmas sweater contest will take place at participating businesses. 
 - Curious Squirrel
 - [Duo Boutique](/businesses/duo-boutique)
 - [Fivethirty Home](/businesses/fivethirty-home)
-- Frances + Parke
+- [Frances + Parke](/businesses/frances-parke)
 - [Greek’s Pizzeria](/businesses/greeks-pizzeria)
 - [Jewel Box Jewelers](/businesses/jewel-box-jewelers)
 - [Midwest Jewelers](/businesses/midwest-jewelers)
