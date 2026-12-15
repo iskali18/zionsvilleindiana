@@ -6,6 +6,7 @@ import path from 'path'
 import Header from '@/components/layout/Header'
 import Footer from '@/components/layout/Footer'
 import Breadcrumb from '@/components/ui/Breadcrumb'
+import SeasonalGuidesStrip from '@/components/SeasonalGuidesStrip'
 
 export const metadata: Metadata = {
   title: 'Downtown Zionsville, Indiana — Restaurants, Shopping, Coffee & Events',
@@ -13,6 +14,10 @@ export const metadata: Metadata = {
     'A guide to downtown Zionsville, Indiana: Main Street restaurants, local shopping, coffee, seasonal events, parking, and sample itineraries for time in the Village.',
   alternates: { canonical: 'https://zionsvilleindiana.com/downtown' },
 }
+
+/** SeasonalGuidesStrip (Keep exploring) resolves against today's date on the
+ *  server, so without this it would be frozen at build time. */
+export const revalidate = 3600
 
 // Helper: check whether an itinerary image exists in public/.
 // Drop a file at the given path to make the floating image appear;
@@ -26,7 +31,14 @@ function imageIfExists(relPath: string): string | null {
 }
 
 // href can be an internal /businesses/{slug} page or an external URL.
-type Stop = { name: string; href?: string; external?: boolean; note: string }
+type Stop = {
+  name: string
+  href?: string
+  external?: boolean
+  note: string
+  /** A second choice shown as "Name or Other", each with its own link. */
+  or?: { name: string; href: string }
+}
 type Itinerary = {
   id: string
   title: string
@@ -38,54 +50,39 @@ type Itinerary = {
 
 const itineraries: Itinerary[] = [
   {
-    id: 'things-to-do-in-zionsville-with-kids',
-    title: 'Family time near the Village',
-    intro:
-      'This downtown plan pairs a casual meal with outdoor time close to Main Street. It keeps the day simple for families, with a short walk through the Village, playground time at Lions Park, and a manageable nature trail nearby.',
-    image: '/images/downtown/zionsville-lions-park-playground.jpg',
-    imageAlt: 'Downtown Zionsville, Indiana',
-    stops: [
-      { name: "Greek's Pizzeria", href: '/businesses/greeks-pizzeria', note: 'casual downtown lunch' },
-      { name: 'Main Street', note: 'a short walk through the Village' },
-      { name: 'Lions Park', href: 'https://www.zionsville-in.gov/710/Lions-Park', external: true, note: 'playground and open space close to downtown' },
-      { name: 'Creekside Nature Park', href: 'https://www.zionsville-in.gov/703/Creekside-Nature-Park', external: true, note: 'from Lions Park, follow the path under the nearby bridge to a 0.6-mile wooded loop with glimpses of Eagle Creek' },
-      { name: 'The Scoop', href: '/businesses/the-scoop', note: 'ice cream before heading home' },
-    ],
-  },
-  {
     id: 'places-to-get-breakfast-in-zionsville',
     title: 'A leisurely morning',
     intro:
-      'A downtown morning can work best when you start with coffee or tea, browse as the shops open, and add brunch or baked goods before leaving the Village. This route is especially useful for a Saturday morning or a low-key weekday plan.',
+      'Start downtown with a cup of coffee or tea, explore the shops as they open for the day, and stop for brunch or pastries before heading out.',
     image: '/images/downtown/downtown-zionsville-rosies-place-sign.webp',
     imageAlt: 'Downtown Zionsville, Indiana',
     stops: [
       { name: 'Roasted in the Village', href: '/businesses/roasted-in-the-village', note: 'coffee to start the morning' },
-      { name: 'Main Street shops', note: 'browse boutiques, gifts, books, jewelry, and home décor' },
+      { name: 'Main Street shops', href: '/articles/shopping-in-downtown-zionsville', note: 'browse boutiques, gifts, books, jewelry, and home décor' },
       { name: "Rosie's Place", href: '/businesses/rosies-place', note: 'sit-down brunch with French toast, omelets, or lunch options' },
       { name: "The Baker's House", href: 'https://bakershousebread.com/', external: true, note: 'organic sourdough or pastries to take home; weekend visits are best by early afternoon' },
     ],
   },
   {
     id: 'zionsville-date-night-itinerary',
-    title: 'An elevated evening',
+    title: 'An afternoon of art and dining',
     intro:
-      'In the evening, downtown becomes more dinner-focused. This plan gives you time to browse a gallery before dinner, settle in for a sit-down meal, and end with a walk or dessert along Main Street.',
-    image: '/images/downtown/zionsville-main-street-restaurant.jpg',
+      'Explore the Village\u2019s art galleries and working studios, where visitors can browse original paintings, fine art prints, photography, and handcrafted jewelry. Spend the afternoon discovering the work of local and regional artists before settling in for dinner downtown. Plan this itinerary for Monday through Saturday, with additional studio visits depending on opening hours.',
+    image: '/images/downtown/zionsville-main-street-restaurant.webp',
     imageAlt: 'Downtown Zionsville, Indiana',
     stops: [
-      { name: 'Thomas Kinkade Zionsville Gallery', href: 'https://cvartandframe.com/', external: true, note: 'browse before dinner; check hours, since the gallery may close before nearby restaurants' },
-      { name: 'Convivio', href: '/businesses/convivio', note: 'dinner downtown; reservations are worth considering' },
-      { name: 'Cobblestone', href: '/businesses/cobblestone', note: 'another sit-down dinner option on Main Street' },
-      { name: 'Main Street', note: 'an evening walk through the Village' },
-      { name: 'The Scoop', href: '/businesses/the-scoop', note: 'casual, classic ice cream to end the night' },
+      { name: 'Art IN Hand Gallery', href: 'https://www.artinhandgallery.com/', external: true, note: 'paintings, pottery, photography, glasswork, and handcrafted jewelry by local artists' },
+      { name: 'CV Art and Frame & Thomas Kinkade Gallery', href: 'https://cvartandframe.com/', external: true, note: 'original artwork, fine art prints, and sculptures' },
+      { name: 'Out of the Blue Art Studio', href: 'https://outofthebluezionsville.com/', external: true, note: 'original artwork in a working artist\u2019s studio; stop in when open' },
+      { name: 'A King\u2019s Art Studio and Gallery', note: 'original paintings and artisan jewelry; check availability before visiting' },
+      { name: 'Convivio', href: '/businesses/convivio', or: { name: 'Cobblestone', href: '/businesses/cobblestone' }, note: 'sit-down dinner downtown' },
     ],
   },
   {
     id: 'zionsville-bakeries-bagels-and-treats',
     title: 'Bakeries, bagels, and take-home treats',
     intro:
-      "This route highlights downtown’s bakeries, bagels, chocolates, cookies, and coffee. Pick a few stops, or follow the list as a loose path for finding something fresh-baked, sweet, or easy to take home. It works best earlier in the day, since several bakeries and coffee shops keep daytime hours.",
+      "This route highlights downtown’s bakeries, bagels, chocolates, cookies, and coffee. Pick a few stops, or follow the list as a loose path for finding something fresh-baked, sweet, or easy to take home. Plan to go earlier in the day, since several bakeries and coffee shops keep daytime hours.",
     image: '/images/downtown/downtown-zionsville-truffles-and-creams.webp',  
     imageAlt: 'Downtown Zionsville, Indiana',
     stops: [
@@ -100,7 +97,7 @@ const itineraries: Itinerary[] = [
     id: 'zionsville-wine-and-italian-market',
     title: 'A European-inspired afternoon',
     intro:
-      'This afternoon plan combines gift shopping, French patio dining, wine browsing, and Italian market items in the Village. Start at Gifted on Cedar Street for gifts, candles, or home accessories sourced from Europe and the United States. Then head to Auberge for lunch at the Brick Street Inn, browse Grapevine Cottage for wine or gifts, and stop by Angelo\u2019s Italian Market for fresh pasta, sauces, or Italian items to take home.',
+      'This afternoon plan combines gift shopping, French dining, wine browsing, and Italian market items in the Village. Start at Gifted on Cedar Street for gifts, candles, or home accessories sourced from Europe and the United States. Then head to Auberge for lunch at the Brick Street Inn, browse Grapevine Cottage for wine or gifts, and stop by Angelo\u2019s Italian Market for fresh pasta, sauces, or Italian items to take home.',
     image: '/images/businesses/zionsville-gifted-1.jpg',
     imageAlt: 'Downtown Zionsville, Indiana',
     stops: [
@@ -110,16 +107,32 @@ const itineraries: Itinerary[] = [
       { name: "Angelo's Italian Market", href: '/businesses/angelos-italian-market', note: 'fresh pasta, sauces, and Italian pantry items' },
     ],
   },
+  {
+    id: 'things-to-do-in-zionsville-with-kids',
+    title: 'Family time near the Village',
+    intro:
+      'Enjoy a casual lunch downtown, browse a few shops along Main Street, and head to Lions Park for a family walk. On milder winter days, children can spend time at the playground, and families can extend their walk to nearby Creekside Nature Park or Elm Street Green.',
+    image: '/images/downtown/zionsville-lions-park-entrance-fall.webp',
+    imageAlt: 'Entrance to Lions Park in Zionsville, Indiana, with a pedestrian bridge framed by colorful fall foliage.',
+    stops: [
+      { name: "Greek's Pizzeria", href: '/businesses/greeks-pizzeria', or: { name: 'Zionsville Pizzeria', href: '/businesses/zionsville-pizzeria' }, note: 'casual downtown lunch' },
+      { name: 'Main Street shops', href: '/articles/shopping-in-downtown-zionsville', note: 'browse books, gifts, and specialty shops' },
+      { name: 'Lions Park', href: 'https://www.zionsville-in.gov/710/Lions-Park', external: true, note: 'open year-round for walks, with playground time on milder winter days' },
+      { name: 'Creekside Nature Park', href: 'https://www.zionsville-in.gov/703/Creekside-Nature-Park', external: true, note: 'follow the path under the Sycamore Street bridge from Lions Park to a 0.6-mile wooded loop with glimpses of Eagle Creek' },
+      { name: 'Elm Street Green', href: 'https://www.zionsville-in.gov/704/Elm-Street-Green', external: true, note: 'another option for a nature walk from Lions Park. Portions of the connecting path have a natural surface as improvements to the surrounding parkland continue' },
+      { name: 'Truffles & Creams', href: '/businesses/truffles-and-creams', note: 'handmade chocolates for a sweet treat before heading home' },
+    ],
+  },
 ]
 
 const faqs = [
   {
     q: 'What is downtown Zionsville?',
-    a: 'Downtown Zionsville is the Village district — a historic area centered on brick-paved Main Street, known for locally owned restaurants, boutiques, cafés, and small businesses.',
+    a: 'Downtown Zionsville is the Village district — a historic area along brick-paved Main Street, known for locally owned restaurants, boutiques, cafés, and small businesses.',
   },
   {
     q: 'What is the difference between downtown Zionsville and the Village?',
-    a: 'They refer to the same central area. The Village is the historic residential and commercial district centered on the brick-paved section of Main Street, which is also referred to as downtown Zionsville.',
+    a: 'They refer to the same central area. The Village is the historic residential and commercial district along the brick-paved section of Main Street, which is also referred to as downtown Zionsville.',
   },
   {
     q: 'Where is the main shopping and dining district in Zionsville?',
@@ -127,7 +140,7 @@ const faqs = [
   },
   {
     q: 'What are some places to eat on Main Street in Zionsville?',
-    a: 'Downtown Zionsville has a range of locally owned restaurants and cafés, including Rosie\u2019s Place for breakfast and brunch, Greek\u2019s Pizzeria and Zionsville Pizzeria for casual meals, Cobblestone and Convivio for sit-down restaurants, Auberge for French cuisine with patio seating, and Gables Bagels for breakfast and lunch. For coffee, Roasted in the Village is just off of Main Street.',
+    a: 'Downtown Zionsville has a range of locally owned restaurants and cafés, including Rosie\u2019s Place for breakfast and brunch, Greek\u2019s Pizzeria and Zionsville Pizzeria for casual meals, Cobblestone and Convivio for sit-down restaurants, Auberge for French cuisine, and Gables Bagels for breakfast and lunch. For coffee, Roasted in the Village is just off of Main Street.',
   },
   {
     q: 'Where is downtown Zionsville?',
@@ -158,7 +171,18 @@ const faqSchema = {
 }
 
 // Render a stop's name as an internal Link, external anchor, or plain text.
+// A stop with `or` reads "Convivio or Cobblestone", each name linked.
 function StopName({ stop }: { stop: Stop }) {
+  if (stop.or) {
+    const { or, ...first } = stop
+    return (
+      <>
+        <StopName stop={first} />
+        {' or '}
+        <StopName stop={{ name: or.name, href: or.href, note: '' }} />
+      </>
+    )
+  }
   if (!stop.href) {
     return <span className="font-medium text-stone-800">{stop.name}</span>
   }
@@ -288,25 +312,25 @@ export default function DowntownPage() {
           <div className="mb-10">
             <h2 className="font-display text-3xl text-stone-900 mb-2">Five ways to spend time downtown</h2>
             <p className="text-stone-500 mb-4">
-              Downtown Zionsville can fill a quick outing, a meal-centered plan, or a fuller afternoon
-              with coffee, shopping, restaurants, and events. The sample itineraries below give you a few
-              ways to spend time in the Village.
+              Spend a winter morning or afternoon exploring the Village&rsquo;s cafés, boutiques, bakeries, and
+              specialty shops, or visit downtown for dinner. These sample itineraries offer several ways to plan
+              your visit.
             </p>
             <div className="flex flex-wrap gap-2">
-              <a href="#things-to-do-in-zionsville-with-kids" className="text-sm border border-stone-200 hover:border-brick-300 text-stone-600 hover:text-brick-600 rounded-full py-1 px-3 transition-colors">
-                Family time near the Village
-              </a>
               <a href="#places-to-get-breakfast-in-zionsville" className="text-sm border border-stone-200 hover:border-brick-300 text-stone-600 hover:text-brick-600 rounded-full py-1 px-3 transition-colors">
                 A leisurely morning
               </a>
               <a href="#zionsville-date-night-itinerary" className="text-sm border border-stone-200 hover:border-brick-300 text-stone-600 hover:text-brick-600 rounded-full py-1 px-3 transition-colors">
-                An elevated evening
+                An afternoon of art and dining
               </a>
               <a href="#zionsville-bakeries-bagels-and-treats" className="text-sm border border-stone-200 hover:border-brick-300 text-stone-600 hover:text-brick-600 rounded-full py-1 px-3 transition-colors">
                 Bakeries, bagels, and take-home treats
               </a>
               <a href="#zionsville-wine-and-italian-market" className="text-sm border border-stone-200 hover:border-brick-300 text-stone-600 hover:text-brick-600 rounded-full py-1 px-3 transition-colors">
                 A European-inspired afternoon
+              </a>
+              <a href="#things-to-do-in-zionsville-with-kids" className="text-sm border border-stone-200 hover:border-brick-300 text-stone-600 hover:text-brick-600 rounded-full py-1 px-3 transition-colors">
+                Family time near the Village
               </a>
               <a href="#downtown-map" className="text-sm border border-stone-200 hover:border-brick-300 text-stone-600 hover:text-brick-600 rounded-full py-1 px-3 transition-colors">
                 Downtown map
@@ -370,19 +394,18 @@ export default function DowntownPage() {
           <section className="mt-16">
             <h2 className="font-display text-3xl text-stone-900 mb-4">Plan around downtown events</h2>
             <p className="text-stone-700 leading-relaxed mb-4">
-              Downtown Zionsville is a regular setting for community events throughout the year. Main Street and the surrounding Village district host or connect to farmers markets, shopping events, parades, holiday activities, and seasonal celebrations.
-            </p>
-            <p className="text-stone-700 leading-relaxed mb-4">
-              Some of Zionsville's familiar events take place downtown or include the Village as part of the experience, including the{' '}
+              Downtown Zionsville hosts markets, shopping events, parades, and seasonal celebrations throughout the year. Annual events in and near the Village are the{' '}
               <Link href="/events/farmers-market" className="text-brick-600 hover:text-brick-700 font-medium">Zionsville Farmers Market</Link>
-              , Brick Street Market, and{' '}
-              <Link href="/events/christmas-in-the-village" className="text-brick-600 hover:text-brick-700 font-medium">Christmas in the Village</Link>
-              . The{' '}
+              ,{' '}
+              <Link href="/events/brick-street-market" className="text-brick-600 hover:text-brick-700 font-medium">Brick Street Market</Link>
+              ,{' '}
+              <Link href="/events/christmas-in-zionsville" className="text-brick-600 hover:text-brick-700 font-medium">Christmas in the Village</Link>
+              , and{' '}
               <Link href="/events/fall-festival" className="text-brick-600 hover:text-brick-700 font-medium">Fall Festival</Link>
-              {' '}takes place at Lions Park, close enough that many visitors also spend time downtown before or after festival activities.
+              .
             </p>
             <p className="text-stone-700 leading-relaxed mb-6">
-              Before choosing a date, check the events calendar. A quiet Saturday and a major event day can feel very different downtown, especially for parking, restaurant reservations, and crowd levels.
+              Check the events calendar for upcoming activities before planning your visit.
             </p>
             <ContainedImage src="/images/downtown/downtown-zionsville-brick-street-market.webp" alt="Downtown Zionsville, Indiana" />
             <Link href="/events" className="inline-block mt-6 text-sm text-brick-600 hover:text-brick-700 font-medium">
@@ -426,7 +449,7 @@ export default function DowntownPage() {
             <div className="mt-8">
               <div className="aspect-[4/3] sm:aspect-[16/10] rounded-lg overflow-hidden border border-stone-200 bg-stone-100">
                 <iframe
-                  src="https://www.google.com/maps/d/u/3/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
+                  src="https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
                   title="Map of public parking in downtown Zionsville, Indiana"
                   loading="lazy"
                   className="w-full h-full"
@@ -437,103 +460,6 @@ export default function DowntownPage() {
               </p>
             </div>
           </div>
-
-          {/* ── The Village Through the Years — historical context for the district ────── */}
-          <section id="village-through-the-years" className="mt-16 scroll-mt-20">
-            <h2 className="font-display text-3xl text-stone-900 mb-4">The Village Through the Years</h2>
-
-            <p className="text-stone-700 leading-relaxed mb-6">
-              Downtown Zionsville, commonly known as &ldquo;The Village,&rdquo; began as a railroad town in the early 1850s. William Zion and landowner Elijah Cross established the town beside the new railroad, and the original plat was filed in 1852. The rail line ran roughly where First Street is today, with the depot near the present-day site of Lincoln Park.
-            </p>
-
-            <p className="text-stone-700 leading-relaxed mb-6">
-              Businesses followed quickly: Vaughan &amp; Wiley opened the first store in 1853, and John Miller built the first house, which was later used as a hotel. By 1885, Zionsville had two banks, a weekly newspaper, flour and saw mills, a carriage and wagon manufacturer, four churches, and a dairy.
-            </p>
-
-            {/* Photo 1 */}
-            <figure className="my-8 max-w-[500px] mx-auto">
-              <Image
-                src="/images/downtown/main-street-1875.webp"
-                alt="Main Street in Zionsville around 1875"
-                width={560}
-                height={587}
-                className="w-full h-auto rounded"
-              />
-              <figcaption className="text-sm text-stone-600 italic mt-2">
-                Main Street in Zionsville around 1875, showing the town’s early business district with storefronts lining the dirt street. Photo: Indiana Historical Society.</figcaption>
-            </figure>
-
-            <p className="text-stone-700 leading-relaxed mb-6">
-              Main Street&rsquo;s brick paving came later. An electric trolley line began running along the street in 1903, and the dirt-and-gravel roadway was paved with brick alongside the tracks by 1911. Trolley service ended in 1930, and the tracks were removed, leaving a center strip that eventually deteriorated. 
-            </p>  
-              
-            <p className="text-stone-700 leading-relaxed mb-6">
-              In 1969, resident John Parks organized the &ldquo;Save the Bricks&rdquo; Committee, and when asphalt was considered as a replacement a few years later, residents proposed rebuilding the street instead. Volunteers completed a test section in 1974 and went on to rebrick portions of Main Street by hand, beginning a preservation effort that continued through several major reconstruction projects until the final section was completed in 2003.
-            </p>
-
-            <p className="text-stone-700 leading-relaxed mb-4">
-              Much of the Village&rsquo;s personality comes from the changing uses of its older buildings. The building now home to{' '}
-              <Link
-                href="/businesses/rosies-place"
-                className="text-brick-600 hover:text-brick-700 hover:underline"
-              >
-                Rosie&rsquo;s Place
-              </Link>
-              {' '}operated as a drugstore in various forms for almost a century.
-            </p>
-
-            <p className="text-stone-700 leading-relaxed mb-4">
-              The Friendly Tavern occupies a former carriage factory that once had a dirt-floor forge and a second-story ramp for rolling finished carriages toward a railroad loading dock. The building later served as wagon works, a tin shop, a harness shop, and even a church.
-            </p>
-
-            <p className="text-stone-700 leading-relaxed mb-6">
-              The buildings that include{' '}
-              <Link
-                href="/businesses/cobblestone"
-                className="text-brick-600 hover:text-brick-700 hover:underline"
-              >
-                Cobblestone
-              </Link>
-              {' '}originally housed the Cropper Company, a furniture and dry-goods business. Other Main Street storefronts have served as banks, lumber stores, hardware stores, grocers, saloons, professional offices, and auto-related businesses.
-            </p>
-
-            {/* Photo 2 */}
-            <figure className="my-8">
-              <Image
-                src="/images/downtown/main-street-1960s.webp"
-                alt="Main Street in downtown Zionsville, circa 1960s"
-                width={1500}
-                height={1159}
-                className="w-full h-auto rounded"
-              />
-              <figcaption className="text-sm text-stone-600 italic mt-2">
-                Main Street in downtown Zionsville, circa 1960s, with the Zionsville Department Store and other local businesses lining the brick street. Photo: Indiana Connection
-              </figcaption>
-            </figure>
-
-            <p className="text-stone-700 leading-relaxed mb-4">
-              Those earlier uses have not completely disappeared. A former bank at 98 S. Main still contains two original vaults. The town&rsquo;s old lumber-store property retains the public water pump that once stood outside with a shared tin drinking cup.
-            </p>
-
-            <p className="text-stone-700 leading-relaxed mb-6">
-              Another Main Street building is believed to have begun as an opera house, later hosted early suffrage meetings, became a carriage repair shop, and eventually housed the longtime Akard&rsquo;s Village Hardware. Castle Hall, built in 1902, has served as Zionsville&rsquo;s town hall, a fraternal lodge, and a movie theater and remains in commercial use today.
-            </p>
-
-            <p className="text-stone-700 leading-relaxed mb-4">
-              That continual reuse is part of what makes the Village feel different from a newly built shopping district. The drugstore became a breakfast café, the carriage factory became a tavern, and the furniture and dry-goods buildings became{' '}
-              <Link
-                href="/articles/downtown-zionsville-restaurants"
-                className="text-brick-600 hover:text-brick-700 hover:underline"
-              >
-                restaurants
-              </Link>
-              {' '}and shops.
-            </p>
-
-            <p className="text-stone-700 leading-relaxed">
-              Former banks, homes, offices, and hardware stores continue to find new uses. The Village has changed considerably since its railroad days, but much of its history is still part of everyday downtown life&mdash;in the brick street, in the buildings, and in the businesses people walk into today.
-            </p>
-          </section>
 
           {/* ── FAQ ─────────────────────────────────────────────────── */}
           <section className="mt-16 pt-10 border-t border-stone-200">
@@ -563,22 +489,17 @@ export default function DowntownPage() {
               Keep exploring
             </h2>
             <p className="text-stone-700 leading-relaxed mb-4">
-              Stay close to town with parks, trails, restaurants, and family activities — or look a little farther out for summer farms, water days, museums, and state parks.
+              Beyond downtown, Zionsville offers parks, trails, restaurants, shops, and family activities.
             </p>
-            <div className="flex flex-wrap gap-6">
-              <Link
-                href="/things-to-do"
-                className="text-sm text-brick-600 hover:text-brick-700 font-medium"
-              >
-                Explore more around Zionsville →
-              </Link>
-              <Link
-                href="/articles/summer-day-trips-from-zionsville"
-                className="text-sm text-brick-600 hover:text-brick-700 font-medium"
-              >
-                Find summer day trips from Zionsville →
-              </Link>
-            </div>
+            <Link
+              href="/things-to-do"
+              className="inline-block text-sm text-brick-600 hover:text-brick-700 font-medium mb-6"
+            >
+              Explore more around Zionsville →
+            </Link>
+            {/* Rotates with the season on its own, so this section needs no
+                seasonal edits. */}
+            <SeasonalGuidesStrip />
           </section>
         </div>
       </main>

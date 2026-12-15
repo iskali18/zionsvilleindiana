@@ -17,13 +17,15 @@ import { INDOOR_ACTIVITIES as INDOOR_ACTIVITIES_ADULTS } from '@/lib/indoor-acti
 import { ATTRACTIONS } from '@/lib/holiday-attractions'
 import { ZCS_YEAR_PAGES } from '@/lib/zcs-calendar'
 import SeasonalGuidesStrip from '@/components/SeasonalGuidesStrip'
+import { markEndedSections } from '@/lib/ended-sections'
 
 interface Props {
   params: Promise<{ slug: string }>
 }
 
-/** SeasonalGuidesStrip resolves against today's date on the server, so without
- *  this it would be frozen at build time on the pages that carry it. */
+/** SeasonalGuidesStrip and the "ends" tags (lib/ended-sections.ts) resolve
+ *  against today's date on the server, so without this they would be frozen at
+ *  build time. */
 export const revalidate = 3600
 
 export async function generateStaticParams() {
@@ -64,7 +66,7 @@ export default async function ArticlePage({ params }: Props) {
     return (
       <ArticleLayout
         meta={meta}
-        contentHtml={contentHtml}
+        contentHtml={markEndedSections(contentHtml)}
         pathPrefix="/articles"
         {...(slug === 'pumpkin-patches-corn-mazes-near-indianapolis'
           ? {
