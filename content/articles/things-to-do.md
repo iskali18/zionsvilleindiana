@@ -11,7 +11,7 @@ ctas:
     href: /events
   - label: Explore Zionsville coffee shops
     href: /articles/coffee-shops
-lastUpdated: "2026-12-06"
+lastUpdated: "2026-12-15"
 faqs:
   - q: "What is there to do in Zionsville, Indiana in winter?"
     a: "Zionsville offers boutique and specialty shopping on brick-paved Main Street, antiques at Brown’s Antiques, local history at the SullivanMunce Cultural Center, hands-on workshops, concerts at the STAR Bank Performing Arts Center and St. Francis In-The-Fields, winter walks on the Big-4 Rail Trail, and seasonal events such as Christmas in the Village and Winterfest."
@@ -50,7 +50,7 @@ Use the table and section links below to find activities by interest or area.
 | [Shop for local farm products](#farms-and-rural-zionsville) | Traders Point Creamery, WonderTree Farm |
 | [Take a winter walk or go hiking](#parks-and-trails-in-winter) | Big-4 Rail Trail and local parks |
 | [Learn to make fresh pasta](#angelos-italian-market) | Angelo’s Italian Market |
-| [Take a painting class](#out-of-the-blue-art-studios) | Out of the Blue Art Studios |
+| [Take a painting class](#out-of-the-blue-art-studios) | Out of the Blue Art Studio |
 | [Take an art class (kids)](#palette-art-studio) | Palette Art Studio |
 | [Create a miniature garden in a terrarium](#abbys-garden-parties) | Abby’s Garden Parties |
 | [See live turtles, snakes, and amphibians](#nature-center) | Zionsville Nature Center |
@@ -233,7 +233,7 @@ Several businesses in the Village offer opportunities to learn a new skill or wo
 - **[Abby’s Garden Parties](https://www.abbysgardenparties.com/)** — Create a terrarium using plants, containers, and decorative accessories. The DIY terrarium bar welcomes walk-in visitors during regular business hours.
 - <span id="meet-at-mahj" class="scroll-mt-20"></span>**[Meet at Mahj](https://meetatmahj.com/)** — A studio and specialty shop dedicated to American mahjong, with beginner lessons and scheduled open play sessions.
 - <span id="angelos-italian-market" class="scroll-mt-20"></span>**[Angelo’s Italian Market](https://www.eatangelospasta.com/makepasta)** — Learn to make fresh pasta during a hands-on class.
-- <span id="out-of-the-blue-art-studios" class="scroll-mt-20"></span>**[Out of the Blue Art Studios](https://outofthebluezionsville.com/)** — Painting classes and private group workshops, with a cardinal painting class scheduled for January.
+- <span id="out-of-the-blue-art-studios" class="scroll-mt-20"></span>**[Out of the Blue Art Studio](https://outofthebluezionsville.com/)** — Painting classes and private group workshops, with a cardinal painting class scheduled for January.
 - <span id="palette-art-studio" class="scroll-mt-20"></span>**[Palette Art Studio](https://www.itsaspacetocreate.com/)** — Drop-in art activities, classes, and creative workshops for children.
 
 Some activities require advance registration.
