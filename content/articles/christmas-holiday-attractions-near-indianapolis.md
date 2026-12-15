@@ -9,7 +9,7 @@ draft: false
 hero_image: /images/articles/christmas-events-indianapolis-newfields-winterlights.webp
 hero_position: "center 35%"
 hero_credit: "Winterlights at Newfields, Indianapolis · © ZionsvilleIndiana.com"
-lastUpdated: "2026-12-08"
+lastUpdated: "2026-12-15"
 ctas:
   - label: See Christmas events in Zionsville
     href: /events/christmas-in-zionsville
@@ -23,14 +23,14 @@ faqs:
   - q: "When is the Circle of Lights in 2026?"
     a: "The Circle of Lights lighting ceremony was held Friday, November 27, 2026, on Monument Circle in downtown Indianapolis. The lights remain on display through Saturday, January 16."
   - q: "Where can families see Santa at a farm near Zionsville?"
-    a: "Santa visits during Glimmer Lights at Piney Acres Farm in Fortville, the Ultimate Country Christmas at Lark Ranch in Greenfield, and Breakfast with Santa and the Santa Express at Stuckey Farm in Sheridan. At Dull’s Tree Farm in Thorntown, Mrs. Claus appears on select dates."
+    a: "Santa visits during Glimmer Lights at Piney Acres Farm in Fortville and the Ultimate Country Christmas at Lark Ranch in Greenfield. At Dull’s Tree Farm in Thorntown, Mrs. Claus appears on select dates."
   - q: "Are there sensory-friendly holiday events near Indianapolis?"
     a: "Christmas at the Zoo holds a sensory-friendly evening on Wednesday, December 16, with reduced sound, smells, and lighting. Free sensory bags and quiet rooms are available."
   - q: "What Christmas events take place in Zionsville?"
-    a: "Zionsville’s holiday season includes Christmas in the Village events downtown, Santa House visits, shopping nights, concerts, three Nutcracker productions, and church events. Those events are covered in the Christmas in Zionsville guide."
+    a: "Zionsville’s holiday season includes Christmas in the Village events downtown, Santa House visits, the Christmas Crawl, The Nutcracker, and Christmas church services. Those events are covered in the Christmas in Zionsville guide."
 ---
 
-The Christmas season near Zionsville and Indianapolis features festive light displays, drive-through shows, holiday markets, Christmas events at local farms, and live performances. This guide highlights 25 attractions throughout the Indianapolis area. For Santa House visits, the Holiday Home Tour, and other local holiday celebrations, see our [Christmas in Zionsville guide](/events/christmas-in-zionsville).
+The Christmas season near Zionsville and Indianapolis features festive light displays, drive-through shows, holiday markets, Christmas events at local farms, and live performances. This guide highlights 25 attractions throughout the Indianapolis area. For Santa House visits, the Christmas Crawl, and other local holiday celebrations, see our [Christmas in Zionsville guide](/events/christmas-in-zionsville).
 
 Children can also mail letters to Santa and receive personalized replies. [See Santa mailbox locations in Zionsville and nearby communities](#letters-to-santa).
 
@@ -167,6 +167,11 @@ The Festival of Trees fills the Eugene and Marilyn Glick Indiana History Center 
 
 ### Trees of Plainfield {#trees-of-plainfield}
 
+<div class="bg-stone-100 border-l-4 border-stone-400 pl-4 pr-4 py-3 my-6">
+<p class="text-xs uppercase tracking-widest text-stone-600 font-medium mb-2">Ended for 2026</p>
+<p class="mb-0">Trees of Plainfield ended on Sunday, December 13.</p>
+</div>
+
 - **Location:** [Al & Jan Barker Sports Complex, Plainfield, IN](https://maps.app.goo.gl/YXezdQqbr2v6wWGc6)
 - **Dates:** Fri, Dec. 11 – Sun, Dec. 13
 
@@ -242,7 +247,7 @@ Admission tickets are purchased at the door. Children 2 and under are admitted f
 ## Mail a Letter to Santa {#letters-to-santa}
 
 - **Locations:** Multiple locations
-- **Dates:** Mon, Nov. 23 – Tue, Dec. 15 · Varies by location
+- **Dates:** Mon, Nov. 23 – Wed, Dec. 23 · Varies by location
 
 <figure class="my-8">
   <img src="/images/articles/christmas-attractions-indianapolis-letters-to-santa.webp" alt="Red metal mailbox with white lettering reading “Letters to Santa” and “Merry Christmas” and a red-and-white striped flag raised against a snowy evergreen background." class="w-full h-auto rounded" />
@@ -256,11 +261,11 @@ Children can drop off letters to Santa in downtown Zionsville and at several loc
 **2026 Santa Mailbox Locations**
 
 - **Zionsville (Tue, Dec. 1 – Wed, Dec. 23):** CENTURY 21 Scheetz, 135 E. Sycamore St. **For a reply:** Write your child’s name and return address on the letter.
-- **Brownsburg (Mon, Nov. 23 – Sun, Dec. 13):** Town Hall, 61 N. Green St. **For a reply:** Write your child’s name and mailing address on the letter. No stamp required.
-- **Fishers (Wed, Nov. 25 – Fri, Dec. 11):** Municipal Center, 1 Municipal Dr., and The 106 Plaza, 8100 E. 106th St. **For a reply:** Write your child’s mailing address on the letter.
-- **Shelbyville (Fri, Dec. 4 – Tue, Dec. 15):** Santa’s Headquarters on Public Square. **For a reply:** Write your child’s mailing address on the letter. Drop off by Sun, Dec. 13 to meet both published reply deadlines.
-- **Westfield (Fri, Nov. 27 – Sun, Dec. 13):** Grand Junction Plaza, 225 S. Union St.; Fire Station 81, 17001 Ditch Rd.; and Westfield Washington Township, 17400 Westfield Blvd. **For a reply:** Enclose a separate stamped envelope addressed to your child.
-- **Whitestown (Fri, Nov. 27 – Mon, Dec. 14):** Whitestown residents only. Municipal Complex, 6210 Veterans Dr., and Santa’s Workshop at Main Street Park, 4286 S. Main St. **For a reply:** Enclose a separate stamped envelope addressed to your child.
+- <span class="text-stone-400">Ended · Brownsburg (Mon, Nov. 23 – Sun, Dec. 13): Town Hall, 61 N. Green St. For a reply: Write your child’s name and mailing address on the letter. No stamp required.</span>
+- <span class="text-stone-400">Ended · Fishers (Wed, Nov. 25 – Fri, Dec. 11): Municipal Center, 1 Municipal Dr., and The 106 Plaza, 8100 E. 106th St. For a reply: Write your child’s mailing address on the letter.</span>
+- <span class="text-stone-400">Ended · Shelbyville (Fri, Dec. 4 – Tue, Dec. 15): Santa’s Headquarters on Public Square. For a reply: Write your child’s mailing address on the letter.</span>
+- <span class="text-stone-400">Ended · Westfield (Fri, Nov. 27 – Sun, Dec. 13): Grand Junction Plaza, 225 S. Union St.; Fire Station 81, 17001 Ditch Rd.; and Westfield Washington Township, 17400 Westfield Blvd. For a reply: Enclose a separate stamped envelope addressed to your child.</span>
+- <span class="text-stone-400">Ended · Whitestown (Fri, Nov. 27 – Mon, Dec. 14): Whitestown residents only. Municipal Complex, 6210 Veterans Dr., and Santa’s Workshop at Main Street Park, 4286 S. Main St. For a reply: Enclose a separate stamped envelope addressed to your child.</span>
 
 <div class="aspect-[4/3] sm:aspect-[16/10] rounded-lg overflow-hidden border border-stone-200 bg-stone-100 my-6">
   <iframe
@@ -282,7 +287,7 @@ Children can drop off letters to Santa in downtown Zionsville and at several loc
 - **Location:** [1765 W. Blubaugh Avenue, Thorntown, IN 46071](https://maps.app.goo.gl/jL4Yf4kUJZwd9kCr9)
 - **Dates:** Fri, Nov. 27 – Sun, Dec. 20
 
-Dull’s Tree Farm in Thorntown offers Christmas tree shopping and seasonal activities at its historic 19th-century farmstead. Families can choose and cut their own tree or buy a pre-cut tree, ride wagons through the property, meet live reindeer, and visit a live Nativity display on Saturday and Sunday, December 12 and 13. The farm also has a wreath barn, holiday food and drinks, and outdoor attractions including a barrel train, slides, and farm animals. Mrs. Claus and the Grinch visit on select dates. General admission is free, and some activities have separate charges.
+Dull’s Tree Farm in Thorntown offers Christmas tree shopping and seasonal activities at its historic 19th-century farmstead. Families can choose and cut their own tree or buy a pre-cut tree, ride wagons through the property, and meet live reindeer. The farm also has a wreath barn, holiday food and drinks, and outdoor attractions including a barrel train, slides, and farm animals. Mrs. Claus and the Grinch visit on select dates. General admission is free, and some activities have separate charges.
 
 [Visit the Dull’s Tree Farm website →](https://www.dullstreefarm.com/christmas-tree-season)
 
@@ -331,6 +336,11 @@ Lark Ranch in Greenfield hosts the Ultimate Country Christmas, featuring a Chris
 [↑ Back to the list](#christmas-events-at-a-glance)
 
 ### Santa Express & Breakfast with Santa at Stuckey Farm {#stuckey-farm}
+
+<div class="bg-stone-100 border-l-4 border-stone-400 pl-4 pr-4 py-3 my-6">
+<p class="text-xs uppercase tracking-widest text-stone-600 font-medium mb-2">Ended for 2026</p>
+<p class="mb-0">Breakfast with Santa ended on Saturday, December 12, and the Santa Express ended on Sunday, December 13.</p>
+</div>
 
 - **Location:** [19975 Hamilton Boone Road, Sheridan, IN 46069](https://maps.app.goo.gl/EVNLc1DJ5NpVRRmU6)
 - **Santa Express:** Fri, Nov. 27 – Sun, Dec. 13 · Fridays–Sundays

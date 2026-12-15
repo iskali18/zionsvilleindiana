@@ -5,6 +5,7 @@ import Toggle from '@/components/ui/Toggle'
 import {
   TYPES,
   filterAttractions,
+  isEnded,
   sortAttractions,
   type AttractionType,
   type SortKey,
@@ -33,7 +34,8 @@ function SortIcon({ state }: { state: 'asc' | 'desc' | 'none' }) {
  *  shows both. Opens A to Z by destination; the Destination and City headers
  *  sort by their column, and clicking the active header again flips between
  *  A to Z and Z to A. The section keeps the `christmas-events-at-a-glance` id so the
- *  article's "Back to the list" links still land here. */
+ *  article's "Back to the list" links still land here. Attractions whose last
+ *  day has passed stay in place, grayed out with an "Ended" label. */
 export default function HolidayAttractionsTable() {
   const [types, setTypes] = useState<AttractionType[]>([])
   const [freeOnly, setFreeOnly] = useState(false)
@@ -165,24 +167,40 @@ export default function HolidayAttractionsTable() {
               </tr>
             </thead>
             <tbody>
-              {rows.map((a) => (
-                <tr key={a.anchor} className="border-b border-stone-200 last:border-0">
-                  <td className="px-4 py-3 align-top">
-                    <a
-                      href={`#${a.anchor}`}
-                      className="font-medium text-brick-600 no-underline hover:underline"
+              {rows.map((a) => {
+                const ended = isEnded(a)
+                return (
+                  <tr key={a.anchor} className="border-b border-stone-200 last:border-0">
+                    <td className="px-4 py-3 align-top">
+                      <a
+                        href={`#${a.anchor}`}
+                        className={`font-medium no-underline hover:underline ${
+                          ended ? 'text-stone-400' : 'text-brick-600'
+                        }`}
+                      >
+                        {a.name}
+                      </a>
+                      {ended && (
+                        <span className="ml-2 inline-block rounded bg-stone-200 px-1.5 py-0.5 align-middle text-[11px] font-medium uppercase tracking-wide text-stone-600">
+                          Ended
+                        </span>
+                      )}
+                      {/* Highlights is hidden on small screens, so it folds in here. */}
+                      <p className={`m-0 mt-0.5 text-xs sm:hidden ${ended ? 'text-stone-400' : 'text-stone-500'}`}>
+                        {a.highlights}
+                      </p>
+                    </td>
+                    <td className={`px-4 py-3 align-top ${ended ? 'text-stone-400' : 'text-stone-600'}`}>{a.city}</td>
+                    <td
+                      className={`hidden px-4 py-3 align-top sm:table-cell ${
+                        ended ? 'text-stone-400' : 'text-stone-600'
+                      }`}
                     >
-                      {a.name}
-                    </a>
-                    {/* Highlights is hidden on small screens, so it folds in here. */}
-                    <p className="m-0 mt-0.5 text-xs text-stone-500 sm:hidden">{a.highlights}</p>
-                  </td>
-                  <td className="px-4 py-3 align-top text-stone-600">{a.city}</td>
-                  <td className="hidden px-4 py-3 align-top text-stone-600 sm:table-cell">
-                    {a.highlights}
-                  </td>
-                </tr>
-              ))}
+                      {a.highlights}
+                    </td>
+                  </tr>
+                )
+              })}
             </tbody>
           </table>
         </div>

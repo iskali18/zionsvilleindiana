@@ -36,6 +36,10 @@ export interface HolidayAttraction {
   /** True only where the article says admission is free. Unknown pricing
    *  never counts as free. */
   free: boolean
+  /** Last day (YYYY-MM-DD), from the article's Dates line. After this day the
+   *  row is grayed out with an "Ended" label. It stays in the table, so the
+   *  count in the title still matches. */
+  endDate: string
 }
 
 /** A to Z by name, matching the article's original table. */
@@ -43,6 +47,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "A Christmas Carol at Indiana Repertory Theatre",
     anchor: "a-christmas-carol",
+    endDate: "2026-12-26",
     city: "Indianapolis",
     highlights: "Live theatrical production of Charles Dickens\u2019 classic Christmas story, featuring Ebenezer Scrooge and three visiting spirits",
     types: ["Live Performances"],
@@ -51,6 +56,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "A Merry Prairie Holiday at Conner Prairie",
     anchor: "conner-prairie",
+    endDate: "2026-12-28",
     city: "Fishers",
     highlights: "Holiday light displays, 3D projection show, tubing hill, sock skating rink, carousel, and Santa\u2019s Sleigh Barn",
     types: ["Lights & Displays", "Holiday Festivals", "Santa Visits"],
@@ -59,6 +65,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "AES Indiana Yuletide Celebration",
     anchor: "yuletide-celebration",
+    endDate: "2026-12-23",
     city: "Indianapolis",
     highlights: "Live holiday stage production featuring the Indianapolis Symphony Orchestra, singers, dancers, and cirque performers",
     types: ["Live Performances"],
@@ -67,6 +74,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Athenaeum Christkindlmarkt",
     anchor: "athenaeum-christkindlmarkt",
+    endDate: "2026-12-20",
     city: "Indianapolis",
     highlights: "Free German-style Christmas market with handmade gifts, German food, live music, and children\u2019s crafts",
     types: ["Christmas Markets"],
@@ -75,6 +83,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Carmel Christkindlmarkt",
     anchor: "carmel-christkindlmarkt",
+    endDate: "2026-12-24",
     city: "Carmel",
     highlights: "Free German-style holiday market with artisan vendors, food, entertainment, and Santa visits; skating costs extra",
     types: ["Christmas Markets", "Santa Visits"],
@@ -83,6 +92,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Celebration Crossing at the Indiana State Museum",
     anchor: "celebration-crossing",
+    endDate: "2027-01-03",
     city: "Indianapolis",
     highlights: "Santa\u2019s house, L.S. Ayres window displays, Snowfall Express trackless train ride, holiday performances, and Santa breakfasts",
     types: ["Lights & Displays", "Museum Events", "Train Rides", "Santa Visits"],
@@ -91,14 +101,16 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Christmas at the Zoo",
     anchor: "christmas-at-the-zoo",
+    endDate: "2027-01-03",
     city: "Indianapolis",
-    highlights: "Holiday lights, Santa\u2019s Magic Cottage, and reindeer; two sensory-friendly evenings",
+    highlights: "Holiday lights, Santa\u2019s Magic Cottage, and reindeer; sensory-friendly evening Wed, Dec. 16",
     types: ["Lights & Displays", "Santa Visits"],
     free: false,
   },
   {
     name: "Christmas Experience at Dull\u2019s Tree Farm",
     anchor: "dulls-tree-farm",
+    endDate: "2026-12-20",
     city: "Thorntown",
     highlights: "Free admission to the Christmas tree farm with live reindeer, wagon rides, and seasonal activities; some activities cost extra",
     types: ["Holiday Festivals", "Farms"],
@@ -107,6 +119,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Christmas Nights of Lights at the Indiana State Fairgrounds",
     anchor: "christmas-nights-of-lights",
+    endDate: "2026-12-31",
     city: "Indianapolis",
     highlights: "2-mile drive-through light show synchronized to music broadcast on your car radio",
     types: ["Lights & Displays", "Drive-Through Lights"],
@@ -115,6 +128,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Christmas Shows at Beef & Boards Dinner Theatre",
     anchor: "beef-and-boards-christmas",
+    endDate: "2027-01-03",
     city: "Indianapolis",
     highlights: "Holiday Inn and A Christmas Carol, with a buffet lunch or dinner before each show",
     types: ["Live Performances"],
@@ -123,6 +137,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Circle of Lights on Monument Circle",
     anchor: "circle-of-lights",
+    endDate: "2027-01-16",
     city: "Indianapolis",
     highlights: "Free holiday light display on the Soldiers and Sailors Monument",
     types: ["Lights & Displays"],
@@ -131,14 +146,16 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Conservatory Crossing at Garfield Park Conservatory",
     anchor: "conservatory-crossing",
+    endDate: "2026-12-27",
     city: "Indianapolis",
-    highlights: "Poinsettias, twinkling lights, model trains, and a miniature holiday village; free admission Sat, Dec. 5, 10 a.m.\u20131 p.m., during Santa\u2019s visit",
+    highlights: "Poinsettias, twinkling lights, model trains, and a miniature holiday village",
     types: ["Lights & Displays"],
-    free: true,
+    free: false,
   },
   {
     name: "Festival of Trees at the Indiana Historical Society",
     anchor: "festival-of-trees",
+    endDate: "2027-01-02",
     city: "Indianapolis",
     highlights: "More than 75 themed Christmas trees at the Indiana History Center; cookie decorating and evening Twilight Nights",
     types: ["Lights & Displays", "Museum Events"],
@@ -147,6 +164,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Glimmer Lights at Piney Acres",
     anchor: "piney-acres-glimmer-lights",
+    endDate: "2026-12-20",
     city: "Fortville",
     highlights: "Train ride through Christmas lights at Piney Acres Farm; hot cocoa, cookie, and Santa\u2019s cabin",
     types: ["Lights & Displays", "Farms", "Train Rides", "Santa Visits"],
@@ -155,6 +173,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Holiday Stroll at Kelsay Farms",
     anchor: "kelsay-farms-holiday-stroll",
+    endDate: "2026-12-23",
     city: "Whiteland",
     highlights: "Walk-through light displays, farm animals, and fire pits",
     types: ["Lights & Displays", "Farms"],
@@ -163,6 +182,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Holiday Train Rides on the Nickel Plate Express",
     anchor: "nickel-plate-express",
+    endDate: "2027-01-02",
     city: "Noblesville",
     highlights: "Reindeer Express with Santa; holiday light railbike ride; 21-and-older rides",
     types: ["Train Rides", "Santa Visits"],
@@ -171,6 +191,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Jingle Rails at the Eiteljorg Museum",
     anchor: "jingle-rails",
+    endDate: "2027-01-18",
     city: "Indianapolis",
     highlights: "Model trains on more than 1,200 feet of track past Indianapolis and western landmarks",
     types: ["Lights & Displays", "Museum Events"],
@@ -179,6 +200,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Mail a Letter to Santa",
     anchor: "letters-to-santa",
+    endDate: "2026-12-23",
     city: "Multiple locations",
     highlights: "Free Santa mailboxes where children can drop off Christmas letters and receive personalized replies by mail",
     types: ["Letters to Santa"],
@@ -187,6 +209,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Mistletoe Music Festival at the Indianapolis Artsgarden",
     anchor: "mistletoe-music-festival",
+    endDate: "2026-12-17",
     city: "Indianapolis",
     highlights: "Free holiday concerts featuring school choirs, jazz bands, orchestras, and other ensembles",
     types: ["Live Performances"],
@@ -195,6 +218,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Santa Express & Breakfast with Santa at Stuckey Farm",
     anchor: "stuckey-farm",
+    endDate: "2026-12-13",
     city: "Sheridan",
     highlights: "Santa Express train ride with an original holiday story; Breakfast with Santa buffet",
     types: ["Farms", "Train Rides", "Santa Visits"],
@@ -203,6 +227,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Trees of Plainfield",
     anchor: "trees-of-plainfield",
+    endDate: "2026-12-13",
     city: "Plainfield",
     highlights: "Free walking trail of decorated Christmas trees, with holiday activities, s\u2019mores, and photo opportunities",
     types: ["Lights & Displays"],
@@ -211,6 +236,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Ultimate Country Christmas at Lark Ranch",
     anchor: "lark-ranch",
+    endDate: "2026-12-23",
     city: "Greenfield",
     highlights: "Christmas Train ride through a mile of lights; Santa visits, Santa\u2019s Workshop crafts, and farm animals",
     types: ["Lights & Displays", "Holiday Festivals", "Farms", "Train Rides", "Santa Visits"],
@@ -219,6 +245,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "WinterFaire at The Children\u2019s Museum of Indianapolis",
     anchor: "winterfaire",
+    endDate: "2027-02-15",
     city: "Indianapolis",
     highlights: "Indoor winter carnival with games, 47-foot slide, and Santa visits; free admission Thu, Dec. 24 (advance tickets required)",
     types: ["Museum Events", "Santa Visits"],
@@ -227,6 +254,7 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Winterland Holiday Light Show and Santaland",
     anchor: "danville-winterland",
+    endDate: "2026-12-27",
     city: "Danville",
     highlights: "Drive-through show with about 130 light displays; Santaland on weekends; fee per car",
     types: ["Lights & Displays", "Drive-Through Lights", "Santa Visits"],
@@ -235,12 +263,29 @@ export const ATTRACTIONS: HolidayAttraction[] = [
   {
     name: "Winterlights at Newfields",
     anchor: "winterlights",
+    endDate: "2027-01-03",
     city: "Indianapolis",
     highlights: "Millions of lights along a garden walking path; decorated Lilly House; Wintermarket",
     types: ["Lights & Displays"],
     free: false,
   },
 ]
+
+/** Today's date in Indianapolis as YYYY-MM-DD, same as the Christmas in
+ *  Zionsville table, so the server (UTC) and the browser agree. */
+function indianaTodayIso(): string {
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'America/Indiana/Indianapolis',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(new Date())
+}
+
+/** True once an attraction's last day has passed. */
+export function isEnded(a: HolidayAttraction): boolean {
+  return a.endDate < indianaTodayIso()
+}
 
 /** Attractions carrying ANY selected type (OR), and only free ones when the
  *  free toggle is on. Nothing selected means no type filter. */
