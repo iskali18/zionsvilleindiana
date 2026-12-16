@@ -9,7 +9,7 @@ metaDescription: "Nikki Blaine Couture is a fashion boutique and design studio i
 address: "99 N First St, Suite 100, Zionsville, IN 46077"
 phone: "(877) 464-5542"
 website: "https://nikkiblaine.com/"
-googleMapsUrl: ""
+googleMapsUrl: "https://maps.app.goo.gl/CU9LsNZngJQGDs3w8"
 lastVerified: "2026-12-14"
 galleryAlt:
 faqs:

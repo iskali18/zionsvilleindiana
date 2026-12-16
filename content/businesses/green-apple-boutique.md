@@ -9,7 +9,7 @@ metaDescription: "Green Apple Boutique sells activewear, lifestyle clothing, foo
 address: "20 N Main St, Zionsville, IN 46077"
 phone: "(317) 586-8727"
 website: "https://www.thegreenappleboutique.com/"
-googleMapsUrl: ""
+googleMapsUrl: "https://maps.app.goo.gl/qSBbmFMWNfLLqEKC6"
 lastVerified: "2026-12-14"
 galleryAlt:
 faqs:

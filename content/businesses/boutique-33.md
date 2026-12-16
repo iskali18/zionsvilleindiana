@@ -7,7 +7,7 @@ shortDescription: "Women’s clothing boutique on East Pine Street, just off Mai
 metaTitle: "Boutique 33 | Women’s Clothing in Zionsville, IN"
 metaDescription: "Boutique 33 is a women’s clothing boutique on East Pine Street in downtown Zionsville, with clothing, jewelry, and accessories."
 address: "33 E Pine St, Zionsville, IN 46077"
-googleMapsUrl: ""
+googleMapsUrl: "https://maps.app.goo.gl/WE8dLBeSS1xjYn1M8"
 lastVerified: "2026-12-14"
 galleryAlt:
 faqs:

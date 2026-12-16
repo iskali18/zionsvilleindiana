@@ -9,7 +9,7 @@ metaDescription: "Frances+Parke is a family-owned boutique in downtown Zionsvill
 address: "98 S Main St, Zionsville, IN 46077"
 phone: "(317) 593-5999"
 website: "https://francesparke.com/"
-googleMapsUrl: ""
+googleMapsUrl: "https://maps.app.goo.gl/XQ7EkBNPjJcnu8cR7"
 lastVerified: "2026-12-14"
 galleryAlt:
 faqs:

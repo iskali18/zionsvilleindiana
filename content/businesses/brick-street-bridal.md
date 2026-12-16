@@ -9,7 +9,7 @@ metaDescription: "Brick Street Bridal is a bridal boutique on Main Street in dow
 address: "40 N Main St, Zionsville, IN 46077"
 phone: "(317) 344-0116"
 website: "https://brickstreetbridal.com/"
-googleMapsUrl: ""
+googleMapsUrl: "https://maps.app.goo.gl/NsneAQvgcsuqdsXL7"
 lastVerified: "2026-12-14"
 galleryAlt:
 faqs:
