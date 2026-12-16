@@ -103,7 +103,7 @@ const itineraries: Itinerary[] = [
     stops: [
       { name: 'Gifted', href: '/businesses/gifted', note: 'European and American gifts just off Main Street' },
       { name: 'Auberge', href: 'https://www.auberge-restaurant.com/', external: true, note: 'French lunch at the Brick Street Inn' },
-      { name: 'Grapevine Cottage', href: 'https://grapevinecottage.com/', external: true, note: 'French and Italian wines, gifts, and accessories' },
+      { name: 'Grapevine Cottage', href: '/businesses/grapevine-cottage', note: 'French and Italian wines, gifts, and accessories' },
       { name: "Angelo's Italian Market", href: '/businesses/angelos-italian-market', note: 'fresh pasta, sauces, and Italian pantry items' },
     ],
   },

@@ -16,7 +16,7 @@ hero_position: "center 45%"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
 featured: true
 tags: [holiday, shopping]
-lastUpdated: "2026-12-14"
+lastUpdated: "2026-12-15"
 ---
 
 Ladies’ Night returns to Downtown Zionsville this December for an evening of holiday shopping, dining, and seasonal specials at local businesses. The annual event is part of Christmas in the Village.
@@ -83,10 +83,10 @@ The Zionsville Chamber of Commerce has announced the following participating loc
 - [The Scoop](/businesses/the-scoop)
 - Tipsy Mermaid
 - [Truffles & Creams](/businesses/truffles-and-creams)
-- Village Home
+- [Village Home](/businesses/village-home)
 - Village Mercantile
 - Vintage Charm
-- Zionsville Olive Oil
+- [Zionsville Olive Oil](/businesses/zionsville-olive-oil)
 - [Zionsville Pizzeria](/businesses/zionsville-pizzeria)
 
 </div>

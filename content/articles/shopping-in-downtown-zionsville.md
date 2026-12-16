@@ -7,7 +7,7 @@ hubOrder: 30
 draft: false
 hero_image: /images/articles/shopping-hero.webp
 hero_position: "center 65%"
-lastUpdated: "2026-12-14"
+lastUpdated: "2026-12-15"
 faqs:
   - q: "Are downtown Zionsville shops open on Sundays?"
     a: "Some downtown shops are open on Sundays, but many independent boutiques are closed on Sundays and Mondays. Check individual business hours or Google listings before making a special trip."
@@ -132,6 +132,7 @@ Downtown gift and home shops cover flowers, furniture, lighting, décor, paper g
 
 ### Village Home
 - **Address:** 27 E. Cedar St
+- **Local guide:** [Village Home](/businesses/village-home)
 - Village Home carries home décor and furnishings and offers interior design services.
 
 ### Zionsville Flower Company
@@ -165,7 +166,7 @@ Food-and-drink shopping downtown is built around take-home treats and ingredient
 
 ### Grapevine Cottage
 - **Address:** 61 S. Main St
-- **Website:** [grapevinecottage.com](https://www.grapevinecottage.com/)
+- **Local guide:** [Grapevine Cottage](/businesses/grapevine-cottage)
 - Grapevine Cottage is a wine shop with wine, gift baskets, artisan bread, cheese, beer, crackers, snacks, and wine accessories.
 
 ### Moody's Butcher Shop
@@ -190,7 +191,7 @@ Food-and-drink shopping downtown is built around take-home treats and ingredient
 
 ### Zionsville Olive Oil
 - **Address:** 31 E. Pine St
-- **Website:** [zionsvilleoliveoil.com](https://www.zionsvilleoliveoil.com/)
+- **Local guide:** [Zionsville Olive Oil](/businesses/zionsville-olive-oil)
 - Zionsville Olive Oil carries extra-virgin olive oils, infused oils, balsamic vinegars, and products customers can sample before purchasing.
 
 ---
@@ -201,7 +202,7 @@ Downtown also has shops for project supplies, classes, games, hobbies, bikes, an
 
 ### Abby's Garden Parties
 - **Address:** 40 E. Poplar St
-- **Website:** [abbysgardenparties.com](https://www.abbysgardenparties.com/)
+- **Local guide:** [Abby’s Garden Parties](/businesses/abbys-garden-parties)
 - Abby’s Garden Parties is a DIY terrarium bar and plant shop where visitors build custom terrariums using their own pot, plants, and decorations.
 
 ### eBoom Electric Bikes

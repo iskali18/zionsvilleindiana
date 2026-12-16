@@ -230,7 +230,7 @@ Several businesses in the Village offer opportunities to learn a new skill or wo
   </figcaption>
 </figure>
 
-- **[Abby’s Garden Parties](https://www.abbysgardenparties.com/)** — Create a terrarium using plants, containers, and decorative accessories. The DIY terrarium bar welcomes walk-in visitors during regular business hours.
+- **[Abby’s Garden Parties](/businesses/abbys-garden-parties)** — Create a terrarium using plants, containers, and decorative accessories. The DIY terrarium bar welcomes walk-in visitors during regular business hours.
 - <span id="meet-at-mahj" class="scroll-mt-20"></span>**[Meet at Mahj](https://meetatmahj.com/)** — A studio and specialty shop dedicated to American mahjong, with beginner lessons and scheduled open play sessions.
 - <span id="angelos-italian-market" class="scroll-mt-20"></span>**[Angelo’s Italian Market](https://www.eatangelospasta.com/makepasta)** — Learn to make fresh pasta during a hands-on class.
 - <span id="out-of-the-blue-art-studios" class="scroll-mt-20"></span>**[Out of the Blue Art Studio](https://outofthebluezionsville.com/)** — Painting classes and private group workshops, with a cardinal painting class scheduled for January.
