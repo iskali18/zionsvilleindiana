@@ -1,5 +1,5 @@
 ---
-title: "Zionsville Street Dance"
+title: "Street Dance"
 description: "The 2027 Zionsville Street Dance takes place September 25 on Main Street, with a live concert, food trucks, local beverages, and a children’s area."
 metaTitle: "Zionsville Street Dance 2027 | September 25"
 metaDescription: "The 2027 Zionsville Street Dance is scheduled for September 25 from 6–10 p.m. on Main Street in downtown Zionsville, with live music, food trucks, and a children’s area."
@@ -12,10 +12,8 @@ location: "Downtown Zionsville"
 address: "Main Street"
 externalUrl: "https://www.facebook.com/events/1457424689077476"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
-image: /images/events/zionsville-street-dance.webp
-imageAlt: "Crowd gathered on Main Street in downtown Zionsville during the Zionsville Street Dance"
-photoCredit: "Photo by Indiana State Festivals Association"
-photoCreditHeroOnly: false
+image: /images/events/street-dance-zionsville-hero.webp
+imageAlt: "People dancing and smiling in a crowd beneath colorful lights."
 featured: true
 tags: [music, ticketed, outdoor, family, fall]
 lastUpdated: "2026-12-10"
