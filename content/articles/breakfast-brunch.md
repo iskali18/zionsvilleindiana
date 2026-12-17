@@ -12,7 +12,7 @@ ctas:
     href: "/articles/downtown-zionsville-restaurants"
   - label: "Zionsville coffee shops"
     href: "/articles/coffee-shops"
-lastUpdated: "2026-12-03"
+lastUpdated: "2026-12-17"
 faqs:
   - q: "Where can I get breakfast in Zionsville?"
     a: "For a full sit-down breakfast or brunch, try Rosie’s Place, Lincoln Square Pancake House, Egg Republic, Auberge, or Café Patachou on Pine."
@@ -150,7 +150,7 @@ Menu specialties include French Toast with lemon-lavender cream and berries; Sou
 ### Bowdie’s Chophouse
 
 - **Address:** [10814 Creek Way, Suite 2](https://maps.app.goo.gl/2GWYbiaciWYeaPZx7)
-- **Website:** [bowdieschophouse.com](https://bowdieschophouse.com/)
+- **Local guide:** [Bowdie’s Chophouse](/businesses/bowdies-chophouse)
 
 Bowdie’s Chophouse is an upscale steakhouse at the Graham Rahal Automotive Campus on 106th Street in Zionsville. The restaurant offers full table service in a distinctive dining room with views of performance cars displayed within the automotive campus. The weekend brunch menu features elevated morning selections, including steakhouse-style egg preparations, seafood specialties, and savory plates.
 
@@ -186,7 +186,7 @@ House favorites include the Classic Bagel with Lox and the Big Bob, a brisket-an
 ### RIVET Coffee Bar
 
 - **Address:** [10850 Creek Way](https://maps.app.goo.gl/Wo9uJUa5xa38eaTH7)
-- **Website:** [rivetcoffee.com](https://rivetcoffee.com/)
+- **Local guide:** [RIVET Coffee Bar](/businesses/rivet-coffee-bar)
 
 RIVET Coffee Bar is a specialty coffee shop and restaurant in Creekside Corporate Park on 106th Street in Zionsville. The spacious café offers counter service with tables, lounge seating, and counter seats, with space for remote work or casual meetings. The menu features coffee roasted nearby in Westfield, alongside baked-egg dishes, avocado toast, house-made pastries, and Liège waffles—yeast-risen Belgian waffles made with pearl sugar.
 

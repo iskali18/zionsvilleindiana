@@ -8,7 +8,7 @@ hubOrder: 50
 draft: false
 hero_image: /images/articles/coffee-to-go.webp
 hero_position: "center 45%"
-lastUpdated: "2026-12-14"
+lastUpdated: "2026-12-17"
 faqs:
   - q: "What coffee shops are in downtown Zionsville?"
     a: "Roasted in the Village on East Pine Street is downtown Zionsville’s independent coffee shop, located near the brick Main Street area."
@@ -102,7 +102,7 @@ Roasted makes its syrups from scratch with whole ingredients to flavor lattes an
 
 The menu includes espresso drinks, brewed coffee, tea, breakfast burritos, and baked goods. See the [Roasted in the Village local guide](/businesses/roasted-in-the-village) for photos and menu highlights.
 
-## [RIVET Coffee Bar](https://www.rivetcoffee.com/) {#rivet}
+## [RIVET Coffee Bar](/businesses/rivet-coffee-bar) {#rivet}
 
 - **Location:** [10850 Creek Wy, Zionsville, IN 46077](https://maps.app.goo.gl/wqEn3HHSoRxZ2nLAA)
 - **Known for:** Specialty-grade coffee in a performance-car setting

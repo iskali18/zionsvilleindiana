@@ -11,7 +11,7 @@ ctas:
     href: /downtown
   - label: View upcoming events
     href: /events
-lastUpdated: "2026-11-28"
+lastUpdated: "2026-12-17"
 faqs:
   - q: "Can you drink on Main Street Zionsville?"
     a: "Yes. During DORA hours, adults 21 and older may carry an alcoholic beverage purchased from an approved DORA establishment within the district. That includes the brick-paved Main Street area."
@@ -132,7 +132,7 @@ The businesses below are the current designated permittees listed on the Town of
 10. [Zionsville Pizzeria](/businesses/zionsville-pizzeria)
 11. [The Friendly Tavern](/businesses/friendly-tavern)
 12. [The Scoop](/businesses/the-scoop)
-13. Bowdie’s Chophouse
+13. [Bowdie’s Chophouse](/businesses/bowdies-chophouse)
 
 Participating businesses may change over time. Before ordering, look for official DORA signage at the business or check the town’s current permittee list.
 

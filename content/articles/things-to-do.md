@@ -11,7 +11,7 @@ ctas:
     href: /events
   - label: Explore Zionsville coffee shops
     href: /articles/coffee-shops
-lastUpdated: "2026-12-15"
+lastUpdated: "2026-12-17"
 faqs:
   - q: "What is there to do in Zionsville, Indiana in winter?"
     a: "Zionsville offers boutique and specialty shopping on brick-paved Main Street, antiques at Brown’s Antiques, local history at the SullivanMunce Cultural Center, hands-on workshops, concerts at the STAR Bank Performing Arts Center and St. Francis In-The-Fields, winter walks on the Big-4 Rail Trail, and seasonal events such as Christmas in the Village and Winterfest."
@@ -162,7 +162,7 @@ Coffee shops, bakeries, and specialty food stores can be found throughout Zionsv
   </figcaption>
 </figure>
 
-**RIVET Coffee Bar**, located on the Graham Rahal Campus, serves locally roasted specialty coffee, tea, breakfast, and lunch.
+**[RIVET Coffee Bar](/businesses/rivet-coffee-bar)**, located on the Graham Rahal Campus, serves locally roasted specialty coffee, tea, breakfast, and lunch.
 
 **[Mochaland](/businesses/mochaland)** along Michigan Road focuses on global coffee origins and brewing traditions, including traditional Turkish coffee and Arabic qahwah.
 

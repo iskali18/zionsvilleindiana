@@ -8,7 +8,7 @@ draft: false
 hero_image: /images/articles/dining-downtown-zionsville-tipsy-mermaid-sign.webp
 hero_credit: "© ZionsvilleIndiana.com"
 hero_position: "center 65%"
-lastUpdated: "2026-11-06"
+lastUpdated: "2026-12-17"
 faqs:
   - q: "What are the best restaurants in downtown Zionsville?"
     a: "Downtown Zionsville has restaurants across a range of styles — French cuisine at Auberge, New American with live music at Cobblestone, an oyster bar at Noah Grant's, Italian at Convivio, and casual options like Rush on Main and The Friendly Tavern. The right choice depends on what you're in the mood for."
@@ -203,13 +203,19 @@ Downtown dessert stops include ice cream, pies, soft serve, and other classic tr
 ### Bowdie's Chophouse
 
 * **Address:** 10814 Creek Way, Suite 2
-* **Website:** [bowdieschophouse.com](https://bowdieschophouse.com/)
+* **Local guide:** [Bowdie's Chophouse](/businesses/bowdies-chophouse)
 * Bowdie's Chophouse is a steakhouse and bar in Creekside Corporate Park on 106th Street, southeast of the Main Street Village district. The Zionsville location serves dinner, weekend brunch, cocktails, wine, steaks, seafood, and chophouse sides.
+
+### Megumi
+
+* **Address:** 640 S. Main St
+* **Local guide:** [Megumi](/businesses/megumi)
+* Megumi is a casual Japanese restaurant on South Main Street, just south of the Village district. The restaurant serves hibachi, sushi, ramen, udon, Japanese rice dishes, and bubble tea, with dine-in and carryout options.
 
 ### RIVET Coffee Bar
 
 * **Address:** 10850 Creek Way
-* **Website:** [rivetcoffee.com](https://rivetcoffee.com/)
+* **Local guide:** [RIVET Coffee Bar](/businesses/rivet-coffee-bar)
 * RIVET Coffee Bar is located inside the Graham Rahal Performance building in Creekside Corporate Park on 106th Street. The Zionsville café serves specialty coffee, espresso drinks, cold brew, tea, smoothies, Liege waffles, pastries, sandwiches, and café bowls.
 
 ### Zionsville Public House
