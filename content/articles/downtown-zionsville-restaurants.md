@@ -5,10 +5,10 @@ metaDescription: "Explore restaurants in downtown Zionsville organized by meal t
 category: "discovery"
 hubOrder: 20
 draft: false
-hero_image: /images/articles/dining-downtown-zionsville-tipsy-mermaid-sign.webp
+hero_image: /images/articles/restaurants-downtown-zionsville-hero.webp
 hero_credit: "© ZionsvilleIndiana.com"
 hero_position: "center 65%"
-lastUpdated: "2026-12-17"
+lastUpdated: "2026-12-18"
 faqs:
   - q: "What are the best restaurants in downtown Zionsville?"
     a: "Downtown Zionsville has restaurants across a range of styles — French cuisine at Auberge, New American with live music at Cobblestone, an oyster bar at Noah Grant's, Italian at Convivio, and casual options like Rush on Main and The Friendly Tavern. The right choice depends on what you're in the mood for."
@@ -72,9 +72,9 @@ Downtown breakfast ranges from freshly baked bagels to full-service brunch. Gabl
 ## Coffee & Cafés {#coffee-cafes}
 
 <figure>
-  <img src="/images/articles/zionsville-coffee-shops-roasted-in-the-village.webp" alt="Roasted in the Village coffee counter in downtown Zionsville, with a wood service bar, espresso machine, bottled syrups, menu boards, and a spring drink menu." class="rounded-lg shadow-sm" />
+  <img src="/images/articles/zionsville-coffee-shops-roasted-in-the-village-2.webp" alt="Customer ordering coffee at the counter inside Roasted in the Village, with menu boards, pastries and an espresso machine." class="rounded-lg shadow-sm" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Roasted in the Village is Zionsville's longest-running independent coffee shop, known for its house-made syrups and rotating seasonal menu. <span class="not-italic">© ZionsvilleIndiana.com</span>
+    Roasted in the Village on Main Street serves coffee, espresso drinks and pastries in downtown Zionsville. <span class="not-italic">© ZionsvilleIndiana.com</span>
   </figcaption>
 </figure>
 
