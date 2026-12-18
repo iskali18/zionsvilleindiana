@@ -113,6 +113,8 @@ Portable restrooms are in the parking lot southeast of **Pine and Main Street**.
 
 Free public parking lots are at the northwest corner of **Main Street and Sycamore Street** and the southwest corner of **Main Street and Pine Street**. Street parking is also available throughout the downtown area, though expect road closures along the course. See the [downtown parking section](/downtown#parking) for details.
 
+<!-- NEWSLETTER -->
+
 ## Downtown map
 
 Save the [downtown Zionsville map](/articles/downtown-zionsville-map) to your phone before you go. It shows the Main Street area, including nearby restaurants, shops, public parking, restrooms, and landmarks.

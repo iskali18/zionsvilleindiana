@@ -60,7 +60,7 @@ export default function BeehiivForm({ form = 'slim', heading, description, class
       )}
       {description && <p className="text-sm text-stone-700 leading-relaxed mb-4">{description}</p>}
       <div ref={box} />
-      {(heading || description) && (
+      {form === 'slim' && (
         <p className="text-xs text-stone-500 mt-3">
           We only use your email address to send you our newsletter.{' '}
           <Link href="/privacy" className="text-brick-600 hover:text-brick-700">

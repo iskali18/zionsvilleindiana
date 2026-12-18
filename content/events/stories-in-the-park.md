@@ -66,6 +66,8 @@ Lions Park is adjacent to [Creekside Nature Park](/parks/creekside-nature-park),
 
 [Visit the Zionsville Lions Club website →](https://www.zionsvillelions.com/)
 
+<!-- NEWSLETTER -->
+
 ## Downtown map
 
 Save the [downtown Zionsville map](/articles/downtown-zionsville-map) to your phone before you go. It shows the Main Street area, including nearby restaurants, shops, public parking, restrooms, and landmarks.

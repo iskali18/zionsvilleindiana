@@ -106,6 +106,8 @@ The Zionsville Christmas Parade begins at Eagle Elementary, passes the Hussey-Ma
   ></iframe>
 </div>
 
+<!-- NEWSLETTER -->
+
 ## Restrooms
 
 <figure class="md:float-right md:ml-6 md:mb-4 md:w-72 mb-4">

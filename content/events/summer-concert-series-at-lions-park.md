@@ -73,6 +73,8 @@ Additional parking is available along nearby streets and in public lots througho
 
 Lawn chairs or blankets are encouraged for seating on the grass, and picnics are welcome.
 
+<!-- NEWSLETTER -->
+
 ## Downtown map
 
 Save the [downtown Zionsville map](/articles/downtown-zionsville-map) to your phone before you go. It shows the Main Street area, including nearby restaurants, shops, public parking, restrooms, and landmarks.

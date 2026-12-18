@@ -66,6 +66,8 @@ Visitors can meet the artists and purchase artwork directly from them.
 
 Hosts include **Village Mercantile**, **Fivethirty Home** and **CV Art and Frame**, alongside organizer Main Street Zionsville.
 
+<!-- NEWSLETTER -->
+
 ## Parking
 
 Free public parking lots are located at the northwest corner of **Main Street and Sycamore Street** and the southwest corner of **Main Street and Pine Street**. Street parking is also available throughout the downtown area. See the [downtown parking section](/downtown#parking) for details.

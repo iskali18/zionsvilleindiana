@@ -93,6 +93,8 @@ Downtown Zionsville has several restaurants, cafés, and dessert shops within wa
 
 See the [downtown Zionsville restaurants guide](/articles/downtown-zionsville-restaurants) for additional dining options.
 
+<!-- NEWSLETTER -->
+
 ## Downtown Zionsville Map
 
 The [downtown Zionsville map](/articles/downtown-zionsville-map) shows local shops, restaurants, public parking lots, restrooms, and landmarks near the market.

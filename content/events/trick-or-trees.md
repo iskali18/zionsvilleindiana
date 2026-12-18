@@ -92,6 +92,8 @@ Advance registration is recommended; tickets typically sell out. Online registra
 
 **[Trick or Trees registration information](https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=29969)**
 
+<!-- NEWSLETTER -->
+
 ## Downtown map
 
 Save the [downtown Zionsville map](/articles/downtown-zionsville-map) to your phone before you go. It shows the Main Street area, including nearby restaurants, shops, public parking, restrooms, and landmarks.

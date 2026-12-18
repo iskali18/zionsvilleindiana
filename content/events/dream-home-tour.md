@@ -102,6 +102,8 @@ Tickets can be purchased through Indianapolis Monthly’s official Dream Home ti
 
 Morning Light is the official charity partner for the 2026 tour, and ticket sales support its work. The Indianapolis nonprofit runs the Abbie Hunt Bryce Home, a twelve-bed residence that provides free hospice care to terminally ill people of limited means.
 
+<!-- NEWSLETTER -->
+
 ## Parking
 
 Indianapolis Monthly directs Dream Home visitors to the parking area at:

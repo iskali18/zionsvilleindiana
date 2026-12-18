@@ -37,6 +37,8 @@ The tradition of kissing the bricks at the Indianapolis Motor Speedway dates bac
 
 [See more information about Kiss the Bricks →](https://www.facebook.com/events/1109487668757995)
 
+<!-- NEWSLETTER -->
+
 ## Downtown Zionsville Map
 
 The [downtown Zionsville map](/articles/downtown-zionsville-map) shows shops, restaurants, public parking lots, restrooms, and landmarks throughout the Village.

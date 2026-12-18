@@ -69,6 +69,8 @@ Participating businesses and activities may vary by date.
 
 [Check for event updates →](https://www.facebook.com/mainstreetZionsville)
 
+<!-- NEWSLETTER -->
+
 ## Downtown Zionsville Map
 
 The [downtown Zionsville map](/articles/downtown-zionsville-map) shows shops, restaurants, public parking lots, restrooms, and landmarks throughout the Village.

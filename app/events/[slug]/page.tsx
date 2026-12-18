@@ -5,6 +5,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import Header from '@/components/layout/Header'
 import Footer from '@/components/layout/Footer'
+import BeehiivForm, { NEWSLETTER_HEADING, NEWSLETTER_DESCRIPTION } from '@/components/BeehiivForm'
 import Breadcrumb from '@/components/ui/Breadcrumb'
 import ShareButton from '@/components/ui/ShareButton'
 import EventEndedBanner, { hasEnded } from '@/components/EventEndedBanner'
@@ -414,6 +415,21 @@ const getLinkText = (url: string) => {
   return `${clean} →`
 }
 
+/** Where a page wants the newsletter sign-up, set in its markdown. */
+const NEWSLETTER_MARKER = '<!-- NEWSLETTER -->'
+
+/** beehiiv Slim form in the boxed callout, same as /events. */
+function NewsletterBox() {
+  return (
+    <BeehiivForm
+      form="slim"
+      heading={NEWSLETTER_HEADING}
+      description={NEWSLETTER_DESCRIPTION}
+      className="my-10"
+    />
+  )
+}
+
 export default async function EventPage({ params }: Props) {
   const { slug } = await params
   let data: Awaited<ReturnType<typeof getEvent>>
@@ -609,14 +625,17 @@ export default async function EventPage({ params }: Props) {
                 seasonal callouts.
               - SANTA_FIRE_TRUCK_SCHEDULE: the fire truck ride search and
                 schedule.
-              - SANTA_FIRE_TRUCK_MAP: the fire truck ride neighborhood map. */}
+              - SANTA_FIRE_TRUCK_MAP: the fire truck ride neighborhood map.
+              - NEWSLETTER: the newsletter sign-up. Goes after the main content,
+                before the page's own Parking, Restrooms or Downtown Map
+                section. Pages without it get the form after the body. */}
           {(() => {
             const TABLE = '<!-- CHRISTMAS_EVENT_TABLE -->'
             const STRIP = '<!-- SEASONAL_STRIP -->'
             const SANTA = '<!-- SANTA_FIRE_TRUCK_SCHEDULE -->'
             const SANTA_MAP = '<!-- SANTA_FIRE_TRUCK_MAP -->'
             const parts = contentHtml.split(
-              /(<!-- (?:CHRISTMAS_EVENT_TABLE|SEASONAL_STRIP|SANTA_FIRE_TRUCK_SCHEDULE|SANTA_FIRE_TRUCK_MAP) -->)/
+              /(<!-- (?:CHRISTMAS_EVENT_TABLE|SEASONAL_STRIP|SANTA_FIRE_TRUCK_SCHEDULE|SANTA_FIRE_TRUCK_MAP|NEWSLETTER) -->)/
             )
             return parts.map((part, i) => {
               if (part === TABLE) {
@@ -627,11 +646,17 @@ export default async function EventPage({ params }: Props) {
               }
               if (part === SANTA) return <SantaFireTruckSchedule key={i} />
               if (part === SANTA_MAP) return <SantaFireTruckMap key={i} />
+              if (part === NEWSLETTER_MARKER) return <NewsletterBox key={i} />
               return part.trim() ? (
                 <div key={i} className="prose-village" dangerouslySetInnerHTML={{ __html: part }} />
               ) : null
             })
           })()}
+
+          {/* Newsletter sign-up for pages without the NEWSLETTER marker: after
+              the page's own content, before the template's Parking & Restrooms
+              section and the FAQs. */}
+          {!contentHtml.includes(NEWSLETTER_MARKER) && <NewsletterBox />}
 
           {/* Map (optional, set via mapEmbedUrl in frontmatter) */}
           {meta.mapEmbedUrl && (

@@ -101,6 +101,8 @@ There is no formal awards ceremony. Age-group awards will not be mailed.
 
 ---
 
+<!-- NEWSLETTER -->
+
 ## Parking
 
 The **Lions Park lot** is available but fills quickly on race day. Additional parking is available throughout downtown Zionsville.

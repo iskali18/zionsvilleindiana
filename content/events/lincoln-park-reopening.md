@@ -59,6 +59,8 @@ The afternoon will include live 19th-century American music and interpretive sto
 
 The event will also include an American flag raising by Boy Scout Den 358, community booths, and remarks from the Zionsville mayor and other participants highlighting the park’s transformation and history.
 
+<!-- NEWSLETTER -->
+
 ## Parking
 
 Free public parking lots are at the northwest corner of **Main Street and Sycamore Street** and the southwest corner of **Main Street and Pine Street**. Street parking is also available throughout the downtown area. See the [downtown parking section](/downtown#parking) for details.

@@ -71,6 +71,8 @@ The market is part of Zionsville Parks & Recreation’s Winterfest, a seasonal p
 
 For additional holiday events, see the [Christmas in Zionsville guide](/events/christmas-in-zionsville).
 
+<!-- NEWSLETTER -->
+
 ## Parking & Restrooms
 
 <figure class="md:float-right md:ml-6 md:mb-4 md:w-72 mb-4">

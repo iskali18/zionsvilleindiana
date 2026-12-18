@@ -172,6 +172,8 @@ The Boys & Girls Club of Boone County is the highlighted charity for the 2026 ra
 
 The Zionsville Optimist Club has organized Hit the Bricks for more than four decades and describes it as Boone County’s longest continuously held event. Visit the [official registration page](https://runsignup.com/Race/IN/Zionsville/HitTheBricks) for race updates and registration.
 
+<!-- NEWSLETTER -->
+
 ## Downtown Map
 
 Save the [downtown Zionsville map](/articles/downtown-zionsville-map) to your phone before the race. It identifies public parking, restrooms, restaurants, shops and landmarks near Main Street.

@@ -70,6 +70,8 @@ Children 5 years of age and under are free. Reservations can be made online, by 
 
 Comfortable walking shoes are recommended for the outdoor tour. Snacks, cider and water are available for purchase at SullivanMunce during check-in. Tours welcome children, though SullivanMunce recommends an earlier departure time for younger children while it is still light outside.
 
+<!-- NEWSLETTER -->
+
 ## Downtown map
 
 Save the [downtown Zionsville map](/articles/downtown-zionsville-map) to your phone before you go. It shows the Main Street area, including nearby restaurants, shops, public parking, restrooms, and landmarks.

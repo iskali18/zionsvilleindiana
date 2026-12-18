@@ -57,6 +57,8 @@ The celebration also marks the opening of Lincoln Lights, the park’s seasonal 
 
 **[Official Event Information and Registration](https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=29892)**
 
+<!-- NEWSLETTER -->
+
 ## Restrooms
 
 <figure class="md:float-right md:ml-6 md:mb-4 md:w-72 mb-4">

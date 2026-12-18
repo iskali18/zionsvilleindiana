@@ -82,6 +82,8 @@ Free public lots are located at the northwest corner of Main Street and Sycamore
 
 See the [**Downtown Zionsville parking guide**](/downtown#parking).
 
+<!-- NEWSLETTER -->
+
 ## Downtown map
 
 Save the [downtown Zionsville map](/articles/downtown-zionsville-map) to your phone before you go. It shows the Main Street area, including nearby restaurants, shops, public parking, restrooms, and landmarks.

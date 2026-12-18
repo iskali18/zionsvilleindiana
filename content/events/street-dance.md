@@ -65,6 +65,8 @@ Children must be accompanied by an adult at all times. Organizers ask attendees 
 
 Attendees must present their ID and QR code at the entrance gate. An event wristband will be issued upon entry.
 
+<!-- NEWSLETTER -->
+
 ## Downtown Zionsville Map
 
 The [downtown Zionsville map](/articles/downtown-zionsville-map) shows shops, restaurants, public parking lots, restrooms, and landmarks throughout the Village.

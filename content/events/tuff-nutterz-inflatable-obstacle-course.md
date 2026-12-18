@@ -127,6 +127,8 @@ Food trucks may be on site. There are no lockers, but the ticket office staff wi
   </figcaption>
 </figure>
 
+<!-- NEWSLETTER -->
+
 ## Parking
 
 Parking is available at Mulberry Fields, with additional parking at Zionsville Middle School directly south of the park. When church services are not taking place, additional parking may also be available at Zionsville United Methodist Church across Whitestown Road.

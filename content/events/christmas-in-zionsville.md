@@ -185,6 +185,8 @@ Register through [Zionsville Parks & Recreation](https://zionsvillein.myrec.com/
 
 Christmas Eve and Christmas Day service times for Zionsville churches are listed in our [Christmas church services guide](/events/christmas-church-services).
 
+<!-- NEWSLETTER -->
+
 ## Parking & Restrooms for Downtown Christmas Events
 
 <figure class="md:float-right md:ml-6 md:mb-4 md:w-72 mb-4">

@@ -95,6 +95,8 @@ Several restaurants and coffee spots are a short walk from the market. A few way
 
 **Take home** — [Angelo's Italian Market](/businesses/angelos-italian-market) carries fresh pasta, sauces, prepared foods, and Italian market goods to take home after the market.
 
+<!-- NEWSLETTER -->
+
 ## Downtown map
 
 Save the [downtown Zionsville map](/articles/downtown-zionsville-map) to your phone before you go. It shows the Main Street area, including nearby restaurants, shops, public parking, restrooms, and landmarks.

@@ -71,6 +71,8 @@ Pumpkins & Hayrides is an annual autumn tradition held at Lions Park, hosted by 
 - **Food**
 - **Kids costume contest at 4:00 PM**
 
+<!-- NEWSLETTER -->
+
 ## Parking
 
 Parking at Lions Park is free for this event, though the on-site lot may fill quickly.
