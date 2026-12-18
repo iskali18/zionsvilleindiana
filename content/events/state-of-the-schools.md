@@ -14,8 +14,8 @@ address: "6905 South 525 East"
 addressLocality: "Whitestown"
 postalCode: "46075"
 externalUrl: "https://zionsvillechamberofcommerce.growthzoneapp.com/calendar/Details/2027-state-of-the-schools-breakfast-2041497"
-image: /images/events/zcs-state-of-the-schools-2026.webp
-imageAlt: "Interior lobby and central staircase at a Zionsville Community Schools facility featuring multilingual welcome greetings printed on the stair risers."
+image: /images/events/state-of-the-schools-zionsville-zchs-winter.webp
+imageAlt: "Exterior of Zionsville Community High School with the large Z emblem, main entrance and flagpoles."
 photoCredit: "© ZionsvilleIndiana.com"
 featured: true
 tags: [civic, free, indoor]
