@@ -12,14 +12,13 @@ endDateTime: "2027-02-05T19:45:00-05:00"
 location: "Lincoln Park, Zionsville"
 address: "100 W. Oak St."
 externalUrl: "https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=29892"
-image: /images/events/fireside-nights-zionsville.webp
-imageAlt: "Clear geodesic igloo tents lit with blue lights along a brick walkway lined with warm string lights at Lincoln Park in Zionsville"
+image: /images/events/fireside-nights-zionsville-hero.webp
+imageAlt: "Flames rising from glowing logs in an outdoor fire pit against a softly lit nighttime background."
 hero_position: "center 45%"
-photoCredit: "Photo by Zionsville Parks & Recreation"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
 featured: true
 tags: [family, outdoor]
-lastUpdated: "2026-11-28"
+lastUpdated: "2026-12-18"
 faqs:
   - q: "When is Fireside Nights at Lincoln Park?"
     a: "Fireside Nights takes place February 5, 6, 12, and 13, 2027, with 45-minute igloo rentals starting at 4, 5, 6, and 7 p.m."
