@@ -7,7 +7,7 @@ hubOrder: 30
 draft: false
 hero_image: /images/articles/shopping-hero.webp
 hero_position: "center 65%"
-lastUpdated: "2026-12-15"
+lastUpdated: "2026-12-17"
 faqs:
   - q: "Are downtown Zionsville shops open on Sundays?"
     a: "Some downtown shops are open on Sundays, but many independent boutiques are closed on Sundays and Mondays. Check individual business hours or Google listings before making a special trip."
@@ -41,8 +41,7 @@ This guide groups downtown Zionsville shops by category, including boutiques, ho
 <figure>
   <img src="/images/articles/southern-fancy-zionsville.webp" alt="Southern Fancy Boutique window display in downtown Zionsville featuring women’s clothing, evergreen garland, blue and white ornaments, and an illuminated Christmas tree." class="rounded-lg shadow-sm" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Southern Fancy Boutique on Main Street showcases winter fashions and festive window decorations during the Christmas shopping season in Zionsville.<br />
-    <span class="not-italic">© ZionsvilleIndiana.com.</span>
+    Southern Fancy Boutique on Main Street showcases winter fashions and festive window decorations during the Christmas shopping season in Zionsville. <span class="not-italic">© ZionsvilleIndiana.com.</span>
   </figcaption>
 </figure>
 
@@ -100,8 +99,7 @@ Downtown clothing shops cover everyday boutique pieces, activewear, accessories,
 <figure>
   <img src="/images/articles/shopping-downtown-zionsville-fivethirty-home.webp" alt="The historic red brick exterior and front entrance of Fivethirty Home décor and furniture shop on South Main Street in downtown Zionsville." class="rounded-lg shadow-sm" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Fivethirty Home fills its red brick storefront windows with furniture, home décor, and painted pieces.<br />
-    <span class="not-italic">© ZionsvilleIndiana.com.</span>
+    Fivethirty Home fills its red brick storefront windows with furniture, home décor, and painted pieces. <span class="not-italic">© ZionsvilleIndiana.com.</span>
   </figcaption>
 </figure>
 
@@ -111,7 +109,7 @@ Downtown gift and home shops cover flowers, furniture, lighting, décor, paper g
 
 ### Blooms by Dragonfly
 - **Address:** 176 S. Main St
-- **Website:** [bloomsbydragonfly.com](https://www.bloomsbydragonfly.com/)
+- **Local guide:** [Blooms by Dragonfly](/businesses/blooms-by-dragonfly)
 - Blooms by Dragonfly is a florist known for seasonal floral arrangements and fresh bouquets for everyday gifts, events, and celebrations.
 
 ### Fivethirty Home
@@ -122,7 +120,7 @@ Downtown gift and home shops cover flowers, furniture, lighting, décor, paper g
 ### From Bud to Blooms
 - **Address:** 275 S. Main St
 - **Phone:** (317) 979-8776
-- **Website:** [frombudtoblooms.com](https://www.frombudtoblooms.com/)
+- **Local guide:** [From Bud to Blooms](/businesses/from-bud-to-blooms)
 - From Bud to Blooms is a flower shop on South Main Street offering floral arrangements and consultations for gifts, events, and special occasions.
 
 ### Gifted
@@ -137,7 +135,7 @@ Downtown gift and home shops cover flowers, furniture, lighting, décor, paper g
 
 ### Zionsville Flower Company
 - **Address:** 275 S. Main St
-- **Website:** [zionsvilleflowerdelivery.com](https://zionsvilleflowerdelivery.com/)
+- **Local guide:** [Zionsville Flower Company](/businesses/zionsville-flower-company)
 - Zionsville Flower Company creates custom floral arrangements for holidays, sympathy flowers, weddings, gifts, and special events.
 
 ### Zionsville Lighting
@@ -150,8 +148,7 @@ Downtown gift and home shops cover flowers, furniture, lighting, décor, paper g
 <figure>
   <img src="/images/articles/shopping-downtown-zionsville-my-sugar-pie-patio.webp" alt="The outdoor patio seating area at My Sugar Pie in downtown Zionsville, featuring pink metal tables, chairs, and striped umbrellas in front of the white building storefront." class="rounded-lg shadow-sm" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    My Sugar Pie’s pink patio furniture and round pie sign stand out along East Pine Street near the Village shops.<br />
-    <span class="not-italic">© ZionsvilleIndiana.com.</span>
+    My Sugar Pie’s pink patio furniture and round pie sign stand out along East Pine Street near the Village shops. <span class="not-italic">© ZionsvilleIndiana.com.</span>
   </figcaption>
 </figure>
 
@@ -239,8 +236,7 @@ Downtown also has shops for project supplies, classes, games, hobbies, bikes, an
 <figure>
   <img src="/images/articles/shopping-downtown-zionsville-midwest-jewelers.webp" alt="The storefront window and main entryway of Midwest Jewelers & Estate Buyers in downtown Zionsville, featuring a life-size metal suit of armor statue and a brick planter filled with ferns." class="rounded-lg shadow-sm" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Midwest Jewelers is one of the more recognizable storefronts on Main Street, with jewelry displays in the windows and a knight statue by the entrance.<br />
-    <span class="not-italic">© ZionsvilleIndiana.com.</span>
+    Midwest Jewelers is one of the more recognizable storefronts on Main Street, with jewelry displays in the windows and a knight statue by the entrance. <span class="not-italic">© ZionsvilleIndiana.com.</span>
   </figcaption>
 </figure>
 
@@ -293,8 +289,7 @@ Downtown’s bookshops are small, independent places for browsing: one with rare
 <figure>
   <img src="/images/articles/shopping-downtown-zionsville-art-in-hand.webp" alt="The storefront entrance and accessibility ramp of Art IN Hand Gallery on Main Street in downtown Zionsville, featuring an overhead wooden sign and a sidewalk chalkboard display." class="rounded-lg shadow-sm" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Art IN Hand Gallery opens onto a covered porch, with a sidewalk sign highlighting original art by local artists.<br />
-    <span class="not-italic">© ZionsvilleIndiana.com.</span>
+    Art IN Hand Gallery opens onto a covered porch, with a sidewalk sign highlighting original art by local artists. <span class="not-italic">© ZionsvilleIndiana.com.</span>
   </figcaption>
 </figure>
 
