@@ -1,7 +1,8 @@
 ---
 title: "Restaurants in Downtown Zionsville"
 metaTitle: "Downtown Zionsville Restaurants: Main Street Dining Guide"
-metaDescription: "Explore restaurants in downtown Zionsville organized by meal type. Compare breakfast, coffee shops, sit-down dining, pizza, desserts, and DORA rules."
+metaDescription: "Find breakfast, lunch, dinner, coffee, pizza and desserts along Zionsville’s historic Main Street and nearby, with parking and DORA information."
+description: "From bagels and coffee to casual lunches, fine dining and sweet treats, with a downtown map, public parking details and DORA information."
 category: "discovery"
 hubOrder: 20
 draft: false
