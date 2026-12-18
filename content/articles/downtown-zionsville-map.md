@@ -13,7 +13,7 @@ ctas:
     href: /downtown
   - label: See upcoming events
     href: /events
-lastUpdated: "2026-12-15"
+lastUpdated: "2026-12-18"
 faqs:
   - q: "What does this downtown Zionsville map show?"
     a: "The map covers the brick-paved Village district along Main Street and nearby side streets. It includes numbered markers for restaurants, cafés, retail shops, and galleries, plus locations for public parking lots, public restrooms, the SullivanMunce Cultural Center, and Lions Park."
@@ -71,7 +71,7 @@ The PDF is best for printing. Use the JPEG when you want a phone copy for walkin
 - 6 • [Roasted in the Village](/businesses/roasted-in-the-village) — coffee, baked goods, and light café fare
 - 7 • Café Patachou — omelettes, salads, sandwiches, and desserts
 - 8 • [Cobblestone](/businesses/cobblestone) — New American fare with live music
-- 9 • [Auberge & Brick Street Inn](/businesses/auberge) — traditional and contemporary French cuisine
+- 9 • [Auberge](/businesses/auberge) & [Brick Street Inn](/businesses/brick-street-inn) — traditional and contemporary French cuisine
 - 10 • Tipsy Mermaid — Key West-inspired food and cocktails
 - 11 • Rush on Main — Chicagoland-style food and family-friendly bar
 - 12 • Salty Cowboy — Tex-Mex with tequila and beer
@@ -88,7 +88,7 @@ The PDF is best for printing. Use the JPEG when you want a phone copy for walkin
 - 30 • [Midwest Jewelers](/businesses/midwest-jewelers) — new and estate jewelry and watches
 - 33 • [Duo Boutique](/businesses/duo-boutique) — women's apparel for work and events
 - 34 • [Southern Fancy Boutique](/businesses/southern-fancy-boutique) — affordable women's fashion
-- 35 • Vintage Charm — on-trend women's clothing and gifts
+- 35 • [Vintage Charm](/businesses/vintage-charm) — on-trend women's clothing and gifts
 - 38 • [Jewel Box Jewelers](/businesses/jewel-box-jewelers) — diamonds, gemstones, and custom jewelry and watches
 - 41 • [Frances+Parke](/businesses/frances-parke) — clothing and accessories for men and women
 - 47 • [Green Apple Active Apparel](/businesses/green-apple-boutique) — activewear and lifestyle clothing
@@ -98,12 +98,12 @@ The PDF is best for printing. Use the JPEG when you want a phone copy for walkin
 
 **Gifts, Home, Books & Art**
 
-- 22 • Village Mercantile — women's clothing, gifts, and locally themed goods
-- 23 • Zionsville Flower Company — custom floral arrangements
+- 22 • [Village Mercantile](/businesses/village-mercantile) — women's clothing, gifts, and locally themed goods
+- 23 • [From Bud to Blooms](/businesses/from-bud-to-blooms) & [Zionsville Flower Company](/businesses/zionsville-flower-company) — custom floral arrangements
 - 24 • [Village Yarn Company](/businesses/village-yarn-company) — yarn, needles, patterns, and classes
 - 25 • Art IN Hand Gallery — cooperative gallery featuring local artists
 - 26 • [Fivethirty Home](/businesses/fivethirty-home) — painted furniture, home décor, and gifts
-- 31 • Blooms by Dragonfly — florist with seasonal arrangements
+- 31 • [Blooms by Dragonfly](/businesses/blooms-by-dragonfly) — florist with seasonal arrangements
 - 36 • The Curious Squirrel Bookshop — independent bookstore amplifying underrepresented voices
 - 37 • Thomas Kinkade Gallery — Thomas Kinkade paintings and collectibles
 - 39 • [Black Dog Books](/businesses/black-dog-books) — collectible, gently read, and local books
