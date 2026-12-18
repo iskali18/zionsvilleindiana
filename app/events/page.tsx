@@ -17,6 +17,7 @@ import {
 import { getUpcomingEvents, buildEventSchema, indianaDate, matchEventToSlug } from '@/lib/calendar'
 import { formatShortDate, formatDateRange, todayIso, toIso, fitNames, timeRange, eventCardTime } from '@/lib/weekend'
 import SeasonalGuidesStrip from '@/components/SeasonalGuidesStrip'
+import BeehiivForm, { NEWSLETTER_HEADING, NEWSLETTER_DESCRIPTION } from '@/components/BeehiivForm'
 
 /** The year or years the listed events fall in: "2026", or "2026–2027" once
  *  next year's events are listed. Starts at the current year and runs to the
@@ -288,6 +289,14 @@ export default async function EventsPage() {
             </div>
           )}
         </section>
+
+        {/* Newsletter sign-up (beehiiv Slim form) */}
+        <BeehiivForm
+          form="slim"
+          heading={NEWSLETTER_HEADING}
+          description={NEWSLETTER_DESCRIPTION}
+          className="mb-14"
+        />
 
         {/* Upcoming community events from Google Calendar */}
         <section>

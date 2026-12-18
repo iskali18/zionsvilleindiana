@@ -19,7 +19,7 @@ export default function PrivacyPage() {
 
         <div className="mt-6 mb-10">
           <h1 className="font-display text-4xl text-stone-900">Privacy Policy</h1>
-          <p className="text-stone-500 mt-2">Last updated: {new Date().getFullYear()}</p>
+          <p className="text-stone-500 mt-2">Last updated: December 17, 2026</p>
         </div>
 
         <div className="prose-village">
@@ -32,61 +32,96 @@ export default function PrivacyPage() {
 
           <h2>Information We Collect</h2>
           <p>
-            We do not collect personal information directly from visitors. We do not operate
-            a user account system, mailing list, or contact form at this time.
+            You can browse our website without creating an account. If you subscribe to our
+            newsletter, we collect the email address you provide and information associated
+            with your subscription.
           </p>
           <p>
-            We use <strong>Google Analytics 4 (GA4)</strong> to understand how visitors use
-            this site. GA4 may collect:
-          </p>
-          <ul>
-            <li>Pages visited and time spent on the site</li>
-            <li>General geographic location (country, region, city)</li>
-            <li>Device type, browser, and operating system</li>
-            <li>Referring website or search query</li>
-          </ul>
-          <p>
-            This data is aggregated and anonymous. We cannot identify individual visitors
-            through Google Analytics.
+            When you visit the website, our hosting and analytics services may automatically
+            collect technical and usage information, such as your IP address, browser type,
+            device information, approximate location, referring websites, and pages visited.
+            This information helps us operate, protect, and improve the website.
           </p>
 
-          <h2>Cookies</h2>
+          <h2>Website Analytics and Cookies</h2>
           <p>
-            Google Analytics uses cookies to distinguish visitors and track sessions. These
-            are small text files stored in your browser. You can disable cookies in your
-            browser settings or use a browser extension to opt out of Google Analytics
-            tracking.
+            We use <strong>Google Analytics 4 (GA4)</strong> to understand how visitors use
+            our website and which content is most useful. Google Analytics may collect
+            information about page visits, interactions, session duration, approximate
+            geographic location, devices, and traffic sources. It may use cookies and similar
+            technologies to measure website activity.
           </p>
           <p>
-            To opt out of Google Analytics across all sites, you can install the{' '}
-            <a
-              href="https://tools.google.com/dlpage/gaoptout"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-brick-600 hover:text-brick-700"
-            >
+            You can manage or delete cookies through your browser settings. You can also use the{' '}
+            <a href="https://tools.google.com/dlpage/gaoptout" target="_blank"
+              rel="noopener noreferrer" className="text-brick-600 hover:text-brick-700">
               Google Analytics Opt-out Browser Add-on
+            </a>. For more information, see{' '}
+            <a href="https://policies.google.com/technologies/partner-sites" target="_blank"
+              rel="noopener noreferrer" className="text-brick-600 hover:text-brick-700">
+              how Google uses information from sites that use its services
             </a>.
           </p>
 
-          <h2>Third-Party Links</h2>
+          <h2>Newsletter</h2>
           <p>
-            This site links to external websites including business websites, event pages,
-            and government resources. These sites have their own privacy policies and we are
-            not responsible for their practices.
+            We use beehiiv to manage subscriptions and deliver our newsletter. When you
+            subscribe, beehiiv processes your email address and may record subscription
+            details, signup source, and technical information associated with your signup.
+          </p>
+          <p>
+            Newsletter analytics may record email opens and link clicks through tracking
+            pixels and similar technologies. We use this information to understand reader
+            interests, measure newsletter performance, and improve our content.
+          </p>
+          <p>
+            We do not sell or rent subscribers’ email addresses or share them with advertisers
+            for their own marketing purposes. We use service providers to manage and deliver
+            the newsletter. You can unsubscribe at any time using the unsubscribe link in
+            each newsletter.
+          </p>
+          <p>
+            For more information about beehiiv, see its{' '}
+            <a href="https://www.beehiiv.com/privacy" target="_blank"
+              rel="noopener noreferrer" className="text-brick-600 hover:text-brick-700">
+              Privacy Policy
+            </a>.
+          </p>
+
+          <h2>Third-Party Services and Links</h2>
+          <p>
+            We use third-party services to host the website, measure traffic, and manage
+            newsletter subscriptions. These providers may process information as needed
+            to deliver their services. Information may also be disclosed when required by law
+            or when necessary to protect the security of the website and its visitors.
+          </p>
+          <p>
+            Our website links to external business websites, event pages, government resources,
+            and other websites. Embedded content, such as maps, may also be provided by third
+            parties that use their own cookies or collect technical information when loaded.
+            External websites and services are subject to their own privacy policies.
           </p>
 
           <h2>Google Calendar</h2>
           <p>
-            The community events calendar on this site pulls data from the Google Calendar
-            API. No visitor data is sent to Google Calendar — it is used only to display
-            event information.
+            The community events calendar uses the Google Calendar API to display event
+            information. If you follow a link to Google Calendar or add an event to your own
+            calendar, your use of that service is subject to Google’s privacy policy.
+          </p>
+
+          <h2>Data Retention and Your Choices</h2>
+          <p>
+            Information may be retained as needed to operate the website, manage newsletter
+            subscriptions, honor unsubscribe requests, and meet applicable legal obligations.
+            Retention periods may vary depending on the information and service involved.
+            You can manage cookies through your browser and unsubscribe from the newsletter
+            at any time.
           </p>
 
           <h2>Children's Privacy</h2>
           <p>
-            This site is not directed at children under 13 and does not knowingly collect
-            any personal information from children.
+            This website is not directed at children under 13, and we do not knowingly
+            collect personal information from children under 13.
           </p>
 
           <h2>Changes to This Policy</h2>
