@@ -5,22 +5,22 @@ metaTitle: "Christmas Church Services in Zionsville & Whitestown 2026"
 metaDescription: "2026 Christmas church services in Zionsville and Whitestown, Indiana, with schedules for Catholic Mass, candlelight worship, and special services."
 eventType: annual
 schemaType: WebPage
-startDate: "2026-12-13"
+startDate: "2026-12-20"
 endDate: "2026-12-25"
-occurrences: ["2026-12-13", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+occurrences: ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
 location: "Churches in Zionsville and Whitestown"
-image: /images/events/christmas-church-services-nativity-hero.webp
-imageAlt: "Nativity scene with Mary, Joseph and other figures gathered around baby Jesus in a wooden stable surrounded by glowing Christmas lights."
+image: /images/events/christmas-church-services-hero-tree.webp
+imageAlt: "Illuminated stone church with a steeple and a large decorated Christmas tree at night."
 featured: true
 tags: [holiday]
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-18"
 faqs:
   - q: "Where can I attend a candlelight Christmas Eve service in Zionsville or Whitestown?"
     a: "Salem Methodist Church and Zionsville United Methodist Church offer candlelight services in Zionsville. Eagle Church and New Hope Christian Church offer candlelight services in Whitestown."
   - q: "Which churches hold Christmas services before Christmas Eve?"
-    a: "Zionsville Christian Church, Zionsville Presbyterian Church, Zionsville United Methodist Church, Salt & Light Christian Church, New Hope Christian Church, and Traders Point Christian Church have special worship services scheduled between December 13 and 23."
+    a: "Zionsville Presbyterian Church, Zionsville United Methodist Church, Salt & Light Christian Church, New Hope Christian Church, and Traders Point Christian Church have special worship services scheduled between December 20 and 23."
   - q: "Are there Christmas services for those experiencing grief or loss?"
-    a: "Zionsville Christian Church holds its Longest Night service on December 16, and Zionsville United Methodist Church holds its Longest Night service on December 21. New Hope Christian Church also offers a special worship service on December 20 for those experiencing loss or hardship during the holidays."
+    a: "Zionsville United Methodist Church holds its Longest Night service on December 21. New Hope Christian Church also offers a special worship service on December 20 for those experiencing loss or hardship during the holidays."
   - q: "Which churches offer childcare during Christmas services?"
     a: "Zionsville Presbyterian Church, Zionsville United Methodist Church, New Hope Christian Church, and Traders Point Christian Church offer childcare or children’s programming during designated Christmas services. Availability and age requirements vary by church and service time."
   - q: "Which Christmas Eve church services can I watch online?"
@@ -49,8 +49,6 @@ Select a town below to view Christmas service times and church information.
 
 <table>
   <tbody>
-    <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Wednesday, December 16</th></tr>
-    <tr style="background-color: rgb(255 255 255);"><td><a href="#zionsville-christian-church">Zionsville Christian</a></td><td>6:30–7:30 p.m.</td><td>The Longest Night</td></tr>
     <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Sunday, December 20</th></tr>
     <tr style="background-color: rgb(255 255 255);"><td><a href="#zionsville-presbyterian-church">Zionsville Presbyterian</a></td><td>9 and 10:45 a.m.</td><td>Worship with cantata</td></tr>
     <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Monday, December 21</th></tr>
@@ -124,12 +122,9 @@ St. Alphonsus Liguori celebrates the Nativity of Jesus Christ with three Christm
 ### Zionsville Christian Church
 
 [120 N. 9th Street, Zionsville](https://maps.app.goo.gl/PqfVjnwc1niQJSGd8)  
-**The Longest Night:** December 16 · 6:30–7:30 p.m.  
 **Christmas Eve:** December 24 · 4–5 p.m.
 
 Zionsville Christian Church, a congregation of the Christian Church (Disciples of Christ), holds an afternoon Christmas Eve worship service.
-
-The Longest Night: A Service of Hope and Remembrance takes place earlier in December, providing a time of worship and reflection for those experiencing loss or difficult circumstances during the Christmas season.
 
 [See upcoming worship services →](https://zionsvillechristianchurch.org/events/)
 
@@ -185,8 +180,6 @@ Three churches in southern Whitestown also offer Christmas worship services near
 
 <table>
   <tbody>
-    <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Sunday, December 13</th></tr>
-    <tr style="background-color: rgb(255 255 255);"><td><a href="#new-hope-christian-church">New Hope Christian</a></td><td>5 p.m.</td><td>Christmas worship</td></tr>
     <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Sunday, December 20</th></tr>
     <tr style="background-color: rgb(255 255 255);"><td><a href="#new-hope-christian-church">New Hope Christian</a></td><td>5 p.m.</td><td>Special Christmas worship</td></tr>
     <tr style="background-color: rgb(245 245 244);"><th colspan="3" scope="colgroup" style="font-family: inherit; font-size: 1.15em; font-weight: 700; color: rgb(41 37 36); border-bottom: 2px solid rgb(214 211 209);">Tuesday, December 22</th></tr>
@@ -212,12 +205,12 @@ Eagle Church’s Christmas Eve candlelight service features Christmas carols and
 ### New Hope Christian Church
 
 [5780 S. Main Street, Whitestown](https://maps.app.goo.gl/RCAw8S6gFrBF23A87)  
-**Christmas Worship:** December 13 and 20 · 5 p.m.  
+**Christmas Worship:** December 20 · 5 p.m.  
 **Christmas Eve:** December 24 · 2, 3:30, 5, 6:30 and 11 p.m.
 
 New Hope Christian Church offers five Christmas Eve candlelight services, with childcare available for children through age five. The 5 p.m. service is livestreamed on Facebook and YouTube.
 
-The church also holds two evening worship services earlier in December. The December 20 service is intended for those experiencing loss or other hardships during the Christmas season.
+The church also holds an evening worship service on December 20 for those experiencing loss or other hardships during the Christmas season.
 
 [See Christmas service details →](https://newhopecc.net/christmas-at-new-hope)
 
