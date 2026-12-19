@@ -47,9 +47,9 @@ export default function SeasonalGuidesStrip({
     <Link
       key={g.href}
       href={g.href}
-      className="font-medium text-brick-600 hover:text-brick-700 whitespace-nowrap"
+      className="font-medium text-brick-600 hover:text-brick-700 sm:whitespace-nowrap"
     >
-      {g.title} →
+      {g.title}&nbsp;→
     </Link>
   ))
 
@@ -60,10 +60,11 @@ export default function SeasonalGuidesStrip({
     return (
       <div className={`${className} ${TONES.bare} not-prose print:hidden`}>
         <p className="m-0 text-sm font-semibold text-stone-800">{heading}</p>
-        <p className="m-0 mt-1 text-sm">
+        {/* Phones: one link per line. Wider screens: one line with middots. */}
+        <p className="m-0 mt-1 text-sm flex flex-col gap-1 sm:block">
           {links.map((link, i) => (
             <span key={guides[i].href}>
-              {i > 0 && <span className="mx-2 text-stone-300">·</span>}
+              {i > 0 && <span className="hidden sm:inline mx-2 text-stone-300">·</span>}
               {link}
             </span>
           ))}

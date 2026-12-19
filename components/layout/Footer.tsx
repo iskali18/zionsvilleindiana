@@ -7,6 +7,7 @@ const columns = [
       { label: 'Events', href: '/events' },
       { label: 'Downtown', href: '/downtown' },
       { label: 'Guides', href: '/articles' },
+      { label: 'Local Businesses', href: '/businesses' },
     ],
   },
   {

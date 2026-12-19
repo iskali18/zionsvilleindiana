@@ -34,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/businesses`, changeFrequency: 'weekly', priority: 0.7 },
     { url: `${BASE}/tools/zcs-k8-schedule`, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${BASE}/tools/zchs-schedule`, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${BASE}/newsletter`, changeFrequency: 'yearly', priority: 0.5 },
     { url: `${BASE}/about`, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${BASE}/disclaimer`, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${BASE}/privacy`, changeFrequency: 'yearly', priority: 0.3 },

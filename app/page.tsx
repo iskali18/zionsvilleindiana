@@ -6,6 +6,7 @@ import Footer from '@/components/layout/Footer'
 import { getFeaturedEvents, formatOccurrenceList, eventHref, formatRunDates } from '@/lib/content'
 import { eventCardTime } from '@/lib/weekend'
 import SeasonalGuidesStrip from '@/components/SeasonalGuidesStrip'
+import BeehiivForm, { NEWSLETTER_HEADING, NEWSLETTER_DESCRIPTION } from '@/components/BeehiivForm'
 
 export const metadata: Metadata = {
   title: 'Zionsville Indiana — Events, Downtown & Community Guide',
@@ -92,13 +93,15 @@ const homepageSchema = {
   ],
 }
 
-const quickLinks = [
-  { label: 'Zionsville Facts', href: '/about' },
-  { label: 'Downtown', href: '/downtown' },
+const quickLinks: { label: string; href: string; highlight?: boolean }[] = [
+  { label: 'School Calendar', href: '/articles/zcs-school-calendar' },
   { label: 'Things to Do', href: '/things-to-do' },
-  { label: 'Farmers Market', href: '/events/farmers-market' },
-  { label: 'Fall Festival', href: '/events/fall-festival' },
-  { label: 'Christmas in Zionsville', href: '/events/christmas-in-zionsville' },
+  { label: 'Downtown Map', href: '/articles/downtown-zionsville-map' },
+  { label: 'Sip, Stroll & Shop', href: '/events/sip-stroll-and-shop' },
+  { label: 'Brick Street Market', href: '/events/brick-street-market' },
+  { label: 'Date Ideas for 2027', href: '/articles/date-ideas-near-indianapolis' },
+  // Always last, with an orange border to set it apart from the content links.
+  { label: 'Newsletter', href: '/newsletter', highlight: true },
 ]
 
 const featuredGuides = [
@@ -212,13 +215,15 @@ export default function HomePage() {
         <section className="bg-white border-b border-stone-100">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center gap-2 flex-wrap">
             <span className="text-xs text-stone-400 uppercase tracking-wider shrink-0 mr-1">
-              Popular:
+              Quick Links:
             </span>
             {quickLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="shrink-0 text-sm text-stone-600 hover:text-brick-600 border border-stone-200 hover:border-brick-300 px-3 py-1 rounded-full transition-colors"
+                className={`shrink-0 text-sm text-stone-600 hover:text-brick-600 border ${
+                  link.highlight ? 'border-brick-500' : 'border-stone-200 hover:border-brick-300'
+                } px-3 py-1 rounded-full transition-colors`}
               >
                 {link.label}
               </Link>
@@ -508,6 +513,17 @@ export default function HomePage() {
                 </Link>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* ── Newsletter sign-up (beehiiv Slim form) ─────────────────── */}
+        <section className="bg-white py-10">
+          <div className="max-w-3xl mx-auto px-4 sm:px-6">
+            <BeehiivForm
+              form="slim"
+              heading={NEWSLETTER_HEADING}
+              description={NEWSLETTER_DESCRIPTION}
+            />
           </div>
         </section>
 
