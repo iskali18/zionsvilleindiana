@@ -16,7 +16,7 @@ export const BEEHIIV_FORMS = {
 /** Wording above the Slim box on the events pages. */
 export const NEWSLETTER_HEADING = 'Want Zionsville events in your inbox?'
 export const NEWSLETTER_DESCRIPTION =
-  'Our newsletter is coming soon. Sign up to receive upcoming events, new local guides, and seasonal updates, sent once a week or less.'
+  'The newsletter is coming soon. Sign up to receive upcoming events, new local guides, and seasonal updates, sent once a week or less.'
 
 interface Props {
   form?: keyof typeof BEEHIIV_FORMS
@@ -49,20 +49,20 @@ export default function BeehiivForm({ form = 'slim', heading, description, class
     <div
       className={
         heading || description
-          ? `bg-white border border-stone-200 border-l-4 border-l-brick-600 rounded-r-lg px-5 py-5 sm:px-6 max-w-3xl ${className}`
+          ? `bg-village-50 border border-village-200 border-l-4 border-l-village-600 rounded-r-lg px-5 py-5 sm:px-6 max-w-3xl ${className}`
           : className
       }
     >
       {/* Styled as a callout, like the site's other boxed notes, so it doesn't
           read as a section heading for the page around it. */}
       {heading && (
-        <p className="font-display text-xl text-stone-900 mb-1">{heading}</p>
+        <p className="font-display text-xl text-village-800 mb-1">{heading}</p>
       )}
       {description && <p className="text-sm text-stone-700 leading-relaxed mb-4">{description}</p>}
       <div ref={box} />
       {form === 'slim' && (
         <p className="text-xs text-stone-500 mt-3">
-          We only use your email address to send you our newsletter.{' '}
+          Email addresses are used only to send the newsletter. Unsubscribe anytime.{' '}
           <Link href="/privacy" className="text-brick-600 hover:text-brick-700">
             Privacy Policy
           </Link>
