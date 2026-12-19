@@ -11,7 +11,7 @@ ctas:
     href: /events
   - label: Explore Zionsville coffee shops
     href: /articles/coffee-shops
-lastUpdated: "2026-12-17"
+lastUpdated: "2026-12-19"
 faqs:
   - q: "What is there to do in Zionsville, Indiana in winter?"
     a: "Zionsville offers boutique and specialty shopping on brick-paved Main Street, antiques at Brown’s Antiques, local history at the SullivanMunce Cultural Center, hands-on workshops, concerts at the STAR Bank Performing Arts Center and St. Francis In-The-Fields, winter walks on the Big-4 Rail Trail, and seasonal events such as Christmas in the Village and Winterfest."
@@ -233,7 +233,7 @@ Several businesses in the Village offer opportunities to learn a new skill or wo
 - **[Abby’s Garden Parties](/businesses/abbys-garden-parties)** — Create a terrarium using plants, containers, and decorative accessories. The DIY terrarium bar welcomes walk-in visitors during regular business hours.
 - <span id="meet-at-mahj" class="scroll-mt-20"></span>**[Meet at Mahj](https://meetatmahj.com/)** — A studio and specialty shop dedicated to American mahjong, with beginner lessons and scheduled open play sessions.
 - <span id="angelos-italian-market" class="scroll-mt-20"></span>**[Angelo’s Italian Market](https://www.eatangelospasta.com/makepasta)** — Learn to make fresh pasta during a hands-on class.
-- <span id="out-of-the-blue-art-studios" class="scroll-mt-20"></span>**[Out of the Blue Art Studio](https://outofthebluezionsville.com/)** — Painting classes and private group workshops, with a cardinal painting class scheduled for January.
+- <span id="out-of-the-blue-art-studios" class="scroll-mt-20"></span>**[Out of the Blue Art Studio](/businesses/out-of-the-blue-art-studio)** — Painting classes and private group workshops, with a cardinal painting class scheduled for January.
 - <span id="palette-art-studio" class="scroll-mt-20"></span>**[Palette Art Studio](https://www.itsaspacetocreate.com/)** — Drop-in art activities, classes, and creative workshops for children.
 
 Some activities require advance registration.
@@ -252,7 +252,7 @@ A Zionsville destination since 1945, Brown’s Antiques occupies three buildings
 
 ## Art Galleries {#art-galleries}
 
-**Art IN Hand Gallery** is an artist-owned cooperative featuring paintings, pottery, jewelry, photography, woodworking, and glass art by local artists. **CV Art and Frame** offers fine art sales, custom framing, and restoration, with the adjoining **Thomas Kinkade Gallery**. [See more downtown galleries and studios](/articles/shopping-in-downtown-zionsville#art-galleries) in the shopping guide.
+**[Art IN Hand Gallery](/businesses/art-in-hand-gallery)** is an artist-owned cooperative featuring paintings, pottery, jewelry, photography, woodworking, and glass art by local artists. **[CV Art and Frame](/businesses/cv-art-and-frame)** offers fine art sales, custom framing, and restoration, with the adjoining **Thomas Kinkade Gallery**. [See more downtown galleries and studios](/articles/shopping-in-downtown-zionsville#art-galleries) in the shopping guide.
 
 [↑ Back to activities](#at-a-glance)
 

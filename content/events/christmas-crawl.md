@@ -17,7 +17,7 @@ mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwY
 featured: true
 pinned: true
 tags: [holiday, shopping]
-lastUpdated: "2026-12-15"
+lastUpdated: "2026-12-19"
 ---
 
 The annual Christmas Crawl is an evening of holiday shopping and dining in Downtown Zionsville. Part of Christmas in the Village, the event is open to adults ages 21 and older.
@@ -60,9 +60,9 @@ The ugly Christmas sweater contest will take place at participating businesses. 
 <div class="md:columns-2">
 
 - [Angelo’s Italian Market](/businesses/angelos-italian-market)
-- Art IN Hand
+- [Art IN Hand](/businesses/art-in-hand-gallery)
 - [Cobblestone](/businesses/cobblestone)
-- COhatch
+- [COhatch](/businesses/cohatch)
 - Curious Squirrel
 - [Duo Boutique](/businesses/duo-boutique)
 - [Fivethirty Home](/businesses/fivethirty-home)
@@ -71,7 +71,7 @@ The ugly Christmas sweater contest will take place at participating businesses. 
 - [Jewel Box Jewelers](/businesses/jewel-box-jewelers)
 - [Midwest Jewelers](/businesses/midwest-jewelers)
 - [Noah Grant’s](/businesses/noah-grants)
-- Out of the Blue
+- [Out of the Blue](/businesses/out-of-the-blue-art-studio)
 - Rush on Main
 - Salty Cowboy
 - [The Friendly Tavern](/businesses/friendly-tavern)
@@ -82,7 +82,7 @@ The ugly Christmas sweater contest will take place at participating businesses. 
 - Vintage Charm
 - Zionsville Underground
 - [Zionsville Pizzeria](/businesses/zionsville-pizzeria)
-- zWORKS
+- [zWORKS](/businesses/zworks)
 
 </div>
 

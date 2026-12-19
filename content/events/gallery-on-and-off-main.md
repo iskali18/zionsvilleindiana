@@ -16,7 +16,7 @@ image: /images/events/gallery-on-and-off-main-zionsville-v2.webp
 imageAlt: "Ornate gold picture frames displaying blue artwork on a white gallery wall."
 featured: true
 tags: [art, shopping, free, downtown, fall]
-lastUpdated: "2026-09-10"
+lastUpdated: "2026-12-19"
 faqs:
   - q: "When is Gallery On & Off Main 2026?"
     a: "Gallery On & Off Main is Saturday, October 24, 2026, from noon to 8:00 p.m."
@@ -64,7 +64,7 @@ Participating merchants host local artists for the day, putting original work in
 
 Visitors can meet the artists and purchase artwork directly from them.
 
-Hosts include **Village Mercantile**, **Fivethirty Home** and **CV Art and Frame**, alongside organizer Main Street Zionsville.
+Hosts include **[Village Mercantile](/businesses/village-mercantile)**, **[Fivethirty Home](/businesses/fivethirty-home)** and **[CV Art and Frame](/businesses/cv-art-and-frame)**, alongside organizer Main Street Zionsville.
 
 <!-- NEWSLETTER -->
 

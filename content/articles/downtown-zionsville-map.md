@@ -13,7 +13,7 @@ ctas:
     href: /downtown
   - label: See upcoming events
     href: /events
-lastUpdated: "2026-12-18"
+lastUpdated: "2026-12-19"
 faqs:
   - q: "What does this downtown Zionsville map show?"
     a: "The map covers the brick-paved Village district along Main Street and nearby side streets. It includes numbered markers for restaurants, cafés, retail shops, and galleries, plus locations for public parking lots, public restrooms, the SullivanMunce Cultural Center, and Lions Park."
@@ -101,17 +101,17 @@ The PDF is best for printing. Use the JPEG when you want a phone copy for walkin
 - 22 • [Village Mercantile](/businesses/village-mercantile) — women's clothing, gifts, and locally themed goods
 - 23 • [From Bud to Blooms](/businesses/from-bud-to-blooms) & [Zionsville Flower Company](/businesses/zionsville-flower-company) — custom floral arrangements
 - 24 • [Village Yarn Company](/businesses/village-yarn-company) — yarn, needles, patterns, and classes
-- 25 • Art IN Hand Gallery — cooperative gallery featuring local artists
+- 25 • [Art IN Hand Gallery](/businesses/art-in-hand-gallery) — cooperative gallery featuring local artists
 - 26 • [Fivethirty Home](/businesses/fivethirty-home) — painted furniture, home décor, and gifts
 - 31 • [Blooms by Dragonfly](/businesses/blooms-by-dragonfly) — florist with seasonal arrangements
 - 36 • The Curious Squirrel Bookshop — independent bookstore amplifying underrepresented voices
-- 37 • Thomas Kinkade Gallery — Thomas Kinkade paintings and collectibles
+- 37 • [Thomas Kinkade Gallery](/businesses/cv-art-and-frame) — Thomas Kinkade paintings and collectibles
 - 39 • [Black Dog Books](/businesses/black-dog-books) — collectible, gently read, and local books
-- 42 • Out of the Blue Art Studios — working studio with original contemporary art
+- 42 • [Out of the Blue Art Studios](/businesses/out-of-the-blue-art-studio) — working studio with original contemporary art
 - 45 • [Village Home](/businesses/village-home) — home décor, furnishings, and interior design
 - 46 • Watch Us Weave — handwoven goods, fiber art, and classes
 - 49 • [Gifted](/businesses/gifted) — curated gifts, accessories, and jewelry
-- 51 • A King's Art Studio and Gallery — original paintings and artisan jewelry
+- 51 • [A King's Art Studio and Gallery](/businesses/a-kings-art-studio) — original paintings and artisan jewelry
 - 57 • [Abby's Garden Parties](/businesses/abbys-garden-parties) — DIY terrarium bar and plant shop
 - 58 • Meet at Mahj — mahjong classes, leagues, gifts, and accessories
 

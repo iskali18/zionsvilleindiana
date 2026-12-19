@@ -16,7 +16,7 @@ imageAlt: "Glowing pink and blue neon sign reading \"80s Night Main Street, Zion
 hero_position: "center 50%"
 featured: true
 tags: [family, free, music, arts, outdoor]
-lastUpdated: "2026-09-17"
+lastUpdated: "2026-12-19"
 faqs:
   - q: "When is 80s Night 2026?"
     a: "80s Night is Thursday, September 17, 2026, beginning at 5:00 p.m. in downtown Zionsville. The ending time has not yet been announced."
@@ -68,7 +68,7 @@ Participating shops and restaurants will put their own spin on the 1980s theme, 
 
 Each participating business will also have an ’80s cassette tape-inspired gift bag to give away to one lucky participant. Each bag will be filled with a selection of shop products, coupons and other fun items chosen by that business. That might mean candles from Fivethirty Home, a bottle of olive oil from Zionsville Olive Oil, a Zionsville coloring book or other goodies.
 
-**The Pigeons of Market Square** will perform from **6:00–8:00 PM** on the **COhatch** porch at **75 N Main St**, with an ’80s-themed set for the event. The local cover band plays music from artists including the Rolling Stones, Beatles, Motown acts and Tom Petty.
+**The Pigeons of Market Square** will perform from **6:00–8:00 PM** on the **[COhatch](/businesses/cohatch)** porch at **75 N Main St**, with an ’80s-themed set for the event. The local cover band plays music from artists including the Rolling Stones, Beatles, Motown acts and Tom Petty.
 
 At **7:00 PM**, **Rush on Main** will host ’80s Night Trivia with Indy’s Live Trivia. Teams can test their knowledge of 1980s movies, music, television and pop culture. Rush recommends arriving early to get a table and will offer $5 drafts during the event.
 

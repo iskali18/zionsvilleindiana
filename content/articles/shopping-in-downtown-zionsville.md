@@ -7,7 +7,7 @@ hubOrder: 30
 draft: false
 hero_image: /images/articles/shopping-hero.webp
 hero_position: "center 65%"
-lastUpdated: "2026-12-17"
+lastUpdated: "2026-12-19"
 faqs:
   - q: "Are downtown Zionsville shops open on Sundays?"
     a: "Some downtown shops are open on Sundays, but many independent boutiques are closed on Sundays and Mondays. Check individual business hours or Google listings before making a special trip."
@@ -281,7 +281,7 @@ Downtown’s bookshops are small, independent places for browsing: one with rare
 
 ### Brown's Antiques & Lampshades
 - **Address:** 315 N. 5th St
-- **Website:** [brownsantiquesandlampshades.com](https://www.brownsantiquesandlampshades.com/)
+- **Local guide:** [Brown’s Antiques & Lampshades](/businesses/browns-antiques-and-lampshades)
 - Brown’s Antiques & Lampshades has three buildings of antique and vintage finds, home accessories, and a large lampshade collection. The lampshade side traces its business to 1945.
 
 ---
@@ -299,25 +299,27 @@ Downtown galleries and studios make art part of the shopping district, from co-o
 
 ### A King's Art Studio and Gallery
 - **Address:** 60 E. Cedar St
+- **Local guide:** [A King’s Art Studio and Gallery](/businesses/a-kings-art-studio)
 - A King’s Art Studio and Gallery is a Cedar Street art studio and gallery featuring original artwork and photography.
 
 ### Art IN Hand Gallery
 - **Address:** 211 S. Main St
-- **Website:** [artinhandgallery.com](https://www.artinhandgallery.com/)
+- **Local guide:** [Art IN Hand Gallery](/businesses/art-in-hand-gallery)
 - Art IN Hand Gallery is an artist-owned cooperative gallery with work by local artists, including jewelry, painting, woodworking, printmaking, fused glass, photography, pottery, wood carving, and painted silk.
 
 ### CV Art and Frame / Thomas Kinkade Gallery
 - **Address:** 110 S. Main St
-- **Website:** [cvartandframe.com](https://cvartandframe.com/)
+- **Local guide:** [CV Art and Frame / Thomas Kinkade Gallery](/businesses/cv-art-and-frame)
 - CV Art and Frame offers fine art sales, custom framing, and restoration, with the adjoining Thomas Kinkade Gallery on Main Street.
 
 ### Laforge Art
 - **Address:** 70 S. Main St
+- **Local guide:** [Laforge Art](/businesses/laforge-art)
 - Laforge Art showcases the vibrant mixed-media and acrylic work of Zionsville artist Laura LaForge.
 
 ### Out of the Blue Art Studio
-- **Address:** 70 S. Main St
-- **Website:** [outofthebluezionsville.com](https://outofthebluezionsville.com/)
+- **Address:** 74 S. Main St
+- **Local guide:** [Out of the Blue Art Studio](/businesses/out-of-the-blue-art-studio)
 - Out of the Blue Art Studio is a working studio for porcelain, oil on canvas, and mixed-media art, with classes and workshops for youth and adults.
 
 ---

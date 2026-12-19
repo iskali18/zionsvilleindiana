@@ -71,9 +71,9 @@ const itineraries: Itinerary[] = [
     image: '/images/downtown/zionsville-main-street-restaurant.webp',
     imageAlt: 'Downtown Zionsville, Indiana',
     stops: [
-      { name: 'Art IN Hand Gallery', href: 'https://www.artinhandgallery.com/', external: true, note: 'paintings, pottery, photography, glasswork, and handcrafted jewelry by local artists' },
-      { name: 'CV Art and Frame & Thomas Kinkade Gallery', href: 'https://cvartandframe.com/', external: true, note: 'original artwork, fine art prints, and sculptures' },
-      { name: 'Out of the Blue Art Studio', href: 'https://outofthebluezionsville.com/', external: true, note: 'original artwork in a working artist\u2019s studio; stop in when open' },
+      { name: 'Art IN Hand Gallery', href: '/businesses/art-in-hand-gallery', note: 'paintings, pottery, photography, glasswork, and handcrafted jewelry by local artists' },
+      { name: 'CV Art and Frame & Thomas Kinkade Gallery', href: '/businesses/cv-art-and-frame', note: 'original artwork, fine art prints, and sculptures' },
+      { name: 'Out of the Blue Art Studio', href: '/businesses/out-of-the-blue-art-studio', note: 'original artwork in a working artist\u2019s studio; stop in when open' },
       { name: 'A King\u2019s Art Studio and Gallery', note: 'original paintings and artisan jewelry; check availability before visiting' },
       { name: 'Convivio', href: '/businesses/convivio', or: { name: 'Cobblestone', href: '/businesses/cobblestone' }, note: 'sit-down dinner downtown' },
     ],
