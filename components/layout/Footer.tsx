@@ -5,23 +5,25 @@ const columns = [
     heading: 'Explore',
     links: [
       { label: 'Events', href: '/events' },
-      { label: 'Downtown', href: '/downtown' },
-      { label: 'Guides', href: '/articles' },
-      { label: 'Local Businesses', href: '/businesses' },
+      { label: 'Things to Do', href: '/things-to-do' },
+      { label: 'Local Guides', href: '/articles' },
+      { label: 'Businesses', href: '/businesses' },
     ],
   },
   {
     heading: 'Downtown',
     links: [
+      { label: 'Overview', href: '/downtown' },
       { label: 'Restaurants', href: '/articles/downtown-zionsville-restaurants' },
       { label: 'Shopping', href: '/articles/shopping-in-downtown-zionsville' },
       { label: 'Parking', href: '/downtown#parking' },
     ],
   },
   {
-    heading: 'Info',
+    heading: 'Site',
     links: [
       { label: 'About Zionsville', href: '/about' },
+      { label: 'Newsletter', href: '/newsletter' },
       { label: 'Disclaimer', href: '/disclaimer' },
       { label: 'Privacy Policy', href: '/privacy' },
     ],
