@@ -1,14 +1,15 @@
 ---
-title: "Vintage Village Carriage Rides"
+title: "Vintage Village Carriage Rides (Dec. 19–20 Canceled)"
 description: "Horse-drawn carriage rides past historic Village homes, starting at the Santa House at Cedar and Main."
-metaTitle: "Free Zionsville Carriage Rides 2026 | Schedule & Route Map"
-metaDescription: "Free horse-drawn carriage rides in downtown Zionsville on Dec. 13 and 19–20, 2026, with complimentary hot cocoa. Walk-up rides are available."
+metaTitle: "Zionsville Carriage Rides, Dec. 19–20, 2026 (Canceled)"
+metaDescription: "The Vintage Village Carriage Rides scheduled for December 19 and 20, 2026, in downtown Zionsville have been canceled due to safety concerns."
 eventType: annual
 startDate: "2026-12-13"
 endDate: "2026-12-20"
 occurrences: ["2026-12-13", "2026-12-19", "2026-12-20"]
-startDateTime: "2026-12-13T15:00:00-05:00"
-endDateTime: "2026-12-13T17:00:00-05:00"
+startDateTime: "2026-12-19T15:00:00-05:00"
+endDateTime: "2026-12-20T17:00:00-05:00"
+eventStatus: "EventCancelled"
 location: "Santa House, Cedar and Main Streets"
 address: "E Cedar St & S Main St"
 externalUrl: "https://zionsvillechamberofcommerce.growthzoneapp.com/calendar/Details/vintage-village-carriage-rides-1552814?sourceTypeId=Website"
@@ -16,21 +17,29 @@ image: /images/events/vintage-carriage-ride-zionsville.webp
 imageAlt: "White horse harnessed to a vintage black carriage with golden wheels."
 hero_position: "center 35%"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
-featured: true
+featured: false
 tags: [holiday, family, free, outdoor]
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-19"
 faqs:
   - q: "When are the Vintage Village Carriage Rides in 2026?"
-    a: "The remaining rides are scheduled for December 13, 19, and 20, 2026, from 3:00 to 5:00 p.m."
+    a: "The December 13 rides replaced those originally scheduled for December 6, which were canceled due to weather. The remaining rides scheduled for December 19 and 20 were canceled due to safety concerns. No additional rides are scheduled for the 2026 season."
   - q: "Are the carriage rides free?"
     a: "Yes. Both the carriage rides and hot cocoa are complimentary."
   - q: "Where do the carriage rides start?"
     a: "Rides start at the Santa House at Cedar and Main Streets in downtown Zionsville."
   - q: "What is the Vintage Village Carriage Rides route?"
     a: "The route starts at the Santa House and follows Elm, Walnut, Fifth, and Cedar Streets before returning to Main Street."
-  - q: "Do I need a reservation?"
-    a: "No. Advance reservations are sold out, but walk-up rides are offered on a first-come, first-served basis."
 ---
+
+<div class="bg-red-50 border-l-4 border-red-400 rounded-r-lg px-6 py-5 my-8">
+
+**Event Update — December 19, 2026**
+
+The Vintage Village Carriage Rides scheduled for December 19 and 20 have been canceled. The Zionsville Chamber of Commerce cited safety concerns involving the carriage horse. These were the final rides scheduled for the 2026 season.
+
+[Read the official announcement →](https://www.facebook.com/photo/?fbid=1632603405575035)
+
+</div>
 
 Horse-drawn carriage rides through Zionsville’s historic Village are part of the annual Christmas in the Village celebration. The rides pass historic homes decorated for Christmas, some of which are designated Century Structures.
 
@@ -40,9 +49,9 @@ For more holiday events around town, see the [Christmas in Zionsville guide](/ev
 
 ## Quick Facts
 
-- Free horse-drawn carriage rides are scheduled for December 13, 19, and 20, 2026, from 3:00 to 5:00 p.m. The December 13 rides replace those canceled on December 6 due to weather.
-- Advance reservations are sold out, but walk-up rides are offered on a first-come, first-served basis.
-- Complimentary hot cocoa is provided by Brick Street Catering.
+- **The rides scheduled for December 19 and 20, 2026, have been canceled due to safety concerns.**
+- The December 13 rides replaced those originally scheduled for December 6, which were canceled due to weather.
+- The rides are free and start at the Santa House at Cedar and Main Streets.
 
 </div>
 
@@ -52,9 +61,9 @@ For more holiday events around town, see the [Christmas in Zionsville guide](/ev
 
 | Detail | Information |
 | :--- | :--- |
-| **Dates & Time** | December 13, 19, and 20, 2026 · 3:00–5:00 p.m. |
+| **2026 Status** | Season concluded · December 19 and 20 rides canceled |
 | **Location** | [Santa House at Cedar and Main Streets](https://maps.app.goo.gl/L6MdMntSDXK8XWPH6) |
-| **Admission & Reservations** | Free · Advance reservations sold out · Walk-up rides available |
+| **Admission** | Free |
 | **Organizer** | Zionsville Chamber of Commerce · Presented by Sylo Apartments – Zionsville in partnership with SullivanMunce Cultural Center |
 
 ## Event Overview
@@ -74,11 +83,5 @@ Designated homes are identified by plaques displaying their approximate year of 
 SullivanMunce Cultural Center also offers a self-guided Century Structures Walking Tour featuring historic properties in the Village.
 
 **[Explore the Century Structures Walking Tour →](https://www.sullivanmunce.org/walking-tour.html)**
-
-## Reservations
-
-Advance reservations were offered in 15-minute time slots for groups of up to four passengers. Although reservations are sold out, walk-up rides are offered on a first-come, first-served basis.
-
-**[Check reservation availability →](https://www.signupgenius.com/go/9040C48A4AE2C7-60396982-vintage)**
 
 **[Learn more about the Vintage Village Carriage Rides →](https://zionsvillechamberofcommerce.growthzoneapp.com/calendar/Details/vintage-village-carriage-rides-1552814?sourceTypeId=Website)**
