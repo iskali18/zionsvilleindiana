@@ -13,7 +13,7 @@ ctas:
     href: /downtown
   - label: See upcoming events
     href: /events
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 faqs:
   - q: "What does this downtown Zionsville map show?"
     a: "The map covers the brick-paved Village district along Main Street and nearby side streets. It includes numbered markers for restaurants, cafés, retail shops, and galleries, plus locations for public parking lots, public restrooms, the SullivanMunce Cultural Center, and Lions Park."
@@ -69,12 +69,12 @@ The PDF is best for printing. Use the JPEG when you want a phone copy for walkin
 - 4 • [Gables Bagels](/businesses/gables-bagels) — freshly baked bagels
 - 5 • [Zionsville Pizzeria](/businesses/zionsville-pizzeria) — gourmet pizza, salads, and sub sandwiches
 - 6 • [Roasted in the Village](/businesses/roasted-in-the-village) — coffee, baked goods, and light café fare
-- 7 • Café Patachou — omelettes, salads, sandwiches, and desserts
+- 7 • [Cafe Patachou](/businesses/cafe-patachou-on-pine) — omelettes, salads, sandwiches, and desserts
 - 8 • [Cobblestone](/businesses/cobblestone) — New American fare with live music
 - 9 • [Auberge](/businesses/auberge) & [Brick Street Inn](/businesses/brick-street-inn) — traditional and contemporary French cuisine
 - 10 • Tipsy Mermaid — Key West-inspired food and cocktails
 - 11 • Rush on Main — Chicagoland-style food and family-friendly bar
-- 12 • Salty Cowboy — Tex-Mex with tequila and beer
+- 12 • [Salty Cowboy](/businesses/salty-cowboy-tequileria) — Tex-Mex with tequila and beer
 - 13 • [Noah Grant's](/businesses/noah-grants) — seafood, sushi, oysters, and filets
 - 15 • [Convivio](/businesses/convivio) — handmade pastas, pizzas, and Italian dishes
 - 16 • [Rosie's Place](/businesses/rosies-place) — all-day breakfast, lunch, and baked goods
@@ -117,7 +117,7 @@ The PDF is best for printing. Use the JPEG when you want a phone copy for walkin
 
 **Specialty Food & Other Shops**
 
-- 21 • The Baker's House — sourdough breads made with organic ingredients
+- 21 • [The Baker's House](/businesses/the-bakers-house) — sourdough breads made with organic ingredients
 - 27 • [Zionsville Olive Oil](/businesses/zionsville-olive-oil) — olive oils, balsamic vinegars, and tasting
 - 29 • [Truffles & Creams Chocolatier](/businesses/truffles-and-creams) — handmade chocolates and truffles
 - 32 • [My Sugar Pie](/businesses/my-sugar-pie) — homemade gourmet pies

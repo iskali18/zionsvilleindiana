@@ -60,7 +60,7 @@ const itineraries: Itinerary[] = [
       { name: 'Roasted in the Village', href: '/businesses/roasted-in-the-village', note: 'coffee to start the morning' },
       { name: 'Main Street shops', href: '/articles/shopping-in-downtown-zionsville', note: 'browse boutiques, gifts, books, jewelry, and home décor' },
       { name: "Rosie's Place", href: '/businesses/rosies-place', note: 'sit-down brunch with French toast, omelets, or lunch options' },
-      { name: "The Baker's House", href: 'https://bakershousebread.com/', external: true, note: 'organic sourdough or pastries to take home; weekend visits are best by early afternoon' },
+      { name: "The Baker's House", href: '/businesses/the-bakers-house', note: 'organic sourdough or pastries to take home; weekend visits are best by early afternoon' },
     ],
   },
   {
@@ -86,8 +86,8 @@ const itineraries: Itinerary[] = [
     image: '/images/downtown/downtown-zionsville-truffles-and-creams.webp',  
     imageAlt: 'Downtown Zionsville, Indiana',
     stops: [
-      { name: 'Gables Bagels', href: 'https://gablesbagels.com/', external: true, note: 'fresh bagels and breakfast items' },
-      { name: "The Baker's House", href: 'https://bakershousebread.com/', external: true, note: 'sourdough and baked goods' },
+      { name: 'Gables Bagels', href: '/businesses/gables-bagels', note: 'fresh bagels and breakfast items' },
+      { name: "The Baker's House", href: '/businesses/the-bakers-house', note: 'sourdough and baked goods' },
       { name: "Rosie's Place", href: '/businesses/rosies-place', note: 'gooey butter cookies at the front counter' },
       { name: 'Truffles & Creams', href: '/businesses/truffles-and-creams', note: 'handmade chocolates to take home' },
       { name: 'Roasted in the Village', href: '/businesses/roasted-in-the-village', note: 'coffee nearby before heading out' },

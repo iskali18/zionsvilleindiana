@@ -12,7 +12,7 @@ ctas:
     href: "/articles/downtown-zionsville-restaurants"
   - label: "Zionsville coffee shops"
     href: "/articles/coffee-shops"
-lastUpdated: "2026-12-17"
+lastUpdated: "2026-12-20"
 faqs:
   - q: "Where can I get breakfast in Zionsville?"
     a: "For a full sit-down breakfast or brunch, try Rosie’s Place, Lincoln Square Pancake House, Egg Republic, Auberge, or Café Patachou on Pine."
@@ -112,7 +112,7 @@ Menu specialties include Croissant French Toast Bread Pudding with berry compote
 ### Café Patachou on Pine
 
 - **Address:** [95 E Pine St](https://maps.app.goo.gl/MmNppDwr6zmFPwRH8)
-- **Website:** [cafepatachou.com](https://www.cafepatachou.com/location/cafe-patachou-on-pine-zionsville/)
+- **Local guide:** [Café Patachou on Pine](/businesses/cafe-patachou-on-pine)
 
 Café Patachou is a casual breakfast, brunch, and lunch café on Pine Street in downtown Zionsville. The restaurant offers table service in a bright, relaxed dining room, with additional seating on a seasonal outdoor patio. Its scratch-made menu features local and often organic ingredients, with French-style omelettes, chicken salad, and sourdough grilled cheese among the selections.
 

@@ -11,7 +11,7 @@ ctas:
     href: /downtown
   - label: View upcoming events
     href: /events
-lastUpdated: "2026-12-17"
+lastUpdated: "2026-12-20"
 faqs:
   - q: "Can you drink on Main Street Zionsville?"
     a: "Yes. During DORA hours, adults 21 and older may carry an alcoholic beverage purchased from an approved DORA establishment within the district. That includes the brick-paved Main Street area."
@@ -128,7 +128,7 @@ The businesses below are the current designated permittees listed on the Town of
 6. Tipsy Mermaid
 7. [Cobblestone](/businesses/cobblestone)
 8. [Auberge](/businesses/auberge)
-9. Café Patachou
+9. [Café Patachou](/businesses/cafe-patachou-on-pine)
 10. [Zionsville Pizzeria](/businesses/zionsville-pizzeria)
 11. [The Friendly Tavern](/businesses/friendly-tavern)
 12. [The Scoop](/businesses/the-scoop)

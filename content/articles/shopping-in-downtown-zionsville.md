@@ -7,7 +7,7 @@ hubOrder: 30
 draft: false
 hero_image: /images/articles/shopping-hero.webp
 hero_position: "center 65%"
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 faqs:
   - q: "Are downtown Zionsville shops open on Sundays?"
     a: "Some downtown shops are open on Sundays, but many independent boutiques are closed on Sundays and Mondays. Check individual business hours or Google listings before making a special trip."
@@ -154,7 +154,7 @@ Downtown gift and home shops cover flowers, furniture, lighting, décor, paper g
 
 ## Food & Drink {#food-drink}
 
-Food-and-drink shopping downtown is built around take-home treats and ingredients: fresh pasta, wine, butcher cuts, pies, cookies, chocolate, olive oil, and balsamic vinegar. These shops cover gifts, dinner supplies, and sweets to bring home.
+Food-and-drink shopping downtown is built around take-home treats and ingredients: fresh pasta, sourdough bread, wine, butcher cuts, pies, cookies, chocolate, olive oil, and balsamic vinegar. These shops cover gifts, dinner supplies, and sweets to bring home.
 
 ### Angelo's Italian Market
 - **Address:** 95 S. First St
@@ -180,6 +180,11 @@ Food-and-drink shopping downtown is built around take-home treats and ingredient
 - **Address:** 30 E. Poplar St
 - **Website:** [notasfamouscookie.square.site](https://notasfamouscookie.square.site/)
 - Not As Famous Cookie Co. sells gourmet cookies, mini bites, cookie trays, and cookie cakes for pickup, delivery, and shipping.
+
+### The Baker’s House
+- **Address:** 365 S. Main St
+- **Local guide:** [The Baker’s House](/businesses/the-bakers-house)
+- The Baker’s House is a sourdough bakery with naturally leavened breads, baguettes, specialty loaves, and pastries made with organic flour.
 
 ### Truffles & Creams
 - **Address:** 55 E. Pine St
@@ -326,7 +331,7 @@ Downtown galleries and studios make art part of the shopping district, from co-o
 
 ## A Note for Outdoor Lovers
 
-[Moving Waters Outfitters](https://www.mwoutfitters.com/) is a fly fishing and kayak outfitter located at 675 S. Main St — further south on Main Street and walkable from the Village district, though outside the main shopping stretch. They offer fly-casting and kayaking lessons and carry gear for both.
+[Moving Water Outfitters](https://www.mwoutfitters.com/) is a fly fishing and kayak outfitter located at 675 S. Main St — further south on Main Street and walkable from the Village district, though outside the main shopping stretch. They offer fly-casting and kayaking lessons and carry gear for both.
 
 ---
 

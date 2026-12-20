@@ -9,7 +9,7 @@ draft: false
 hero_image: /images/articles/restaurants-downtown-zionsville-hero.webp
 hero_credit: "© ZionsvilleIndiana.com"
 hero_position: "center 65%"
-lastUpdated: "2026-12-18"
+lastUpdated: "2026-12-20"
 faqs:
   - q: "What are the best restaurants in downtown Zionsville?"
     a: "Downtown Zionsville has restaurants across a range of styles — French cuisine at Auberge, New American with live music at Cobblestone, an oyster bar at Noah Grant's, Italian at Convivio, and casual options like Rush on Main and The Friendly Tavern. The right choice depends on what you're in the mood for."
@@ -59,7 +59,7 @@ Downtown breakfast ranges from freshly baked bagels to full-service brunch. Gabl
 ### Cafe Patachou on Pine
 
 * **Address:** 95 E. Pine St
-* **Website:** [cafepatachou.com](https://www.cafepatachou.com/location/cafe-patachou-on-pine-zionsville/)
+* **Local guide:** [Cafe Patachou on Pine](/businesses/cafe-patachou-on-pine)
 * Cafe Patachou on Pine serves omelettes, salads, soups, sandwiches, and desserts from its Zionsville location on East Pine Street.
 
 ### Rosie's Place
@@ -139,7 +139,7 @@ Downtown Zionsville’s sit-down restaurants cover French, Italian, seafood, New
 ### Salty Cowboy Tequileria
 
 * **Address:** 55 E. Oak St
-* **Website:** [saltycowboytequileria.com](https://www.saltycowboytequileria.com/)
+* **Local guide:** [Salty Cowboy Tequileria](/businesses/salty-cowboy-tequileria)
 * Salty Cowboy Tequileria serves Tex-Mex fare — including tacos, nachos, and burritos — along with tequila and beer on East Oak Street.
 
 ### Tipsy Mermaid

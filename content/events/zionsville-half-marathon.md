@@ -16,7 +16,7 @@ imageAlt: "Low-angle view of runners’ legs and running shoes striding along pa
 hero_position: "center 65%"
 featured: true
 tags: [race, ticketed, outdoor, fall]
-lastUpdated: "2026-11-12"
+lastUpdated: "2026-12-20"
 faqs:
   - q: "When is the Zionsville Half-Marathon & 5K in 2026?"
     a: "The 10th annual Zionsville Half-Marathon & 5K is Saturday, November 21, 2026. The half-marathon starts at 8:00 AM and the 5K starts at 8:20 AM."
@@ -48,7 +48,7 @@ Both races start on Elm Street near Pine Street in downtown Zionsville and finis
 - **Date:** Saturday, November 21, 2026
 - **Half-Marathon start:** 8:00 AM
 - **5K start:** 8:20 AM
-- **Start line:** [Elm Street near Pine Street](https://maps.app.goo.gl/N5sz5gyWTF1G37Lz8), close to Cafe Patachou
+- **Start line:** [Elm Street near Pine Street](https://maps.app.goo.gl/N5sz5gyWTF1G37Lz8), close to [Cafe Patachou](/businesses/cafe-patachou-on-pine)
 - **Finish line:** Lions Park, Zionsville
 - **Race headquarters:** Lions Club Building, 115 S. Elm Street, Zionsville, IN 46077
 - **Registration:** [RunSignup](https://runsignup.com/Race/IN/Zionsville/ZionsvilleHalf)

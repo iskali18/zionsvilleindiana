@@ -16,7 +16,7 @@ hero_position: "center 45%"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
 featured: true
 tags: [holiday, shopping]
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-20"
 ---
 
 Ladies’ Night returns to Downtown Zionsville this December for an evening of holiday shopping, dining, and seasonal specials at local businesses. The annual event is part of Christmas in the Village.
@@ -76,7 +76,7 @@ The Zionsville Chamber of Commerce has announced the following participating loc
 - [Out of the Blue Art Studio](/businesses/out-of-the-blue-art-studio)
 - Radiant Skin
 - Rush on Main
-- Salty Cowboy
+- [Salty Cowboy](/businesses/salty-cowboy-tequileria)
 - [Southern Fancy](/businesses/southern-fancy-boutique)
 - [The Friendly Tavern](/businesses/friendly-tavern)
 - [The Gifted Shoppe](/businesses/gifted)
