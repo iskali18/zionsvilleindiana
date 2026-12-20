@@ -13,13 +13,13 @@ endDateTime: "2026-11-29T15:00:00-05:00"
 location: "Santa House, Cedar and Main Streets"
 address: "E Cedar St & S Main St"
 image: /images/events/selfies-with-santa-zionsville.webp
-imageAlt: "Santa Claus using a selfie stick in front of a Christmas tree, a festive stock photo announcing the Zionsville Santa House Selfies event schedule."
+imageAlt: "Santa Claus using a selfie stick in front of a Christmas tree."
 hero_position: "center 35%"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
-tags: [holiday, family]
+tags: [holiday, family, free]
 featured: true
 externalUrl: "https://zionsvillechamberofcommerce.growthzoneapp.com/calendar/Details/christmas-in-the-village-santa-house-selfies-1916469?sourceTypeId=Hub"
-lastUpdated: "2026-11-28"
+lastUpdated: "2026-12-19"
 ---
 
 Santa and Mrs. Claus return to their house in Downtown Zionsville each Christmas season for visits and family photos, as part of Christmas in the Village.
@@ -29,6 +29,7 @@ Santa and Mrs. Claus return to their house in Downtown Zionsville each Christmas
 ## Quick Facts
 
 - Families can visit Santa and Mrs. Claus and take photos free of charge.
+- The final Santa House Selfies session of the 2026 season is scheduled for Sunday, December 20, from 11:00 a.m. to 3:00 p.m.
 - Zionsville Chamber of Commerce volunteers are available to assist with photos.
 
 </div>
@@ -40,6 +41,7 @@ Santa and Mrs. Claus return to their house in Downtown Zionsville each Christmas
 | Detail | Information |
 | :--- | :--- |
 | **Dates** | November 29–December 20, 2026 · Select dates |
+| **Time** | 11:00 a.m.–3:00 p.m. |
 | **Location** | [Santa House at Cedar and Main Streets](https://maps.app.goo.gl/L6MdMntSDXK8XWPH6) · Across the street from [Rosie’s Place](/businesses/rosies-place) |
 | **Admission** | Free |
 | **Organizer** | Zionsville Chamber of Commerce · Presented by Harmony Pools |
@@ -53,7 +55,7 @@ Santa and Mrs. Claus return to their house in Downtown Zionsville each Christmas
 
 ## Event Overview
 
-Santa and Mrs. Claus will be available for photos following the Holiday Parade and Tree Lighting on November 28 until 8:00 p.m. Regular visits at the Santa House begin on Sunday, November 29, and continue on weekends through December 20.
+Santa House Selfies begin each Christmas season following the Holiday Parade and Tree Lighting, with regular weekend visits continuing through the final scheduled date.
 
 The Santa House is located in the small park at the corner of Cedar and Main Streets. Families can bring their own phone or camera for photos, and Christmas sweaters are welcome.
 
@@ -73,7 +75,7 @@ The Santa House is located in the small park at the corner of Cedar and Main Str
 
 ## Vintage Village Carriage Rides
 
-On December 5, 6, 19, and 20, complimentary horse-drawn carriage rides depart from the Santa House between 3:00 and 5:00 p.m. Families can visit Santa in the afternoon and reserve a carriage ride for later in the day.
+The Vintage Village Carriage Rides scheduled for December 19 and 20 have been canceled. The Zionsville Chamber of Commerce cited safety concerns involving the carriage horse.
 
 See the [Vintage Village Carriage Rides guide](/events/vintage-village-carriage-rides).
 
