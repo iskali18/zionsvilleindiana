@@ -56,7 +56,9 @@ export default function ChristmasEventTable() {
       </p>
 
       <div className="flex flex-wrap gap-2">
-        {TYPES.map((t) => (
+        {/* Only types with at least one upcoming event, so a filter never
+            comes up empty once its events have passed. */}
+        {TYPES.filter((t) => EVENTS.some((e) => isUpcoming(e) && e.types.includes(t))).map((t) => (
           <Toggle
             key={t}
             label={t}
