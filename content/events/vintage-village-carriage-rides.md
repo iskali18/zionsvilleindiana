@@ -22,7 +22,7 @@ tags: [holiday, family, free, outdoor]
 lastUpdated: "2026-12-19"
 faqs:
   - q: "When are the Vintage Village Carriage Rides in 2026?"
-    a: "The December 13 rides replaced those originally scheduled for December 6, which were canceled due to weather. The remaining rides scheduled for December 19 and 20 were canceled due to safety concerns. No additional rides are scheduled for the 2026 season."
+    a: "The 2026 carriage rides have ended. Rides took place on December 13, in place of the December 6 rides canceled due to weather. The final rides, scheduled for December 19 and 20, were canceled due to safety concerns involving the carriage horse."
   - q: "Are the carriage rides free?"
     a: "Yes. Both the carriage rides and hot cocoa are complimentary."
   - q: "Where do the carriage rides start?"
@@ -49,7 +49,6 @@ For more holiday events around town, see the [Christmas in Zionsville guide](/ev
 
 ## Quick Facts
 
-- **The rides scheduled for December 19 and 20, 2026, have been canceled due to safety concerns.**
 - The December 13 rides replaced those originally scheduled for December 6, which were canceled due to weather.
 - The rides are free and start at the Santa House at Cedar and Main Streets.
 
