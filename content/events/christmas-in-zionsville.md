@@ -23,7 +23,7 @@ faqs:
   - q: "Are there Nutcracker performances in Zionsville in 2026?"
     a: "Yes. Metropolitan Youth Ballet performs The Nutcracker December 18–20 at the STAR Bank Performing Arts Center. Tickets are sold through the company’s own ticket page."
   - q: "Are Christmas events in Zionsville free?"
-    a: "The calendar includes both free and ticketed events. Santa House Selfies, Lincoln Lights, Santa’s Fire Truck Ride, and the Winter Solstice Hike are free to attend. Metropolitan Youth Ballet’s production of The Nutcracker is ticketed."
+    a: "Free events range from Santa House Selfies and Lincoln Lights to Santa’s Fire Truck Ride and the Winter Solstice Hike. Metropolitan Youth Ballet’s production of The Nutcracker is ticketed."
   - q: "Where do Christmas events in Zionsville take place?"
     a: "Christmas in the Village events are held downtown along Main Street and the surrounding Village streets. The Nutcracker is at the STAR Bank Performing Arts Center on Mulberry Street, and Christmas church services are held at each church."
   - q: "Who organizes Christmas in the Village?"
@@ -37,6 +37,7 @@ Christmas in Zionsville runs from late November through Christmas Eve. The seaso
 ## Quick Facts
 
 - **Santa visits the Santa House** on December 19–20, from 11:00 a.m. to 3:00 p.m.
+- **The Vintage Village Carriage Rides** scheduled for December 19 and 20 have been canceled.
 - **Children can drop off letters to Santa** at the Santa mailbox inside the CENTURY 21 Scheetz office and receive personalized replies by mail.
 - **Metropolitan Youth Ballet performs The Nutcracker** at the STAR Bank PAC December 18–20.
 - **Santa rides through Zionsville neighborhoods on a fire truck** each evening through Christmas Eve.
@@ -73,6 +74,16 @@ See the [Santa House Selfies guide](/events/selfies-with-santa).
 
 [↑ Back to schedule](#schedule)
 
+### Vintage Village Carriage Rides
+
+**Saturday and Sunday, December 19–20, 2026 · Canceled**
+
+The Vintage Village Carriage Rides scheduled for December 19 and 20 have been canceled. The Zionsville Chamber of Commerce cited safety concerns involving the carriage horse.
+
+See the [Vintage Village Carriage Rides guide](/events/vintage-village-carriage-rides).
+
+[↑ Back to schedule](#schedule)
+
 ## Holiday Performances
 
 ### The Nutcracker {#three-nutcracker-productions}
@@ -92,7 +103,7 @@ See [The Nutcracker guide](/events/the-nutcracker).
 
 ## More Christmas Events Around Zionsville
 
-Christmas events elsewhere in Zionsville include those hosted by local businesses, nonprofits and attractions outside the downtown program.
+Local businesses, nonprofits and attractions also host Christmas events outside the downtown program.
 
 ### Letters to Santa in Zionsville
 
@@ -153,7 +164,7 @@ Christmas Eve and Christmas Day service times for Zionsville churches are listed
 
 On most days, free public parking is available in lots at the northwest corner of **Main Street and Sycamore Street** and the southwest corner of **Main Street and Pine Street**. Additional parking is available along nearby streets and in public lots throughout the Village. See the [downtown parking section](/downtown#parking) for details.
 
-Public restrooms are located in the public lot at the northwest corner of Main Street and Sycamore Street, just south of the Friendly Tavern, and are open daily from 7:00 a.m. to 10:00 p.m., with extended hours during special events. The facilities include separate men’s and women’s restrooms and a wheelchair-accessible restroom with a baby changing table. Additional portable restrooms are typically available during major events.
+Public restrooms are located in the public lot at the northwest corner of Main Street and Sycamore Street, just south of the Friendly Tavern, and are open daily from 7:00 a.m. to 10:00 p.m., with extended hours during special events. There are separate men’s and women’s restrooms and a wheelchair-accessible restroom with a baby changing table. Additional portable restrooms are typically available during major events.
 
 The STAR Bank Performing Arts Center and area churches are outside the Main Street event area and offer on-site parking.
 
@@ -161,7 +172,7 @@ The STAR Bank Performing Arts Center and area churches are outside the Main Stre
 
 ## Downtown Map
 
-Save the [downtown Zionsville map](/articles/downtown-zionsville-map) to your phone before you go. It shows the Main Street area, including nearby restaurants, shops, public parking, restrooms, and landmarks.
+Save the [downtown Zionsville map](/articles/downtown-zionsville-map) to your phone before you go. The map shows restaurants, shops, public parking, restrooms, and landmarks throughout the Village.
 
 For other events happening around town this season, see the [Zionsville events calendar](/events).
 

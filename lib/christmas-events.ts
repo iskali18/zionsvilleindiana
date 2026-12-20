@@ -105,13 +105,13 @@ export const EVENTS: ChristmasEvent[] = [
   {
     name: 'Vintage Village Carriage Rides',
     anchor: 'vintage-village-carriage-rides',
-    dates: ['2026-12-13', '2026-12-19', '2026-12-20'],
+    dates: ['2026-12-19', '2026-12-20'],
     types: ['Family'],
     admission: 'unknown',
-    time: '3:00\u20135:00 p.m.',
+    note: 'Canceled',
     organizer: 'Zionsville Chamber of Commerce',
     venue: 'Santa House, Cedar & Main',
-    summary: 'Horse-drawn carriage rides past historic Village homes',
+    summary: 'Canceled due to safety concerns involving the carriage horse',
   },
   {
     name: 'Central Indiana Dance Ensemble: The Nutcracker',
