@@ -45,28 +45,53 @@ export default function BeehiivForm({ form = 'slim', heading, description, class
     }
   }, [form])
 
+  const illustrated = form === 'slim' && Boolean(heading || description)
+
   return (
     <div
       className={
-        heading || description
+        illustrated
+          ? `relative isolate overflow-hidden rounded-2xl border border-village-200 bg-gradient-to-r from-[#fbf8f1] via-[#f7f5ec] to-village-100 px-5 py-5 shadow-sm sm:px-7 sm:py-6 max-w-3xl ${className}`
+          : heading || description
           ? `bg-village-50 border border-village-200 border-l-4 border-l-village-600 rounded-r-lg px-5 py-5 sm:px-6 max-w-3xl ${className}`
           : className
       }
     >
+      <div className={illustrated ? 'relative z-10 min-w-0 md:w-[65%]' : undefined}>
+      {illustrated && (
+        <p className="mb-2 flex items-center gap-3 font-display text-xs font-semibold uppercase tracking-[0.25em] text-village-700">
+          <span aria-hidden="true" className="h-px w-8 bg-village-600/50" />
+          Newsletter
+          <span aria-hidden="true" className="h-px w-8 bg-village-600/50" />
+        </p>
+      )}
       {/* Styled as a callout, like the site's other boxed notes, so it doesn't
           read as a section heading for the page around it. */}
       {heading && (
-        <p className="font-display text-xl text-village-800 mb-1">{heading}</p>
+        <p className={illustrated ? "font-display text-2xl font-bold leading-tight text-village-800 mb-2" : "font-display text-xl text-village-800 mb-1"}>{heading}</p>
       )}
-      {description && <p className="text-sm text-stone-700 leading-relaxed mb-4">{description}</p>}
+      {description && <p className={illustrated ? "text-sm text-stone-700 leading-relaxed mb-3" : "text-sm text-stone-700 leading-relaxed mb-4"}>{description}</p>}
       <div ref={box} />
       {form === 'slim' && (
         <p className="text-xs text-stone-500 mt-3">
           Email addresses are used only to send the newsletter. Unsubscribe anytime.{' '}
-          <Link href="/privacy" className="text-brick-600 hover:text-brick-700">
+          <Link href="/privacy" className="whitespace-nowrap text-brick-600 hover:text-brick-700">
             Privacy Policy
           </Link>
         </p>
+      )}
+      </div>
+      {illustrated && (
+        <img
+          src="/images/newsletter-illustration-main-street.webp"
+          alt=""
+          aria-hidden="true"
+          width={800}
+          height={533}
+          loading="lazy"
+          decoding="async"
+          className="pointer-events-none absolute right-0 top-1/2 hidden h-auto w-[35%] -translate-y-1/2 md:block"
+        />
       )}
       {/* beehiiv's attribution tracking (which page a sign-up came from). */}
       <Script
