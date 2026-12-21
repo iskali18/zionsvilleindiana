@@ -57,6 +57,20 @@ export default function BeehiivForm({ form = 'slim', heading, description, class
           : className
       }
     >
+      {/* Phones: a smaller copy of the illustration above the text. Tablets and
+          computers show it on the right instead (below). */}
+      {illustrated && (
+        <img
+          src="/images/newsletter-illustration-main-street.webp"
+          alt=""
+          aria-hidden="true"
+          width={800}
+          height={533}
+          loading="lazy"
+          decoding="async"
+          className="pointer-events-none mx-auto mb-3 block h-auto w-[220px] md:hidden"
+        />
+      )}
       <div className={illustrated ? 'relative z-10 min-w-0 md:w-[65%]' : undefined}>
       {illustrated && (
         <p className="mb-2 flex items-center gap-3 font-display text-xs font-semibold uppercase tracking-[0.25em] text-village-700">
