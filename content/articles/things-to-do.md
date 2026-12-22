@@ -1,7 +1,7 @@
 ---
 title: Things to Do in Zionsville in Winter
 metaTitle: "Winter Things to Do in Zionsville, IN | Events, Parks & Dining"
-metaDescription: "Plan a winter visit to Zionsville, Indiana, with boutique shopping on brick-paved Main Street, local restaurants and cafés, and Christmas events."
+metaDescription: "Plan a winter visit to Zionsville, Indiana, with boutique shopping on brick-paved Main Street, local restaurants and cafés, and winter events."
 category: discovery
 hero_image: /images/things-to-do-zionsville-winter-cardinal.webp
 hero_credit: "© ZionsvilleIndiana.com"
@@ -11,23 +11,23 @@ ctas:
     href: /events
   - label: Explore Zionsville coffee shops
     href: /articles/coffee-shops
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-22"
 faqs:
   - q: "What is there to do in Zionsville, Indiana in winter?"
-    a: "Zionsville offers boutique and specialty shopping on brick-paved Main Street, antiques at Brown’s Antiques, local history at the SullivanMunce Cultural Center, hands-on workshops, concerts at the STAR Bank Performing Arts Center and St. Francis In-The-Fields, winter walks on the Big-4 Rail Trail, and seasonal events such as Christmas in the Village and Winterfest."
+    a: "Zionsville offers boutique and specialty shopping on brick-paved Main Street, antiques at Brown’s Antiques, local history at the SullivanMunce Cultural Center, hands-on workshops, concerts at the STAR Bank Performing Arts Center and St. Francis In-The-Fields, winter walks on the Big-4 Rail Trail, and seasonal events such as Winterfest."
   - q: "What are family-friendly things to do in Zionsville in winter?"
-    a: "Families can see live turtles, snakes, and amphibians at the Zionsville Nature Center, work on creative projects at the library’s MakerStudio, build a terrarium at Abby’s Garden Parties, participate in drop-in art activities at Palette Art Studio, or attend Christmas in the Village and Winterfest events."
+    a: "Families can see live turtles, snakes, and amphibians at the Zionsville Nature Center, work on creative projects at the library’s MakerStudio, build a terrarium at Abby’s Garden Parties, participate in drop-in art activities at Palette Art Studio, or attend Winterfest events."
   - q: "Are there things to do in Zionsville besides Main Street?"
     a: "Yes. Outside the Village, you can see exotic and classic cars at Graham Rahal Performance, shop the winter farm market at WonderTree Farm, dine at Traders Point Creamery, or find restaurants in Boone Village, along Michigan Road, and near Holliday Farms."
   - q: "Is Zionsville a good day-trip destination?"
     a: "Zionsville makes an easy day trip from Indianapolis and surrounding communities. The walkable downtown, shops, workshops, restaurants, and seasonal events offer enough to fill a half-day or full-day visit."
   - q: "What’s happening in Zionsville this weekend?"
-    a: "See [Things to Do This Weekend](/events/this-weekend) for upcoming weekend events and [Things to Do Today](/events/today) for today’s events. Winter weekends typically include holiday events in December, Winterfest activities from December through February, and concerts and performances."
+    a: "See [Things to Do This Weekend](/events/this-weekend) for upcoming weekend events and [Things to Do Today](/events/today) for today’s events. Winter weekends feature concerts, live performances, and Winterfest activities through February."
   - q: "What outdoor activities are available in Zionsville in winter?"
     a: "Zionsville has the paved Big-4 Rail Trail for walking and jogging, wooded hiking trails at Starkey Nature Park and Zion Nature Sanctuary, loop trails at Lions Park and Creekside Nature Park, and disc golf and mountain biking at Overley-Worman Park, weather permitting."
 ---
 
-During the winter months, Zionsville offers a range of indoor and outdoor activities, from shopping along brick-paved Main Street and dining across town to concerts, live performances, creative workshops, and walking or hiking on the town’s trails. Seasonal events such as Christmas in the Village and Winterfest run from late November through February.
+During the winter months, Zionsville offers a range of indoor and outdoor activities, from shopping along brick-paved Main Street and dining across town to concerts, live performances, creative workshops, and walking or hiking on the town’s trails. Zionsville Parks and Recreation’s Winterfest runs through February.
 
 Use the table and section links below to find activities by interest or area.
 
@@ -37,7 +37,7 @@ Use the table and section links below to find activities by interest or area.
 
 | Activity | Where to Go |
 | :--- | :--- |
-| [Attend holiday and winter events](#christmas-in-zionsville) | Christmas in the Village, Winterfest |
+| [Attend winter events](#winter-in-zionsville) | Winterfest (Zionsville Parks and Recreation) |
 | [Browse boutiques and specialty shops](#explore-downtown-zionsville) | Downtown Zionsville |
 | [Attend a concert or live performance](#concerts-and-live-performances) | STAR Bank Performing Arts Center, SFZ Concert Series |
 | [View exotic and classic cars](#exotic-cars) | Graham Rahal Performance |
@@ -61,7 +61,7 @@ Use the table and section links below to find activities by interest or area.
 ## Browse by Area and Interest
 
 <div class="jump-pills">
-  <a href="#christmas-in-zionsville">Holiday Events</a>
+  <a href="#winter-in-zionsville">Winter Events</a>
   <a href="#explore-downtown-zionsville">Downtown</a>
   <a href="#concerts-and-live-performances">Concerts & Performances</a>
   <a href="#exotic-cars">Exotic Cars</a>
@@ -76,11 +76,13 @@ Use the table and section links below to find activities by interest or area.
   <a href="#local-history">Local History</a>
 </div>
 
-## Christmas in Zionsville
+## Winter in Zionsville
 
-From late November through Christmas Eve, the Zionsville Chamber of Commerce’s **Christmas in the Village** brings carriage rides, holiday shopping events, and visits with Santa to downtown Zionsville. The season also includes productions of *The Nutcracker*. Zionsville Parks and Recreation’s Winterfest continues through February with the Lincoln Lights display at Lincoln Park and luminary walks.
+From late December through March, Zionsville’s winter calendar features seasonal celebrations, outdoor activities, live performances, and community events. Zionsville Parks and Recreation’s Winterfest continues into February with the Lincoln Lights display at Lincoln Park and luminary walks.
 
-[Explore Christmas in Zionsville →](/events/christmas-in-zionsville)
+[Explore Winter in Zionsville →](/events/winter-in-zionsville)
+
+For Christmas Eve activities and church services, see the [Christmas in Zionsville guide](/events/christmas-in-zionsville).
 
 [↑ Back to activities](#at-a-glance)
 
@@ -95,7 +97,7 @@ From late November through Christmas Eve, the Zionsville Chamber of Commerce’s
   </figcaption>
 </figure>
 
-The historic Village is the heart of Zionsville, with brick-paved Main Street lined with boutiques, restaurants, cafés, galleries, and specialty shops. During the Christmas season, decorated storefronts, wreaths, and holiday lights add to the Village’s historic character.
+The historic Village is the heart of Zionsville, with brick-paved Main Street lined with boutiques, restaurants, cafés, galleries, and specialty shops.
 
 The compact downtown makes it possible to park once and walk between restaurants, shops, galleries, and nearby public spaces. It can also serve as a starting point before heading to the Rail Trail, parks, or other parts of town.
 
@@ -116,7 +118,7 @@ The compact downtown makes it possible to park once and walk between restaurants
   </figcaption>
 </figure>
 
-The **STAR Bank Performing Arts Center** at Zionsville Community High School hosts band, orchestra, and choral concerts, theatrical productions, and dance performances. Seasonal highlights include the high school’s holiday and winter concerts, show choir performances, and December productions of *The Nutcracker*.
+The **STAR Bank Performing Arts Center** at Zionsville Community High School hosts band, orchestra, and choral concerts, theatrical productions, and dance performances. Winter performances feature school band, orchestra, and choir concerts, show choir productions, and theatrical performances.
 
 [See upcoming STAR Bank Performing Arts Center events →](https://zionsvillepac.ludus.com/)
 
@@ -244,17 +246,39 @@ Some activities require advance registration.
 
 ## Antiques {#antiques}
 
+<figure class="md:float-right md:ml-6 md:mb-4 md:w-80 lg:w-96 mb-4">
+  <a href="/images/articles/things-to-do-zionsville-browns-antiques.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image in new tab">
+    <img src="/images/articles/things-to-do-zionsville-browns-antiques.webp" alt="Exterior of Brown’s Antiques in Zionsville, with green siding, blue-trimmed windows, an antiques flag, and vintage furniture displayed outside." class="rounded-lg shadow-sm cursor-zoom-in" />
+  </a>
+  <figcaption class="text-xs text-stone-500 italic mt-2">
+    Vintage furnishings and garden ornaments greet visitors outside Brown’s Antiques in Zionsville. <span class="not-italic">© ZionsvilleIndiana.com</span>
+  </figcaption>
+</figure>
+
 A Zionsville destination since 1945, Brown’s Antiques occupies three buildings surrounded by an English-style garden on North Fifth Street. The shop specializes in antiques, vintage furnishings, decorative accessories, and an extensive selection of replacement lampshades. It is open year-round.
 
-[Explore Brown’s Antiques →](https://brownsantiquesandlampshades.com/)
+[Explore Brown’s Antiques →](/businesses/browns-antiques-and-lampshades)
 
 [↑ Back to activities](#at-a-glance)
 
+<div class="clear-both"></div>
+
 ## Art Galleries {#art-galleries}
+
+<figure class="md:float-right md:ml-6 md:mb-4 md:w-80 lg:w-96 mb-4">
+  <a href="/images/articles/things-to-do-zionsville-art-in-hand-gallery-exterior.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image in new tab">
+    <img src="/images/articles/things-to-do-zionsville-art-in-hand-gallery-exterior.webp" alt="Art IN Hand Gallery storefront in downtown Zionsville with artwork in the display window, a hanging gallery sign, and a colorful painted bench." class="rounded-lg shadow-sm cursor-zoom-in" />
+  </a>
+  <figcaption class="text-xs text-stone-500 italic mt-2">
+    Art IN Hand Gallery on Main Street showcases original artwork by local artists. <span class="not-italic">© ZionsvilleIndiana.com</span>
+  </figcaption>
+</figure>
 
 **[Art IN Hand Gallery](/businesses/art-in-hand-gallery)** is an artist-owned cooperative featuring paintings, pottery, jewelry, photography, woodworking, and glass art by local artists. **[CV Art and Frame](/businesses/cv-art-and-frame)** offers fine art sales, custom framing, and restoration, with the adjoining **Thomas Kinkade Gallery**. [See more downtown galleries and studios](/articles/shopping-in-downtown-zionsville#art-galleries) in the shopping guide.
 
 [↑ Back to activities](#at-a-glance)
+
+<div class="clear-both"></div>
 
 ## Parks and Trails in Winter {#parks-and-trails-in-winter}
 
@@ -285,6 +309,15 @@ Zionsville’s parks and trails are open year-round, with opportunities for walk
 
 The Hussey-Mayfield Memorial Public Library on North Fifth Street houses the Zionsville Nature Center and MakerStudio.
 
+<figure class="md:float-right md:ml-6 md:mb-4 md:w-80 lg:w-96 mb-4">
+  <a href="/images/articles/things-to-do-zionsville-library-entrance.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image in new tab">
+    <img src="/images/articles/things-to-do-zionsville-library-entrance.webp" alt="Entrance to the Hussey-Mayfield Memorial Public Library in Zionsville with evergreen trees and a sculpture of two children reading books." class="rounded-lg shadow-sm cursor-zoom-in" />
+  </a>
+  <figcaption class="text-xs text-stone-500 italic mt-2">
+    A sculpture of two children reading atop a stack of books stands outside the Hussey-Mayfield Memorial Public Library in Zionsville. <span class="not-italic">© ZionsvilleIndiana.com</span>
+  </figcaption>
+</figure>
+
 ### Zionsville Nature Center {#nature-center}
 
 The free **[Zionsville Nature Center](https://www.zionsville-in.gov/270/Zionsville-Nature-Center)** features live turtles, snakes, and amphibians, along with exhibits about Indiana’s wildlife and natural habitats. The center is open Tuesday through Saturday from 10:00 a.m. to 5:00 p.m.
@@ -300,6 +333,8 @@ The library’s winter programming features chess sessions for all ages, LEGO cl
 [Browse upcoming library programs →](https://hmmpl.libcal.com/)
 
 [↑ Back to activities](#at-a-glance)
+
+<div class="clear-both"></div>
 
 ## Local History {#local-history}
 
@@ -327,4 +362,5 @@ For additional winter outings throughout the Indianapolis area, explore our guid
 
 - [Indoor things to do for young kids](/articles/indoor-things-to-do-kids)
 - [Indoor things to do for older kids and teens](/articles/indoor-things-to-do-tweens-teens)
-- [Christmas lights and holiday attractions near Zionsville and Indianapolis](/articles/christmas-holiday-attractions-near-indianapolis)
+- [Indoor things to do for adults](/articles/indoor-things-to-do-adults)
+- [Date ideas near Zionsville and northwest Indianapolis](/articles/date-ideas-near-indianapolis)

@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { getUpcomingEvents } from '@/lib/calendar'
+import { getUpcomingEvents, indianaDate } from '@/lib/calendar'
 
 /**
  * Compact 3-event block for hub pages (Things to Do, etc).
@@ -15,6 +15,8 @@ export default async function UpcomingEventsBlock() {
 
   if (displayEvents.length === 0) return null
 
+  const today = indianaDate(new Date().toISOString())
+
   return (
     <section className="my-10">
       <h2
@@ -29,15 +31,25 @@ export default async function UpcomingEventsBlock() {
 
       <div className="grid gap-3 sm:grid-cols-3 mb-5">
         {displayEvents.map((event) => {
-          const eventDate = new Date(
-            event.isAllDay ? event.startDate + 'T00:00:00' : event.startDate
-          )
-          const dateStr = eventDate.toLocaleDateString('en-US', {
+          // An event that started before today and is still running shows
+          // its last day ("Through Thu, Dec 24") instead of its past start.
+          // Google stores an all-day end date as the day after the last day.
+          let lastDay = event.endDate ? indianaDate(event.endDate) : undefined
+          if (lastDay && event.isAllDay) {
+            const d = new Date(lastDay + 'T12:00:00Z')
+            d.setUTCDate(d.getUTCDate() - 1)
+            lastDay = d.toISOString().slice(0, 10)
+          }
+          const ongoing =
+            indianaDate(event.startDate) < today && !!lastDay && lastDay >= today
+          const shownDate = ongoing ? lastDay! : indianaDate(event.startDate)
+          const formatted = new Date(shownDate + 'T12:00:00Z').toLocaleDateString('en-US', {
             weekday: 'short',
             month: 'short',
             day: 'numeric',
-            timeZone: 'America/Indiana/Indianapolis',
+            timeZone: 'UTC',
           })
+          const dateStr = ongoing ? `Through ${formatted}` : formatted
           return (
             <div
               key={event.id}
@@ -45,7 +57,7 @@ export default async function UpcomingEventsBlock() {
             >
               <p className="text-xs text-brick-600 font-medium mb-1">
                 {dateStr}
-                {!event.isAllDay && event.startTime && ` · ${event.startTime}`}
+                {!ongoing && !event.isAllDay && event.startTime && ` · ${event.startTime}`}
               </p>
               <p className="font-medium text-stone-900 leading-snug line-clamp-2">
                 {event.title}

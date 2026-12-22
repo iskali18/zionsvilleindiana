@@ -107,7 +107,7 @@ export const SEASONAL_GUIDES: SeasonalGuide[] = [
   },
   {
     href: '/articles/date-ideas-near-indianapolis',
-    title: 'Date Night Ideas Near Zionsville & NW Indy',
+    title: 'Date Ideas Near Zionsville & NW Indy',
     season: 'winter',
     blurb: 'Two date ideas for every month of 2027, from concerts and classes to outdoor activities.',
     from: '2026-12-21',
