@@ -115,20 +115,20 @@ const featuredGuides = [
       'Visitors walking along a tree-lined path illuminated by thousands of white Christmas lights and hanging lighted ornaments during Winterlights at Newfields in Indianapolis.',
   },
   {
-    title: 'Indoor Things to Do for Kids Near Zionsville This Winter',
+    title: 'Indoor Things to Do for Adults Near Zionsville and Indianapolis',
     description:
-      'A guide to indoor playgrounds, sensory play, sports, music, dance, art, and free library programs for kids ages 0\u20139 near Zionsville and NW Indianapolis.',
-    href: '/articles/indoor-things-to-do-kids',
-    image: '/images/articles/indoor-things-to-do-kids-hero.webp',
-    imageAlt: 'Indoor activities for kids near Zionsville',
+      'Explore social games, indoor sports, live performances, creative workshops, museums, and free library programs for adults.',
+    href: '/articles/indoor-things-to-do-adults',
+    image: '/images/articles/indoor-things-to-do-adults-indianapolis-pins-mechanical.webp',
+    imageAlt: 'Pins Mechanical Co. in Indianapolis',
   },
   {
-    title: 'Indoor Things to Do for Older Kids & Teens Near Zionsville',
+    title: 'Date Ideas Near Zionsville and NW Indianapolis for 2027',
     description:
-      'A guide to indoor outings and activities for older kids, tweens, and teens near Zionsville and NW Indianapolis, covering drop-in spots, specialized classes, and free library spaces.',
-    href: '/articles/indoor-things-to-do-tweens-teens',
-    image: '/images/articles/indoor-activities-tweens-teens-zionsville-go-kart.webp',
-    imageAlt: 'Two teens in go-karts',
+      'Two date ideas for every month of 2027, from concerts and creative classes to outdoor activities and seasonal events.',
+    href: '/articles/date-ideas-near-indianapolis',
+    image: '/images/articles/candlelight-concert-scottish-rite-cathedral-indianapolis.webp',
+    imageAlt: 'Candlelight Concert at the Scottish Rite Cathedral in Indianapolis',
   },
 ]
 
@@ -430,7 +430,7 @@ export default function HomePage() {
                 <span className="text-2xl transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
               </Link>
               <p className="text-stone-500 mt-1">
-                Christmas lights, holiday events, and indoor activities for kids and teens near Zionsville and Indianapolis.
+                Seasonal attractions, indoor activities, and date ideas near Zionsville and Indianapolis.
               </p>
             </div>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -473,40 +473,40 @@ export default function HomePage() {
             <div className="grid lg:grid-cols-2 gap-8 items-start">
               <figure className="m-0">
                 <Link
-                  href="/events/christmas-in-zionsville"
+                  href="/events/winter-in-zionsville"
                   className="group relative aspect-[16/9] rounded-lg overflow-hidden bg-stone-200 block"
                 >
                   <Image
-                    src="/images/events/brick-street-hotel-christmas-lights.webp"
-                    alt="Exterior of the Brick Street Inn at night in Zionsville, Indiana, decorated with holiday string lights, Christmas wreaths, and snow-covered outdoor patio seating."
+                    src="/images/events/winter-in-zionsville-bench-snow.webp"
+                    alt="A dark metal slatted bench with “ZIONSVILLE” cut into the backrest sits along Main Street in the snow next to an evergreen tree during winter in Zionsville, Indiana."
                     fill
                     sizes="(min-width: 1024px) 536px, 100vw"
-                    className="object-cover object-[center_70%] group-hover:scale-105 transition-transform duration-300"
+                    className="object-cover object-[center_25%] group-hover:scale-105 transition-transform duration-300"
                     quality={65}
                   />
                 </Link>
                 <figcaption className="text-xs text-stone-500 italic mt-2">
-                  The Brick Street Inn decorated for the holidays in downtown Zionsville.{' '}
+                  A snow-lined bench along Main Street during winter in Zionsville, Indiana.{' '}
                   <span className="not-italic">© ZionsvilleIndiana.com</span>
                 </figcaption>
               </figure>
               <div>
                 <Link
-                  href="/events/christmas-in-zionsville"
+                  href="/events/winter-in-zionsville"
                   className="group inline-block"
                 >
                   <h2 className="font-display text-3xl text-stone-900 group-hover:text-brick-600 transition-colors leading-tight mb-4">
-                    Christmas in Zionsville 2026
+                    Winter in Zionsville
                   </h2>
                 </Link>
                 <p className="text-stone-700 leading-relaxed mb-6">
-                  Zionsville’s Christmas calendar features the Holiday Parade and Tree Lighting,
-                  Santa visits, holiday markets, live concerts, two productions of{' '}
-                  <em>The Nutcracker</em>, and Christmas celebrations at local churches, with
-                  events scheduled from late November through Christmas Eve.
+                  From late December through March, Zionsville’s winter calendar features
+                  Winterfest activities, Valentine’s events, concerts, theater performances, art
+                  exhibitions, and creative workshops. Explore seasonal events and activities
+                  throughout the winter months.
                 </p>
                 <Link
-                  href="/events/christmas-in-zionsville"
+                  href="/events/winter-in-zionsville"
                   className="inline-block bg-brick-500 hover:bg-brick-600 text-white px-5 py-2.5 rounded font-medium transition-colors text-sm"
                 >
                   Read the guide →

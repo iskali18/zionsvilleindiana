@@ -9,13 +9,13 @@ startDate: "2026-12-29"
 endDate: "2027-03-24"
 location: "Zionsville, Indiana"
 image: /images/events/winter-in-zionsville-bench-snow.webp
-imageAlt: "Metal bench with Zionsville lettering surrounded by snow in downtown Zionsville."
+imageAlt: "A dark metal slatted bench with “ZIONSVILLE” cut into the backrest sits along Main Street in the snow next to an evergreen tree during winter in Zionsville, Indiana."
 photoCredit: "© ZionsvilleIndiana.com"
 hero_position: "center 25%"
 featured: true
 draft: false
 tags: [family, arts, indoor, outdoor]
-lastUpdated: "2026-12-21"
+lastUpdated: "2026-12-22"
 faqs:
   - q: "When are winter events held in Zionsville?"
     a: "Winter events in Zionsville take place from late December through March."
