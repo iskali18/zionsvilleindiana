@@ -9,7 +9,7 @@ draft: false
 hero_image: /images/articles/christmas-events-indianapolis-newfields-winterlights.webp
 hero_position: "center 35%"
 hero_credit: "Winterlights at Newfields, Indianapolis · © ZionsvilleIndiana.com"
-lastUpdated: "2026-12-15"
+lastUpdated: "2026-12-21"
 ctas:
   - label: See Christmas events in Zionsville
     href: /events/christmas-in-zionsville
@@ -55,6 +55,8 @@ Use the interactive map below to explore Christmas and holiday attractions near 
 
 ### Winterlights at Newfields {#winterlights}
 
+<!-- ends: 2027-01-03 -->
+
 - **Location:** [4000 Michigan Road, Indianapolis, IN 46208](https://maps.app.goo.gl/MBHZeomG9jDX8qwn9)
 - **Dates:** Fri, Nov. 20 – Sun, Jan. 3
 
@@ -73,6 +75,8 @@ Winterlights illuminates The Garden at Newfields with millions of lights along a
 
 ### Christmas at the Zoo {#christmas-at-the-zoo}
 
+<!-- ends: 2027-01-03 -->
+
 - **Location:** [1200 W. Washington St., Indianapolis, IN 46222](https://maps.app.goo.gl/dQCsjEmYmFntP1ES6)
 - **Dates:** Sat, Nov. 21 – Sun, Jan. 3
 
@@ -88,6 +92,8 @@ A sensory-friendly evening on Wednesday, December 16, offers reduced sound, smel
 
 ### A Merry Prairie Holiday at Conner Prairie {#conner-prairie}
 
+<!-- ends: 2026-12-28 -->
+
 - **Location:** [13400 Allisonville Road, Fishers, IN 46038](https://maps.app.goo.gl/Ajbo8iqMmMWcbrQR6)
 - **Dates:** Fri, Nov. 27 – Mon, Dec. 28 · Select dates
 
@@ -100,6 +106,8 @@ A Merry Prairie Holiday transforms Conner Prairie’s historic grounds with thou
 [↑ Back to the list](#christmas-events-at-a-glance)
 
 ### Circle of Lights on Monument Circle {#circle-of-lights}
+
+<!-- ends: 2027-01-16 -->
 
 <figure class="md:float-right md:ml-6 md:mb-4 w-56 mb-4 mx-auto md:mx-0">
   <a href="/images/articles/christmas-attractions-indianapolis-circle-of-lights-flyer-visit-indy.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image in new tab">
@@ -123,6 +131,8 @@ For Circle of Lights, the Soldiers and Sailors Monument is decorated with garlan
 
 ### Christmas Nights of Lights at the Indiana State Fairgrounds {#christmas-nights-of-lights}
 
+<!-- ends: 2026-12-31 -->
+
 - **Location:** [Indiana State Fairgrounds, Gate 3, 1698 E. 42nd St., Indianapolis, IN 46205](https://maps.app.goo.gl/cBd8i3Kfbh7rdBdCA)
 - **Dates:** Fri, Nov. 6 – Thu, Dec. 31
 
@@ -141,6 +151,8 @@ Christmas Nights of Lights is a drive-through light show at the Indiana State Fa
 
 ### Winterland Holiday Light Show and Santaland {#danville-winterland}
 
+<!-- ends: 2026-12-27 -->
+
 - **Location:** [Ellis Park, 600 E. Main St., Danville, IN 46122](https://maps.app.goo.gl/CfGs78veyjeXRNwP7)
 - **Dates:** Fri, Nov. 20 – Sun, Dec. 27
 
@@ -155,6 +167,8 @@ On Fridays, Saturdays, and Sundays from November 27 through December 20, familie
 [↑ Back to the list](#christmas-events-at-a-glance)
 
 ### Festival of Trees at the Indiana Historical Society {#festival-of-trees}
+
+<!-- ends: 2027-01-02 -->
 
 - **Location:** [450 W. Ohio St., Indianapolis, IN 46202](https://maps.app.goo.gl/uno9LGestjff5uWw7)
 - **Dates:** Fri, Nov. 13 – Sat, Jan. 2
@@ -183,6 +197,8 @@ Trees of Plainfield is a free walking trail of Christmas trees decorated by loca
 
 ### WinterFaire at The Children’s Museum of Indianapolis {#winterfaire}
 
+<!-- ends: 2027-02-15 -->
+
 - **Location:** [3000 N. Meridian St., Indianapolis, IN 46208](https://maps.app.goo.gl/29LmpzLJXqodrfFc9)
 - **Dates:** Sat, Nov. 21 – Mon, Feb. 15
 
@@ -196,6 +212,8 @@ WinterFaire brings an indoor winter carnival to The Children’s Museum, with ga
 
 ### Celebration Crossing at the Indiana State Museum {#celebration-crossing}
 
+<!-- ends: 2027-01-03 -->
+
 - **Location:** [650 W. Washington St., Indianapolis, IN 46204](https://maps.app.goo.gl/kD6TJBKosTCn8HaP6)
 - **Dates:** Fri, Nov. 27 – Sun, Jan. 3
 
@@ -208,6 +226,8 @@ Celebration Crossing is the Indiana State Museum’s annual holiday event. Visit
 [↑ Back to the list](#christmas-events-at-a-glance)
 
 ### Jingle Rails at the Eiteljorg Museum {#jingle-rails}
+
+<!-- ends: 2027-01-18 -->
 
 <figure class="md:float-right md:ml-6 md:mb-4 w-56 mb-4 mx-auto md:mx-0">
   <a href="/images/articles/christmas-attractions-indianapolis-jingle-rails-eiteljorg-flyer.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image in new tab">
@@ -233,6 +253,8 @@ Jingle Rails is a large holiday model railroad at the Eiteljorg Museum, with G-s
 
 ### Conservatory Crossing at Garfield Park Conservatory {#conservatory-crossing}
 
+<!-- ends: 2026-12-27 -->
+
 - **Location:** [2505 Conservatory Drive, Indianapolis, IN 46203](https://maps.app.goo.gl/hfyyPxafrUVtwNPKA)
 - **Dates:** Fri, Nov. 27 – Sun, Dec. 27 · Tuesdays–Sundays · Closed Tue, Dec. 22 – Fri, Dec. 25
 
@@ -245,6 +267,8 @@ Admission tickets are purchased at the door. Children 2 and under are admitted f
 [↑ Back to the list](#christmas-events-at-a-glance)
 
 ## Mail a Letter to Santa {#letters-to-santa}
+
+<!-- ends: 2026-12-23 -->
 
 - **Locations:** Multiple locations
 - **Dates:** Mon, Nov. 23 – Wed, Dec. 23 · Varies by location
@@ -284,6 +308,8 @@ Children can drop off letters to Santa in downtown Zionsville and at several loc
 
 ### Christmas Experience at Dull’s Tree Farm {#dulls-tree-farm}
 
+<!-- ends: 2026-12-20 -->
+
 - **Location:** [1765 W. Blubaugh Avenue, Thorntown, IN 46071](https://maps.app.goo.gl/jL4Yf4kUJZwd9kCr9)
 - **Dates:** Fri, Nov. 27 – Sun, Dec. 20
 
@@ -294,6 +320,8 @@ Dull’s Tree Farm in Thorntown offers Christmas tree shopping and seasonal acti
 [↑ Back to the list](#christmas-events-at-a-glance)
 
 ### Glimmer Lights at Piney Acres {#piney-acres-glimmer-lights}
+
+<!-- ends: 2026-12-20 -->
 
 - **Location:** [1115 E. 1000 N., Fortville, IN 46040](https://maps.app.goo.gl/1zjnsYnwMbpVbSYu9)
 - **Dates:** Sat, Nov. 21 – Sun, Dec. 20 · Select dates
@@ -315,6 +343,8 @@ Piney Acres Farm in Fortville hosts Glimmer Lights, a nighttime Christmas train 
 
 ### Holiday Stroll at Kelsay Farms {#kelsay-farms-holiday-stroll}
 
+<!-- ends: 2026-12-23 -->
+
 - **Location:** [6848 N. County Road 250 E., Whiteland, IN 46184](https://maps.app.goo.gl/2tFbEmiEEUaAe6TU6)
 - **Dates:** Fri, Dec. 4 – Wed, Dec. 23 · Select dates
 
@@ -325,6 +355,8 @@ Kelsay Farms in Whiteland opens its grounds for the Holiday Stroll, a walk-throu
 [↑ Back to the list](#christmas-events-at-a-glance)
 
 ### Ultimate Country Christmas at Lark Ranch {#lark-ranch}
+
+<!-- ends: 2026-12-23 -->
 
 - **Location:** [1611 N. Meridian Road, Greenfield, IN 46140](https://maps.app.goo.gl/NFQsozbiw9eYJpyX7)
 - **Dates:** Sat, Dec. 5 – Wed, Dec. 23 · Select dates · 4–8 p.m.
@@ -354,6 +386,8 @@ Stuckey Farm Orchard & Cider Mill in Sheridan hosts two separately ticketed Chri
 
 ## Holiday Train Rides on the Nickel Plate Express {#nickel-plate-express}
 
+<!-- ends: 2027-01-02 -->
+
 <figure class="md:float-right md:ml-6 md:mb-4 w-56 mb-4 mx-auto md:mx-0">
   <a href="/images/articles/christmas-attractions-indianapolis-train-seating.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image in new tab">
     <img src="/images/articles/christmas-attractions-indianapolis-train-seating.webp" alt="Comparison of three Nickel Plate Express train car interiors: the Meijer car with booth seating and tables, the Reporter Lounge with tables and chairs, and Standard Class with holiday-decorated seats facing each other." class="rounded-lg shadow-sm cursor-zoom-in" />
@@ -380,6 +414,8 @@ The Nickel Plate Express offers several holiday train excursions departing from 
 
 ### Carmel Christkindlmarkt {#carmel-christkindlmarkt}
 
+<!-- ends: 2026-12-24 -->
+
 - **Location:** [Carter Green, Carmel, IN 46032](https://maps.app.goo.gl/Vpmr8oaWF2oGTu8Z7)
 - **Dates:** Sat, Nov. 21 – Thu, Dec. 24 · Select dates
 
@@ -395,6 +431,8 @@ Three additional attractions are nearby. The Ice at Carter Green offers outdoor 
 
 ### Athenaeum Christkindlmarkt {#athenaeum-christkindlmarkt}
 
+<!-- ends: 2026-12-20 -->
+
 - **Location:** [401 E. Michigan St., Indianapolis, IN 46204](https://maps.app.goo.gl/4fdfzFpPgaXDWjUe9)
 - **Dates:** Fri, Nov. 27 – Sun, Dec. 20 · Fridays–Sundays
 
@@ -408,6 +446,8 @@ The Athenaeum Foundation hosts a free German-style Christmas market in the outdo
 
 ### AES Indiana Yuletide Celebration at Hilbert Circle Theatre {#yuletide-celebration}
 
+<!-- ends: 2026-12-23 -->
+
 - **Location:** [45 Monument Circle, Indianapolis, IN 46204](https://maps.app.goo.gl/ZLL7w3W4zinb8qmA8)
 - **Dates:** Fri, Dec. 4 – Wed, Dec. 23 · Select dates
 
@@ -418,6 +458,8 @@ The Indianapolis Symphony Orchestra celebrates the 40th anniversary of AES India
 [↑ Back to the list](#christmas-events-at-a-glance)
 
 ### A Christmas Carol at Indiana Repertory Theatre {#a-christmas-carol}
+
+<!-- ends: 2026-12-26 -->
 
 <figure class="md:float-right md:ml-6 md:mb-4 w-56 mb-4 mx-auto md:mx-0">
   <a href="/images/articles/christmas-attractions-indianapolis-a-christmas-carol-flyer.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image in new tab">
@@ -441,6 +483,8 @@ The Indiana Repertory Theatre presents its longstanding holiday production of Ch
 
 ### Mistletoe Music Festival at the Indianapolis Artsgarden {#mistletoe-music-festival}
 
+<!-- ends: 2026-12-17 -->
+
 - **Location:** [110 W. Washington St., Indianapolis, IN 46204](https://maps.app.goo.gl/7Pz1hKX641hpiRgv9)
 - **Dates:** Tue, Dec. 1 – Thu, Dec. 17 · Select dates
 
@@ -451,6 +495,8 @@ The annual Mistletoe Music Festival features free live holiday performances at t
 [↑ Back to the list](#christmas-events-at-a-glance)
 
 ### Christmas Shows at Beef & Boards Dinner Theatre {#beef-and-boards-christmas}
+
+<!-- ends: 2027-01-03 -->
 
 - **Location:** [9301 N. Michigan Road, Indianapolis, IN 46268](https://maps.app.goo.gl/xYN4JuZaXMmYDwg57)
 - ***Holiday Inn:*** Fri, Nov. 27 – Sun, Jan. 3 · Select dates
