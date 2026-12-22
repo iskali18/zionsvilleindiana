@@ -8,10 +8,10 @@ schemaType: WebPage
 startDate: "2026-12-29"
 endDate: "2027-03-24"
 location: "Zionsville, Indiana"
-image: /images/events/winter-in-zionsville-sledding-hill.webp
-imageAlt: "People sledding on a snow-covered hill in Zionsville beneath a blue, partly cloudy sky."
+image: /images/events/winter-in-zionsville-bench-snow.webp
+imageAlt: "Metal bench with Zionsville lettering surrounded by snow in downtown Zionsville."
 photoCredit: "© ZionsvilleIndiana.com"
-hero_position: "center 45%"
+hero_position: "center 25%"
 featured: true
 draft: false
 tags: [family, arts, indoor, outdoor]
