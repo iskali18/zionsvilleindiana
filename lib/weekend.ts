@@ -248,7 +248,7 @@ const SITE = 'https://zionsvilleindiana.com'
 
 /** Event pages that are guides to other events (each listed event has its own
  *  card), so they're left off the This Weekend and Today lists. */
-const GUIDE_PAGES = ['christmas-in-zionsville', 'christmas-church-services']
+const GUIDE_PAGES = ['christmas-in-zionsville', 'christmas-church-services', 'winter-in-zionsville', 'zionsville-school-performances']
 
 /** schema.org Event for a featured event, built the same way as the Event
  *  schema on /events/[slug]. A repeating event is marked up for its first

@@ -27,6 +27,8 @@ import {
 import { timeRange, toIso, todayIso, moveToDate } from '@/lib/weekend'
 import type { RelatedEvent } from '@/types'
 import ChristmasEventTable from '@/components/ChristmasEventTable'
+import WinterEventTable from '@/components/WinterEventTable'
+import SchoolPerformancesTable from '@/components/SchoolPerformancesTable'
 import SantaFireTruckSchedule from '@/components/SantaFireTruckSchedule'
 import SantaFireTruckMap from '@/components/SantaFireTruckMap'
 
@@ -619,6 +621,10 @@ export default async function EventPage({ params }: Props) {
               component renders in its place. A page can use more than one.
               - CHRISTMAS_EVENT_TABLE: the Christmas in Zionsville table
                 (that page only).
+              - WINTER_EVENT_TABLE: the Winter in Zionsville table (that page
+                only).
+              - SCHOOL_PERFORMANCES_TABLE: the Zionsville school concerts and
+                performances schedule (that page only).
               - SEASONAL_STRIP: the seasonal guides strip, usually just after
                 Quick Facts. Once the event has ended the links move up into
                 EventEndedBanner instead, so the page never shows two
@@ -631,15 +637,25 @@ export default async function EventPage({ params }: Props) {
                 section. Pages without it get the form after the body. */}
           {(() => {
             const TABLE = '<!-- CHRISTMAS_EVENT_TABLE -->'
+            const WINTER_TABLE = '<!-- WINTER_EVENT_TABLE -->'
+            const SCHOOL_TABLE = '<!-- SCHOOL_PERFORMANCES_TABLE -->'
             const STRIP = '<!-- SEASONAL_STRIP -->'
             const SANTA = '<!-- SANTA_FIRE_TRUCK_SCHEDULE -->'
             const SANTA_MAP = '<!-- SANTA_FIRE_TRUCK_MAP -->'
             const parts = contentHtml.split(
-              /(<!-- (?:CHRISTMAS_EVENT_TABLE|SEASONAL_STRIP|SANTA_FIRE_TRUCK_SCHEDULE|SANTA_FIRE_TRUCK_MAP|NEWSLETTER) -->)/
+              /(<!-- (?:CHRISTMAS_EVENT_TABLE|WINTER_EVENT_TABLE|SCHOOL_PERFORMANCES_TABLE|SEASONAL_STRIP|SANTA_FIRE_TRUCK_SCHEDULE|SANTA_FIRE_TRUCK_MAP|NEWSLETTER) -->)/
             )
             return parts.map((part, i) => {
               if (part === TABLE) {
                 return slug === 'christmas-in-zionsville' ? <ChristmasEventTable key={i} /> : null
+              }
+              if (part === WINTER_TABLE) {
+                return slug === 'winter-in-zionsville' ? <WinterEventTable key={i} /> : null
+              }
+              if (part === SCHOOL_TABLE) {
+                return slug === 'zionsville-school-performances' ? (
+                  <SchoolPerformancesTable key={i} />
+                ) : null
               }
               if (part === STRIP) {
                 return showEnded ? null : <SeasonalGuidesStrip key={i} kind="event" tone="plain" />
