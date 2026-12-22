@@ -363,4 +363,4 @@ For additional winter outings throughout the Indianapolis area, explore our guid
 - [Indoor things to do for young kids](/articles/indoor-things-to-do-kids)
 - [Indoor things to do for older kids and teens](/articles/indoor-things-to-do-tweens-teens)
 - [Indoor things to do for adults](/articles/indoor-things-to-do-adults)
-- [Date ideas near Zionsville and northwest Indianapolis](/articles/date-ideas-near-indianapolis)
+- [Date ideas near Zionsville and Indianapolis](/articles/date-ideas-near-indianapolis)

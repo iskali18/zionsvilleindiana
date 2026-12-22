@@ -106,13 +106,20 @@ const quickLinks: { label: string; href: string; highlight?: boolean }[] = [
 
 const featuredGuides = [
   {
+    title: 'Date Ideas Near Zionsville and Indianapolis for 2027',
+    description:
+      'Two date ideas for every month of 2027, from concerts and creative classes to outdoor activities and seasonal events.',
+    href: '/articles/date-ideas-near-indianapolis',
+    image: '/images/articles/candlelight-concert-scottish-rite-cathedral-indianapolis.webp',
+    imageAlt: 'Candlelight Concert at the Scottish Rite Cathedral in Indianapolis',
+  },
+  {
     title: '25 Best Christmas Lights & Events Near Zionsville and Indianapolis',
     description:
       'A guide to the 2026 Christmas season near Zionsville and Indianapolis, covering major light displays and holiday attractions, plus Christmas events at local farms.',
     href: '/articles/christmas-holiday-attractions-near-indianapolis',
-    image: '/images/articles/christmas-events-indianapolis-newfields-winterlights.webp',
-    imageAlt:
-      'Visitors walking along a tree-lined path illuminated by thousands of white Christmas lights and hanging lighted ornaments during Winterlights at Newfields in Indianapolis.',
+    image: '/images/articles/christmas-attractions-indianapolis-circle-of-lights.webp',
+    imageAlt: 'Circle of Lights on Monument Circle in Indianapolis',
   },
   {
     title: 'Indoor Things to Do for Adults Near Zionsville and Indianapolis',
@@ -121,14 +128,6 @@ const featuredGuides = [
     href: '/articles/indoor-things-to-do-adults',
     image: '/images/articles/indoor-things-to-do-adults-indianapolis-pins-mechanical.webp',
     imageAlt: 'Pins Mechanical Co. in Indianapolis',
-  },
-  {
-    title: 'Date Ideas Near Zionsville and NW Indianapolis for 2027',
-    description:
-      'Two date ideas for every month of 2027, from concerts and creative classes to outdoor activities and seasonal events.',
-    href: '/articles/date-ideas-near-indianapolis',
-    image: '/images/articles/candlelight-concert-scottish-rite-cathedral-indianapolis.webp',
-    imageAlt: 'Candlelight Concert at the Scottish Rite Cathedral in Indianapolis',
   },
 ]
 
