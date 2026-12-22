@@ -9,7 +9,7 @@ draft: false
 hero_image: /images/articles/restaurants-downtown-zionsville-hero.webp
 hero_credit: "© ZionsvilleIndiana.com"
 hero_position: "center 65%"
-lastUpdated: "2026-12-20"
+lastUpdated: "2026-12-22"
 faqs:
   - q: "What are the best restaurants in downtown Zionsville?"
     a: "Downtown Zionsville has restaurants across a range of styles — French cuisine at Auberge, New American with live music at Cobblestone, an oyster bar at Noah Grant's, Italian at Convivio, and casual options like Rush on Main and The Friendly Tavern. The right choice depends on what you're in the mood for."
@@ -133,8 +133,8 @@ Downtown Zionsville’s sit-down restaurants cover French, Italian, seafood, New
 ### Rush on Main
 
 * **Address:** 112 S. Main St
-* **Website:** [rushonmain.com](https://rushonmain.com/)
-* Rush on Main serves Chicagoland-style food in a family-friendly restaurant and bar on South Main Street.
+* **Local guide:** [Rush on Main](/businesses/rush-on-main)
+* Rush on Main serves Chicago-style food in a family-friendly restaurant and bar on South Main Street.
 
 ### Salty Cowboy Tequileria
 
@@ -145,7 +145,7 @@ Downtown Zionsville’s sit-down restaurants cover French, Italian, seafood, New
 ### Tipsy Mermaid
 
 * **Address:** 135 S. Main St
-* **Website:** [tipsymermaid.com](https://tipsymermaid.com/)
+* **Local guide:** [Tipsy Mermaid](/businesses/tipsy-mermaid)
 * Tipsy Mermaid serves Key West-inspired food and cocktails from its South Main Street restaurant.
 
 ---
@@ -222,7 +222,7 @@ Downtown dessert stops include ice cream, pies, soft serve, and other classic tr
 ### Zionsville Public House
 
 * **Address:** 10615 Zionsville Road
-* **Website:** [zionsvillepublichouse.com](https://www.zionsvillepublichouse.com/)
+* **Local guide:** [Zionsville Public House](/businesses/zionsville-public-house)
 * Zionsville Public House is a bar and restaurant outside the Main Street Village district, serving burgers, chicken, soups, and salads. It is an over-21 establishment.
 
 ---

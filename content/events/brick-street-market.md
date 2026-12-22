@@ -19,7 +19,7 @@ photoCredit: "© ZionsvilleIndiana.com"
 hero_position: "center 70%"
 featured: true
 tags: [market, shopping, outdoor, free, family, spring]
-lastUpdated: "2026-12-10"
+lastUpdated: "2026-12-22"
 faqs:
   - q: "When is Brick Street Market in 2027?"
     a: "Brick Street Market takes place Saturday, May 1, 2027, from 10:00 a.m. to 4:00 p.m."
@@ -87,7 +87,7 @@ Downtown Zionsville has several restaurants, cafés, and dessert shops within wa
 
 - **Coffee:** [Roasted in the Village](/businesses/roasted-in-the-village).
 - **Breakfast & Brunch:** [Rosie’s Place](/businesses/rosies-place).
-- **Casual Dining:** [Greek’s Pizzeria](/businesses/greeks-pizzeria), [Zionsville Pizzeria](/businesses/zionsville-pizzeria), Rush on Main, and [The Friendly Tavern](/businesses/friendly-tavern).
+- **Casual Dining:** [Greek’s Pizzeria](/businesses/greeks-pizzeria), [Zionsville Pizzeria](/businesses/zionsville-pizzeria), [Rush on Main](/businesses/rush-on-main), and [The Friendly Tavern](/businesses/friendly-tavern).
 - **Sit-Down Dining:** [Auberge](/businesses/auberge), [Cobblestone](/businesses/cobblestone), [Convivio](/businesses/convivio), and [Noah Grant’s](/businesses/noah-grants).
 - **Sweets & Desserts:** [Truffles & Creams](/businesses/truffles-and-creams) and [The Scoop](/businesses/the-scoop).
 

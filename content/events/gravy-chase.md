@@ -17,7 +17,7 @@ imageAlt: "Gravy Chase Thanksgiving Day race graphic featuring a running turkey 
 hero_position: "center 27%"
 featured: true
 tags: [race, family, ticketed, outdoor, holiday]
-lastUpdated: "2026-09-10"
+lastUpdated: "2026-12-22"
 faqs:
   - q: "When is the Gravy Chase in 2026?"
     a: "The Gravy Chase is Thanksgiving morning, Thursday, November 26, 2026. Both Zionsville races start at 8:30 a.m."
@@ -99,7 +99,7 @@ See the [Gravy Chase registration page](https://runsignup.com/gravychase) for cu
 
 Zionsville racers collect packets at the **Boys & Girls Club of Boone County Zionsville Unit**, and Lebanon racers at the **Lebanon Unit**. Packets must be collected at the location matching your race.
 
-Forgot your bib on race day? The Boys & Girls Club tent near Rush on Main in Zionsville can issue a replacement.
+Forgot your bib on race day? The Boys & Girls Club tent near [Rush on Main](/businesses/rush-on-main) in Zionsville can issue a replacement.
 
 ## Prizes and team contests
 

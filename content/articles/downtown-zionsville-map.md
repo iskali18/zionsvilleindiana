@@ -13,7 +13,7 @@ ctas:
     href: /downtown
   - label: See upcoming events
     href: /events
-lastUpdated: "2026-12-20"
+lastUpdated: "2026-12-22"
 faqs:
   - q: "What does this downtown Zionsville map show?"
     a: "The map covers the brick-paved Village district along Main Street and nearby side streets. It includes numbered markers for restaurants, cafés, retail shops, and galleries, plus locations for public parking lots, public restrooms, the SullivanMunce Cultural Center, and Lions Park."
@@ -72,8 +72,8 @@ The PDF is best for printing. Use the JPEG when you want a phone copy for walkin
 - 7 • [Cafe Patachou](/businesses/cafe-patachou-on-pine) — omelettes, salads, sandwiches, and desserts
 - 8 • [Cobblestone](/businesses/cobblestone) — New American fare with live music
 - 9 • [Auberge](/businesses/auberge) & [Brick Street Inn](/businesses/brick-street-inn) — traditional and contemporary French cuisine
-- 10 • Tipsy Mermaid — Key West-inspired food and cocktails
-- 11 • Rush on Main — Chicagoland-style food and family-friendly bar
+- 10 • [Tipsy Mermaid](/businesses/tipsy-mermaid) — Key West-inspired food and cocktails
+- 11 • [Rush on Main](/businesses/rush-on-main) — Chicago-style food and family-friendly bar
 - 12 • [Salty Cowboy](/businesses/salty-cowboy-tequileria) — Tex-Mex with tequila and beer
 - 13 • [Noah Grant's](/businesses/noah-grants) — seafood, sushi, oysters, and filets
 - 15 • [Convivio](/businesses/convivio) — handmade pastas, pizzas, and Italian dishes

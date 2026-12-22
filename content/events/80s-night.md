@@ -16,7 +16,7 @@ imageAlt: "Glowing pink and blue neon sign reading \"80s Night Main Street, Zion
 hero_position: "center 50%"
 featured: true
 tags: [family, free, music, arts, outdoor]
-lastUpdated: "2026-12-19"
+lastUpdated: "2026-12-22"
 faqs:
   - q: "When is 80s Night 2026?"
     a: "80s Night is Thursday, September 17, 2026, beginning at 5:00 p.m. in downtown Zionsville. The ending time has not yet been announced."
@@ -70,9 +70,9 @@ Each participating business will also have an ’80s cassette tape-inspired gift
 
 **The Pigeons of Market Square** will perform from **6:00–8:00 PM** on the **[COhatch](/businesses/cohatch)** porch at **75 N Main St**, with an ’80s-themed set for the event. The local cover band plays music from artists including the Rolling Stones, Beatles, Motown acts and Tom Petty.
 
-At **7:00 PM**, **Rush on Main** will host ’80s Night Trivia with Indy’s Live Trivia. Teams can test their knowledge of 1980s movies, music, television and pop culture. Rush recommends arriving early to get a table and will offer $5 drafts during the event.
+At **7:00 PM**, **[Rush on Main](/businesses/rush-on-main)** will host ’80s Night Trivia with Indy’s Live Trivia. Teams can test their knowledge of 1980s movies, music, television and pop culture. Rush recommends arriving early to get a table and will offer $5 drafts during the event.
 
-At **8:00 PM**, **The Janeways** will perform at **Zionsville Public House**, a short drive from Main Street. The Zionsville-based band plays ’80s and ’90s rock and pop.
+At **8:00 PM**, **The Janeways** will perform at **[Zionsville Public House](/businesses/zionsville-public-house)**, a short drive from Main Street. The Zionsville-based band plays ’80s and ’90s rock and pop.
 
 <figure class="md:float-right md:ml-6 md:mb-4 md:w-64 mb-4">
   <a href="/images/events/80s-night-zionsville-attire.webp" target="_blank" rel="noopener noreferrer" aria-label="View full-size image in new tab">
