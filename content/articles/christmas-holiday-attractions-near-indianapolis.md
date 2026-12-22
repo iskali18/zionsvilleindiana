@@ -6,10 +6,10 @@ description: "A guide to the 2026 Christmas season near Zionsville and Indianapo
 category: "discovery"
 hubOrder: 8
 draft: false
-hero_image: /images/articles/christmas-attractions-indianapolis-circle-of-lights.webp
+hero_image: /images/articles/christmas-attractions-indianapolis-monument-circle-christmas-nights-of-lights.webp
 hero_position: "center 55%"
 hero_credit: "Circle of Lights in Downtown Indianapolis · © ZionsvilleIndiana.com"
-lastUpdated: "2026-12-21"
+lastUpdated: "2026-12-22"
 ctas:
   - label: See Christmas events in Zionsville
     href: /events/christmas-in-zionsville
@@ -450,6 +450,13 @@ The Athenaeum Foundation hosts a free German-style Christmas market in the outdo
 
 - **Location:** [45 Monument Circle, Indianapolis, IN 46204](https://maps.app.goo.gl/ZLL7w3W4zinb8qmA8)
 - **Dates:** Fri, Dec. 4 – Wed, Dec. 23 · Select dates
+
+<figure class="my-8">
+  <img src="/images/articles/christmas-attractions-indianapolis-aes-yuletide-celebration.webp" alt="Balcony view of performers in red gowns and tuxedos on a blue-lit stage with a live orchestra at Hilbert Circle Theatre in Indianapolis." class="w-full h-auto rounded" />
+  <figcaption class="text-sm text-stone-600 italic mt-2">
+    The Indianapolis Symphony Orchestra and vocal performers take the stage during AES Indiana Yuletide Celebration at Hilbert Circle Theatre. © ZionsvilleIndiana.com
+  </figcaption>
+</figure>
 
 The Indianapolis Symphony Orchestra celebrates the 40th anniversary of AES Indiana Yuletide Celebration at Hilbert Circle Theatre. Conducted by Jack Everly and hosted by vocalist Curtis Bannister, the holiday production combines live orchestral music, singers, cirque performances, elaborate costumes, and choreography. Returning favorites include the tap-dancing Santas and *’Twas the Night Before Christmas*. Before the show, visitors can explore the decorated theater lobby, see costumed holiday characters, take photos, and hear live music on the Wurlitzer organ. Multiple afternoon and evening performances are scheduled throughout December, with tickets available online.
 
