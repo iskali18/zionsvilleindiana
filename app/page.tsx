@@ -477,16 +477,16 @@ export default function HomePage() {
                   className="group relative aspect-[16/9] rounded-lg overflow-hidden bg-stone-200 block"
                 >
                   <Image
-                    src="/images/events/winter-in-zionsville-bench-snow.webp"
-                    alt="A dark metal slatted bench with “ZIONSVILLE” cut into the backrest sits along Main Street in the snow next to an evergreen tree during winter in Zionsville, Indiana."
+                    src="/images/events/winter-in-zionsville-sledding-hill.webp"
+                    alt="People carry sleds and snow tubes up a wide, snow-covered sledding hill under a bright blue sky in Zionsville, Indiana."
                     fill
                     sizes="(min-width: 1024px) 536px, 100vw"
-                    className="object-cover object-[center_25%] group-hover:scale-105 transition-transform duration-300"
+                    className="object-cover object-[center_45%] group-hover:scale-105 transition-transform duration-300"
                     quality={65}
                   />
                 </Link>
                 <figcaption className="text-xs text-stone-500 italic mt-2">
-                  A snow-lined bench along Main Street during winter in Zionsville, Indiana.{' '}
+                  People sled down a snow-covered hill at Mulberry Fields Park on a clear winter afternoon.{' '}
                   <span className="not-italic">© ZionsvilleIndiana.com</span>
                 </figcaption>
               </figure>

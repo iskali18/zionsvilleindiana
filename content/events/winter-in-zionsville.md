@@ -8,10 +8,10 @@ schemaType: WebPage
 startDate: "2026-12-29"
 endDate: "2027-03-24"
 location: "Zionsville, Indiana"
-image: /images/events/winter-in-zionsville-bench-snow.webp
-imageAlt: "A dark metal slatted bench with “ZIONSVILLE” cut into the backrest sits along Main Street in the snow next to an evergreen tree during winter in Zionsville, Indiana."
+image: /images/events/winter-in-zionsville-sledding-hill.webp
+imageAlt: "Families sledding on a hill covered in snow on a sunny winter day."
 photoCredit: "© ZionsvilleIndiana.com"
-hero_position: "center 25%"
+hero_position: "center 45%"
 featured: true
 draft: false
 tags: [family, arts, indoor, outdoor]
