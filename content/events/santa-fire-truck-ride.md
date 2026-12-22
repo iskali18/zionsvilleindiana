@@ -1,5 +1,5 @@
 ---
-title: "Santa’s Fire Truck Ride Through Zionsville"
+title: "Santa’s Fire Truck Ride Through Zionsville 2026"
 description: "Find Santa’s Fire Truck Ride dates in Zionsville, December 10–24, 2026, with an interactive neighborhood map and searchable schedule."
 metaTitle: "Zionsville Santa Fire Truck Ride 2026: Map & Schedule"
 metaDescription: "Use the interactive map or search by neighborhood to find out when Santa’s fire truck will visit your area of Zionsville, December 10–24, 2026."
@@ -18,7 +18,7 @@ hero_position: "center 40%"
 photoCredit: "© ZionsvilleIndiana.com"
 featured: true
 tags: [holiday, family, free, outdoor]
-lastUpdated: "2026-12-02"
+lastUpdated: "2026-12-22"
 faqs:
   - q: "When is Santa’s Fire Truck Ride in Zionsville?"
     a: "Santa rides through Zionsville neighborhoods each evening from December 10 to 24, 2026. Zionsville Fire Department routes start at 6:30 p.m. The Perry Township Volunteer Fire Department’s Saratoga route starts at 7:15 p.m. on December 21."
