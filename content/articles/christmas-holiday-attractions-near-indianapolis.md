@@ -6,9 +6,9 @@ description: "A guide to the 2026 Christmas season near Zionsville and Indianapo
 category: "discovery"
 hubOrder: 8
 draft: false
-hero_image: /images/articles/christmas-events-indianapolis-newfields-winterlights.webp
-hero_position: "center 35%"
-hero_credit: "Winterlights at Newfields, Indianapolis · © ZionsvilleIndiana.com"
+hero_image: /images/articles/christmas-attractions-indianapolis-monument-circle-christmas-nights-of-lights.webp
+hero_position: "center 55%"
+hero_credit: "Circle of Lights in Downtown Indianapolis · © ZionsvilleIndiana.com"
 lastUpdated: "2026-12-21"
 ctas:
   - label: See Christmas events in Zionsville
