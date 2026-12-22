@@ -6,6 +6,7 @@ import {
   TYPES,
   filterAttractions,
   isEnded,
+  formatFinalDate,
   sortAttractions,
   type AttractionType,
   type SortKey,
@@ -15,6 +16,7 @@ import {
 const SORT_LABELS: Record<SortKey, string> = {
   name: 'Destination',
   city: 'City',
+  endDate: 'Final Date',
 }
 
 /** Sort arrows as icons, not text characters, so search engines don't read
@@ -72,7 +74,11 @@ export default function HolidayAttractionsTable() {
         className="inline-flex items-center gap-1.5 font-semibold text-stone-800 hover:text-brick-600"
         aria-label={
           isActive
-            ? `Sorted by ${SORT_LABELS[col]}, ${sortDir === 'asc' ? 'A to Z' : 'Z to A'}. Activate to reverse.`
+            ? `Sorted by ${SORT_LABELS[col]}, ${
+                col === 'endDate'
+                  ? sortDir === 'asc' ? 'earliest first' : 'latest first'
+                  : sortDir === 'asc' ? 'A to Z' : 'Z to A'
+              }. Activate to reverse.`
             : `Sort by ${SORT_LABELS[col]}`
         }
       >
@@ -164,6 +170,12 @@ export default function HolidayAttractionsTable() {
                 <th className="hidden px-4 py-3 font-semibold text-stone-800 sm:table-cell">
                   Highlights
                 </th>
+                <th
+                  className="w-32 px-4 py-3 font-semibold text-stone-800"
+                  aria-sort={ariaSort('endDate')}
+                >
+                  <SortHeader col="endDate" />
+                </th>
               </tr>
             </thead>
             <tbody>
@@ -180,11 +192,6 @@ export default function HolidayAttractionsTable() {
                       >
                         {a.name}
                       </a>
-                      {ended && (
-                        <span className="ml-2 inline-block rounded bg-stone-200 px-1.5 py-0.5 align-middle text-[11px] font-medium uppercase tracking-wide text-stone-600">
-                          Ended
-                        </span>
-                      )}
                       {/* Highlights is hidden on small screens, so it folds in here. */}
                       <p className={`m-0 mt-0.5 text-xs sm:hidden ${ended ? 'text-stone-400' : 'text-stone-500'}`}>
                         {a.highlights}
@@ -197,6 +204,10 @@ export default function HolidayAttractionsTable() {
                       }`}
                     >
                       {a.highlights}
+                    </td>
+                    <td className={`px-4 py-3 align-top ${ended ? 'text-stone-400' : 'text-stone-600'}`}>
+                      <span className="whitespace-nowrap">{formatFinalDate(a)}</span>
+                      {ended && <span className="block text-xs">Ended for the season</span>}
                     </td>
                   </tr>
                 )

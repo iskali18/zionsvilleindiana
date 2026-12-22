@@ -30,9 +30,9 @@ faqs:
     a: "Zionsville’s holiday season includes Christmas in the Village events downtown, Santa House visits, the Christmas Crawl, The Nutcracker, and Christmas church services. Those events are covered in the Christmas in Zionsville guide."
 ---
 
-The Christmas season near Zionsville and Indianapolis features festive light displays, drive-through shows, holiday markets, Christmas events at local farms, and live performances. This guide highlights 25 attractions throughout the Indianapolis area. For Santa House visits, the Christmas Crawl, and other local holiday celebrations, see our [Christmas in Zionsville guide](/events/christmas-in-zionsville).
+The Christmas season near Zionsville and Indianapolis features festive light displays, drive-through shows, holiday markets, Christmas events at local farms, and live performances. This guide highlights 25 attractions throughout the Indianapolis area.
 
-Children can also mail letters to Santa and receive personalized replies. [See Santa mailbox locations in Zionsville and nearby communities](#letters-to-santa).
+Several holiday attractions run into January 2027, with the Circle of Lights on display through January 16, Jingle Rails through January 18, and WinterFaire through February 15. The table below lists the final scheduled date for each attraction and indicates which have ended for the season.
 
 Schedules and activities may change, especially due to weather, so check each destination’s website or social media for updates before visiting.
 

@@ -302,11 +302,12 @@ export function filterAttractions(
 }
 
 /** Columns the table can sort by, and which way. */
-export type SortKey = 'name' | 'city'
+export type SortKey = 'name' | 'city' | 'endDate'
 export type SortDir = 'asc' | 'desc'
 
-/** Sorted copy on the chosen column, A to Z ('asc') or Z to A ('desc'). Ties
- *  fall back to the name, A to Z. */
+/** Sorted copy on the chosen column, A to Z ('asc') or Z to A ('desc');
+ *  endDate sorts earliest first ('asc') or latest first ('desc'). Ties fall
+ *  back to the name, A to Z. */
 export function sortAttractions(key: SortKey, dir: SortDir = 'asc'): HolidayAttraction[] {
   const compare = (x: string, y: string) =>
     x.localeCompare(y, 'en', { numeric: true, sensitivity: 'base' })
@@ -314,4 +315,12 @@ export function sortAttractions(key: SortKey, dir: SortDir = 'asc'): HolidayAttr
   return [...ATTRACTIONS].sort(
     (a, b) => sign * compare(a[key], b[key]) || compare(a.name, b.name)
   )
+}
+
+const MONTHS = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.']
+
+/** "Jan. 3, 2027" for the Final Date column. */
+export function formatFinalDate(a: HolidayAttraction): string {
+  const [y, m, d] = a.endDate.split('-').map(Number)
+  return `${MONTHS[m - 1]} ${d}, ${y}`
 }
