@@ -8,7 +8,7 @@ hubOrder: 50
 draft: false
 hero_image: /images/articles/coffee-to-go.webp
 hero_position: "center 45%"
-lastUpdated: "2026-12-17"
+lastUpdated: "2026-12-23"
 faqs:
   - q: "What coffee shops are in downtown Zionsville?"
     a: "Roasted in the Village on East Pine Street is downtown Zionsville’s independent coffee shop, located near the brick Main Street area."
@@ -147,7 +147,7 @@ Visit the [Java House website](https://javahouse.com) to learn about their story
 
 ## [Mochaland](/businesses/mochaland) {#mochaland}
 
-- **Location:** [10895 N Michigan Rd Ste 120, Zionsville, IN 46077](https://maps.app.goo.gl/k9TzyHmb2cfrwp9w8)
+- **Location:** [10895 N Michigan Rd Ste 130, Zionsville, IN 46077](https://maps.app.goo.gl/k9TzyHmb2cfrwp9w8)
 - **Known for:** Middle Eastern coffee traditions and global coffee origins
 - **Best for:** Turkish coffee, Arabic qahwah, and everyday coffee drinks like lattes
 
