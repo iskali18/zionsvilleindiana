@@ -143,7 +143,7 @@ The **SFZ (Sforzando) Concert Series** at St. Francis In-The-Fields Episcopal Ch
 
 Automotive enthusiasts can visit the Graham Rahal Performance showroom on 106th Street, where exotic vehicles, high-performance sports cars, and classic models are displayed.
 
-The Graham Rahal Campus is also home to Rahal Ducati, RIVET Coffee Bar, and Bowdie’s Chophouse.
+The Graham Rahal Campus is also home to Rahal Ducati, RIVET Coffee Bar, and [Bowdie’s Chophouse](/businesses/bowdies-chophouse).
 
 [Explore Graham Rahal Performance →](https://www.grahamrahalperformance.com/)
 
@@ -352,7 +352,7 @@ SullivanMunce also offers a self-guided Century Structures walking tour covering
 
 ## Other Annual Events
 
-Zionsville hosts several major events during the warmer months, including Brick Street Market in May, the weekly Zionsville Farmers Market, and the Zionsville Fall Festival in September.
+Zionsville hosts several major events during the warmer months, including [Brick Street Market](/events/brick-street-market) in May, the weekly [Zionsville Farmers Market](/events/farmers-market), and the [Zionsville Fall Festival](/events/fall-festival) in September.
 
 [View upcoming events in Zionsville →](/events)
 

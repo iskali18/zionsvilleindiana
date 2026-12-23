@@ -68,7 +68,7 @@ Children celebrate the new year with activities and a countdown to noon. Advance
 
 ### Winterfest Puzzle Competition
 
-**Thursday, January 7, 2027 · 6:00–8:00 p.m. · COhatch Zionsville, [75 N. Main St.](https://maps.app.goo.gl/pnRK3S54v94vnoQn8) · Ages 14 and older**
+**Thursday, January 7, 2027 · 6:00–8:00 p.m. · [COhatch Zionsville](/businesses/cohatch), [75 N. Main St.](https://maps.app.goo.gl/pnRK3S54v94vnoQn8) · Ages 14 and older**
 
 Teams of up to four compete to complete a 500-piece jigsaw puzzle. Registration is limited to 10 teams and costs $35 per resident team or $40 per nonresident team.
 
@@ -116,7 +116,7 @@ Luminaries line the walking paths at Elm Street Green on Valentine’s evening. 
 
 SullivanMunce Cultural Center’s 45th annual open art exhibition features original artwork by artists of all ages and skill levels. An opening reception takes place Saturday, January 23, from 10 a.m. to noon.
 
-[Read more about the art exhibition](https://www.sullivanmunce.org/call-for-entries.html).
+[Read more about the art exhibition](/events/first-come-first-hung).
 
 [↑ Back to schedule](#schedule)
 
@@ -226,9 +226,9 @@ Zionsville Parks & Recreation hosts an evening discussion on wildlife courtship 
 
 **Sunday, February 7, 2027 · 1:00 p.m. · Zionsville Community High School, [1000 Mulberry St.](https://maps.app.goo.gl/UMqqh2HAWPfm54fz8) · Free**
 
-Hosted by Indy Runners, the five- and seven-mile races start at Zionsville Community High School and follow the Rail Trail. Donations benefit the Zionsville Food Pantry.
+Hosted by Indy Runners, the five- and seven-mile races start at Zionsville Community High School and follow the [Rail Trail](/articles/big-4-rail-trail). Donations benefit the Zionsville Food Pantry.
 
-[Read more about the annual Groundhog race](https://indyrunners.org/groundhog-7-race/).
+[Read more about the annual Groundhog race](/events/groundhog-7-miler).
 
 [↑ Back to schedule](#schedule)
 

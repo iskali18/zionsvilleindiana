@@ -285,7 +285,7 @@ For a different outing, consider attending an Indy 500 practice or qualifying se
 The Pasta Artisans · [95 S. 1st St., Zionsville, IN 46077](https://maps.app.goo.gl/mDAzNnKPCUe2Fzhd7)  
 Macaron Bar · [425 Massachusetts Ave., Indianapolis, IN 46204](https://maps.app.goo.gl/HSwKY3pyjhLstKAn7)
 
-The Pasta Artisans at Angelo’s Italian Market in Zionsville offers small-group classes introducing traditional pasta-making techniques. Participants mix and knead dough, roll it into sheets, and shape fresh pasta to take home. The classes emphasize techniques that can be repeated in your own kitchen.
+The Pasta Artisans at [Angelo’s Italian Market](/businesses/angelos-italian-market) in Zionsville offers small-group classes introducing traditional pasta-making techniques. Participants mix and knead dough, roll it into sheets, and shape fresh pasta to take home. The classes emphasize techniques that can be repeated in your own kitchen.
 
 For something sweeter, Macaron Bar on Massachusetts Avenue in Indianapolis offers hands-on classes in making French macarons. Participants learn how to prepare the delicate almond-based shells, make fillings, and assemble the finished cookies. Participants take home all the macarons they make during the class.
 
