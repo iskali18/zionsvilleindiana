@@ -56,8 +56,6 @@ faqs:
 | **Location** | SullivanMunce Cultural Center · [225 W. Hawthorne St., Zionsville, IN 46077](https://maps.app.goo.gl/fPXyn4DwpdV7DNq98) |
 | **Artist entry day** | Saturday, January 9, 2027 · 10 a.m.–noon |
 
-**[View official exhibition information →](https://www.sullivanmunce.org/call-for-entries.html)**
-
 ## Event Overview
 
 First Come, First Hung is an open art exhibition at SullivanMunce Cultural Center that gives amateur and professional artists the same opportunity to exhibit their work. The first 40 artists to submit eligible artwork on entry day are accepted into the exhibition.
@@ -77,6 +75,8 @@ Visitors can view original artwork in a variety of styles and mediums, vote for 
 - **Pickup:** Tuesday, February 23, or Wednesday, February 24, 2027 · 10 a.m.–4 p.m., unless other arrangements are made with SullivanMunce Cultural Center.
 
 **[Read the First Come, First Hung entry guidelines (PDF) →](https://www.sullivanmunce.org/uploads/7/4/2/7/74271925/fcfh_entry_guidelines_2027.pdf)**
+
+**[View official exhibition information →](https://www.sullivanmunce.org/call-for-entries.html)**
 
 ## Awards
 

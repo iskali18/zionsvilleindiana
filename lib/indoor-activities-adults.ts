@@ -283,8 +283,8 @@ export const INDOOR_ACTIVITIES: IndoorActivity[] = [
     featured: 250,
   },
   {
-    name: 'Zionsville Aquatic Center',
-    anchor: 'zionsville-aquatic-center',
+    name: 'Zionsville Aquatics Center',
+    anchor: 'zionsville-aquatics-center',
     where: 'Zionsville',
     what: 'Swim laps, take adult swimming lessons, attend water fitness classes or join coached swim workouts',
     types: ['Drop-In', 'Classes', 'Sports & Fitness'],

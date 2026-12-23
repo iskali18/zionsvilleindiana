@@ -1,15 +1,15 @@
 ---
-title: "24 Date Night Ideas (and Day Dates) Near Zionsville & NW Indy for 2027"
-metaTitle: "24 Date Night Ideas Near Zionsville & Indianapolis (2027)"
-metaDescription: "Explore 24 date night ideas and day dates near Zionsville and Indianapolis for 2027, featuring concerts, outdoor activities, and seasonal events."
-description: "A month-by-month guide to 24 date night ideas and day dates near Zionsville and NW Indianapolis, featuring concerts, classes, outdoor activities, and seasonal events, with two activities for every month in 2027."
+title: "24 Date Ideas Near Zionsville and Indianapolis for 2027"
+metaTitle: "24 Date Ideas Near Zionsville & Indianapolis (2027)"
+metaDescription: "Explore 24 date ideas near Zionsville and Indianapolis for 2027, with concerts, creative workshops, outdoor activities, and seasonal events."
+description: "A month-by-month guide to 24 date ideas near Zionsville and Indianapolis, with two activities for every month of 2027, from concerts and classes to outdoor activities and seasonal events."
 category: "discovery"
 hubOrder: 110
 draft: false
 hero_image: /images/articles/candlelight-concert-scottish-rite-cathedral-indianapolis.webp
 hero_position: "center 47%"
 hero_credit: "Candlelight Concert at the Scottish Rite Cathedral, Indianapolis · © ZionsvilleIndiana.com"
-lastUpdated: "2026-12-08"
+lastUpdated: "2026-12-22"
 ctas:
   - label: See upcoming Zionsville events
     href: /events
@@ -35,7 +35,7 @@ itemList:
     description: "Bowling with animations and games projected onto the lanes at Royal Pin Woodland in Indianapolis."
   - name: "Indianapolis Indians Baseball at Victory Field"
     href: "#indianapolis-indians-victory-field"
-    description: "An afternoon Indianapolis Indians game at Victory Field in downtown Indianapolis."
+    description: "An Indianapolis Indians baseball game at Victory Field in downtown Indianapolis."
   - name: "Decorators’ Show House & Gardens at Hillside Place"
     href: "#decorators-show-house"
     description: "Designer-decorated rooms and gardens in a 1917 farmhouse in Zionsville."
@@ -89,20 +89,20 @@ itemList:
     description: "An adults-only holiday train excursion from Hobbs Station in Noblesville."
 faqs:
   - q: "What are some date ideas near Zionsville and Indianapolis?"
-    a: "Options include a Candlelight concert at the Scottish Rite Cathedral, a glassblowing workshop at Glass Arts Indiana, an Indianapolis Symphony Orchestra film screening with the score played live, swing dancing at Fountain Square Theatre, and Winterlights at Newfields."
+    a: "Couples can attend a Candlelight concert at the Scottish Rite Cathedral, take a glassblowing workshop at Glass Arts Indiana, watch a film accompanied by the Indianapolis Symphony Orchestra, go swing dancing at Fountain Square Theatre, or visit Winterlights at Newfields."
   - q: "What date ideas are there in Zionsville?"
     a: "In Zionsville, couples can tour the Decorators’ Show House & Gardens at Hillside Place, April 22–May 9, 2027, take a pasta-making class at The Pasta Artisans at Angelo’s Italian Market, or attend the town’s free summer concerts."
   - q: "What are some adults-only date ideas near Indianapolis?"
-    a: "Adults-only options include the Valentine’s murder-mystery dinner at Urban Apples in Westfield, a Sun King Brewery tour in downtown Indianapolis, Brewfari at the Indianapolis Zoo, and the Nickel Plate Express Holiday Cheers train in Noblesville. All are for adults 21 and older."
+    a: "The Valentine’s murder-mystery dinner at Urban Apples in Westfield, Sun King Brewery tours in downtown Indianapolis, Brewfari at the Indianapolis Zoo, and the Nickel Plate Express Holiday Cheers train in Noblesville are activities for adults 21 and older."
   - q: "What are some indoor date ideas for winter near Indianapolis?"
-    a: "Indoor options include a Candlelight concert, an escape room at The Escape Room USA, a glassblowing workshop at Glass Arts Indiana, and Spark interactive bowling at Royal Pin Woodland."
+    a: "Winter date ideas range from Candlelight concerts and escape rooms to glassblowing workshops at Glass Arts Indiana and Spark Interactive Bowling at Royal Pin Woodland."
 ---
 
 From a candlelit concert inside a historic cathedral to a glassblowing workshop and an evening among illuminated treetops, there are plenty of interesting ways to spend time together around Zionsville and Indianapolis.
 
 This month-by-month guide highlights 24 date ideas for 2027, with two options for each month: a featured activity and a “Something Different” alternative. The activities range from concerts and hands-on classes to outdoor adventures and seasonal events in Zionsville, Indianapolis, and nearby communities.
 
-The calendar is based on published information and historically established events. We’ll update this guide throughout 2027 as additional schedules are announced or event details change.
+The guide is based on published 2027 schedules and established annual events. Check the linked event and venue websites for current schedules and reservation requirements.
 
 ## Date Ideas by Month {#date-ideas-by-month}
 
@@ -111,7 +111,7 @@ The calendar is based on published information and historically established even
 | January | [Enjoy a Candlelight Concert in a Historic Indianapolis Cathedral](#candlelight-concert) | [Take On an Escape Room](#escape-room) |
 | February | [Take a Glassblowing Workshop](#glassblowing-workshop) | [Step Into a Valentine’s Murder Mystery](#valentines-murder-mystery) |
 | March | [Watch *Pirates of the Caribbean* with a Live Orchestra Playing the Score](#pirates-of-the-caribbean-live) | [Play Bowling with Interactive Lane Displays at Royal Pin Woodland](#spark-interactive-bowling) |
-| April | [Catch an Afternoon Baseball Game at Victory Field](#indianapolis-indians-victory-field) | [Tour a Historic 1917 Zionsville Farmhouse](#decorators-show-house) |
+| April | [Catch a Baseball Game at Victory Field](#indianapolis-indians-victory-field) | [Tour a Historic 1917 Zionsville Farmhouse](#decorators-show-house) |
 | May | [Experience the Indianapolis Motor Speedway During Indy 500 Month](#indianapolis-motor-speedway) | [Learn to Make Fresh Pasta or French Macarons](#pasta-macaron-classes) |
 | June | [Play Pinball, Duckpin Bowling, and Other Retro Games](#pinball-duckpin-bowling) | [Create a Custom-Scented Candle](#custom-scented-candle) |
 | July | [Watch a Movie Under the Stars at Newfields](#newfields-summer-nights) | [Take a Behind-the-Scenes Tour of Sun King Brewery](#sun-king-brewery-tour) |
@@ -125,9 +125,9 @@ The calendar is based on published information and historically established even
 
 **Location:** Scottish Rite Cathedral · [650 N. Meridian St., Indianapolis, IN 46204](https://maps.app.goo.gl/DkGL9wq3LY1V69FZ6)
 
-Fever’s Candlelight concerts take place at two historic Indianapolis venues: Scottish Rite Cathedral and Indiana Landmarks Center. Surrounded by hundreds of glowing candles, musicians perform instrumental arrangements of classical music, film scores, and popular songs. Both venues feature impressive architecture that adds to the atmosphere of these intimate concerts.
+Fever’s Candlelight concerts take place at two historic Indianapolis venues: Scottish Rite Cathedral and Indiana Landmarks Center. Surrounded by hundreds of glowing candles, musicians perform instrumental arrangements of classical music, film scores, and popular songs. Both venues feature historic architectural details.
 
-For January 2027, *The Best of Hans Zimmer* at Scottish Rite Cathedral features a string quartet performing music from films including *Interstellar*, *Inception*, *Gladiator*, and *The Lion King*. The combination of familiar film scores, live strings, and the cathedral’s Gothic-inspired architecture makes this a distinctive evening out.
+For January 2027, *The Best of Hans Zimmer* at Scottish Rite Cathedral features a string quartet performing music from films including *Interstellar*, *Inception*, *Gladiator*, and *The Lion King*, inside the Gothic-inspired cathedral.
 
 **2027 Date:** January 21 at 6:30 p.m. Other Candlelight programs are also scheduled throughout January. Tickets must be purchased in advance.
 
@@ -159,7 +159,7 @@ Create a piece of glass art together at Glass Arts Indiana, a nonprofit studio i
 
 Glass Arts Indiana offers scheduled workshops and couples lessons, with safety instruction provided before participants begin working with the glass. Finished pieces need time to cool and are typically available for pickup on a later day.
 
-[Visit Glass Arts Indiana →](http://www.glassartsindiana.org/)
+[Visit Glass Arts Indiana →](https://www.glassartsindiana.org/)
 
 <figure class="my-8">
   <img src="/images/articles/date-ideas-indianapolis-glassblowing.webp" alt="Glowing molten glass with swirling orange patterns being shaped on a metal rod in front of a glassblowing furnace." class="w-full h-auto rounded" />
@@ -190,7 +190,7 @@ Wedding attire is the dress code, with guests encouraged to have fun dressing fo
 
 See *Pirates of the Caribbean: The Curse of the Black Pearl* at Hilbert Circle Theatre in downtown Indianapolis, accompanied by the Indianapolis Symphony Orchestra performing the film’s score live. The complete movie plays on a large screen above the stage while the orchestra performs Klaus Badelt’s music, based on themes by Hans Zimmer, in synchronization with the action.
 
-Familiar scenes come to life with live strings, brass, and percussion, bringing a new dimension to the film’s adventurous score. Hilbert Circle Theatre’s historic auditorium provides an impressive setting, with the orchestra visible beneath the screen throughout the performance.
+The historic auditorium at Hilbert Circle Theatre allows audiences to watch the orchestra beneath the screen throughout the performance, with live strings, brass, and percussion accompanying the film.
 
 **2027 Dates:** Saturday, March 20, at 7 p.m., and Sunday, March 21, at 2 p.m.
 
@@ -201,7 +201,7 @@ Familiar scenes come to life with live strings, brass, and percussion, bringing 
 <figure class="my-8">
   <img src="/images/articles/date-ideas-indianapolis-iso-movie-in-concert.webp" alt="Indianapolis Symphony Orchestra on stage beneath a Star Wars: The Empire Strikes Back in Concert screen inside the ornate Hilbert Circle Theatre in Indianapolis." class="w-full h-auto rounded" />
   <figcaption class="text-sm text-stone-600 italic mt-2">
-    A previous Star Wars Film in Concert event at Hilbert Circle Theatre, where the Indianapolis Symphony Orchestra performs movie scores live alongside the films. Photo: © ZionsvilleIndiana.com.
+    The Indianapolis Symphony Orchestra performs a Star Wars score live alongside the film during a previous Film in Concert event at Hilbert Circle Theatre. © ZionsvilleIndiana.com
   </figcaption>
 </figure>
 
@@ -226,19 +226,19 @@ Spark is available on lanes 1–14 throughout the day, subject to availability. 
 
 **Pro Tip:** Request a Spark-equipped lane when booking, as the interactive displays are available only on designated lanes.
 
-[Visit Royal Pin Woodland →](http://www.royalpin.com/)
+[Visit Royal Pin Woodland →](https://www.royalpin.com/)
 
 [↑ Back to the list](#date-ideas-by-month)
 
-## April: Catch an Afternoon Baseball Game at Victory Field {#indianapolis-indians-victory-field}
+## April: Catch a Baseball Game at Victory Field {#indianapolis-indians-victory-field}
 
 **Location:** Victory Field · [501 W. Maryland St., Indianapolis, IN 46225](https://maps.app.goo.gl/PkYjPipddmyLVKCx9)
 
-Spend a spring afternoon watching the Indianapolis Indians at Victory Field, the minor-league ballpark in downtown Indianapolis. The open-air stadium offers comfortable seating, views of the downtown skyline, and a relaxed setting for enjoying a baseball game together. Between innings, there’s time for conversation, ballpark food, and watching the activity around the stadium.
+Watch the Indianapolis Indians at Victory Field, the minor-league ballpark in downtown Indianapolis. The open-air stadium has views of the downtown skyline, with ballpark food and beverages available throughout the game.
 
 The Indians are the Triple-A affiliate of the Pittsburgh Pirates, giving spectators an opportunity to watch developing major-league talent. The 2027 home opener against the Iowa Cubs is scheduled for Tuesday, April 6, at 6:35 p.m. Additional home games with afternoon start times are available on the team’s published schedule.
 
-[Visit Indianapolis Indians →](http://www.indyindians.com/)
+[Visit Indianapolis Indians →](https://www.indyindians.com/)
 
 [↑ Back to the list](#date-ideas-by-month)
 
@@ -251,11 +251,11 @@ The Indians are the Triple-A affiliate of the Pittsburgh Pirates, giving spectat
     <img src="/images/articles/date-ideas-indianapolis-zionsville-show-house.webp" alt="Exterior of Hillside Place, a historic 1917 Zionsville farmhouse, showing a landscaped patio, mature trees, and outdoor seating before its 2027 redesign." class="rounded-lg shadow-sm cursor-zoom-in" />
   </a>
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    A view of Hillside Place in Zionsville before its transformation for the 2027 Decorators’ Show House & Gardens, scheduled for April 22–May 9. Photo: St. Margaret’s Hospital Guild.
+    Hillside Place in Zionsville will open for public tours during the 2027 Decorators’ Show House & Gardens, April 22–May 9. Photo: St. Margaret’s Hospital Guild.
   </figcaption>
 </figure>
 
-The 66th annual Decorators’ Show House & Gardens takes place at Hillside Place, a historic farmhouse on Sycamore Street in Zionsville. Built in 1917, the 5,500-square-foot home sits on five wooded acres and features four fireplaces, a library, and a spiral staircase leading to a loft.
+The 66th annual Decorators’ Show House & Gardens takes place at Hillside Place, a historic farmhouse on Sycamore Street in Zionsville. Built in 1917, the 5,500-square-foot home sits on five wooded acres and features four fireplaces, a library, and a spiral staircase leading to a loft. The 2027 exhibition marks the first time the annual event will take place in Zionsville.
 
 For the annual event, professional interior designers and landscape architects transform rooms and outdoor spaces with furnishings, artwork, lighting, and creative designs. Visitors can tour the finished spaces and explore a private Zionsville property that is rarely open to the public.
 
@@ -269,7 +269,7 @@ For the annual event, professional interior designers and landscape architects t
 
 **Location:** Indianapolis Motor Speedway Museum · [4750 W. 16th St., Indianapolis, IN 46222](https://maps.app.goo.gl/qv74Ubgx6Xb3w4Fz9)
 
-May brings a different level of activity to the Indianapolis Motor Speedway as teams prepare for the Indianapolis 500. Whether you’re a longtime racing fan or simply interested in Indianapolis history, race month offers a chance to explore one of the city’s best-known landmarks. The renovated Indianapolis Motor Speedway Museum features historic race cars, racing memorabilia, and interactive exhibits examining the people, engineering, and events that have shaped the Speedway.
+Activity at the Indianapolis Motor Speedway increases in May as teams prepare for the Indianapolis 500. The renovated Indianapolis Motor Speedway Museum features historic race cars, racing memorabilia, and interactive exhibits examining the people, engineering, and events that have shaped the Speedway.
 
 For a different outing, consider attending an Indy 500 practice or qualifying session, when cars are on the track and visitors can watch the teams and drivers prepare for race day.
 
@@ -289,9 +289,9 @@ The Pasta Artisans at Angelo’s Italian Market in Zionsville offers small-group
 
 For something sweeter, Macaron Bar on Massachusetts Avenue in Indianapolis offers hands-on classes in making French macarons. Participants learn how to prepare the delicate almond-based shells, make fillings, and assemble the finished cookies. Participants take home all the macarons they make during the class.
 
-[Visit The Pasta Artisans →](http://eatangelospasta.com/)
+[Visit The Pasta Artisans →](https://eatangelospasta.com/)
 
-[Visit Macaron Bar →](http://www.macaron-bar.com/)
+[Visit Macaron Bar →](https://www.macaron-bar.com/)
 
 <figure class="my-8">
   <img src="/images/articles/date-ideas-indianapolis-pasta-making.webp" alt="Fresh pasta dough being rolled through a pasta machine, with handmade fettuccine, tagliatelle, and other pasta shapes arranged on a wooden table." class="w-full h-auto rounded" />
@@ -308,20 +308,20 @@ For something sweeter, Macaron Bar on Massachusetts Avenue in Indianapolis offer
 Pins Mechanical Co. · [856 Carrollton Ave., Indianapolis, IN 46202](https://maps.app.goo.gl/Zfpa2KvuBCrD6iRa6)  
 The Garage Food Hall · [906 Carrollton Ave., Indianapolis, IN 46202](https://maps.app.goo.gl/Cb39BDHAse7nCVsP8)
 
-Pins Mechanical Co. in the Bottleworks District combines old-fashioned games with a spacious indoor social setting. Couples can challenge each other at duckpin bowling, pinball, foosball, bocce, Patio Pong, Hookie, and Giant Jenga. Duckpin bowling uses smaller balls and shorter pins than traditional bowling, with three throws per frame, making it an entertaining change even for experienced bowlers.
+Pins Mechanical Co. in the Bottleworks District features retro games in a spacious indoor setting. Couples can play duckpin bowling, pinball, foosball, bocce, Patio Pong, Hookie, and Giant Jenga. Duckpin bowling uses smaller balls and shorter pins than traditional bowling, with three throws per frame.
 
-Be sure to explore the second floor, accessible by elevator. Change machines are available for quarters to use in the pinball machines, and guests can enjoy the games without ordering alcoholic beverages. Across the street, The Garage Food Hall offers a variety of independent food vendors for dinner before or after visiting Pins Mechanical.
+Be sure to explore the second floor, accessible by elevator. Change machines are available for quarters to use in the pinball machines, and guests can enjoy the games without ordering alcoholic beverages. Across the street, The Garage Food Hall has a variety of food vendors for dinner before or after visiting Pins Mechanical.
 
 **Pro Tip:** Duckpin lanes are first-come, first-served, with sign-ups and a waitlist at The Cage near the entrance. Saturday waits can be long, but there are plenty of other games to enjoy while waiting for a lane.
 
 [Visit Pins Mechanical Co. →](https://www.pinsbar.com/locations/indianapolis)
 
-[Visit The Garage Food Hall →](http://www.garageindy.com/)
+[Visit The Garage Food Hall →](https://www.garageindy.com/)
 
 <figure class="my-8">
   <img src="/images/articles/date-ideas-indianapolis-pins-mechanical.webp" alt="Colorful pinball machines line both sides of the arcade beneath a geometric ceiling at Pins Mechanical Co. in Indianapolis’ Bottleworks District." class="w-full h-auto rounded" />
   <figcaption class="text-sm text-stone-600 italic mt-2">
-    Rows of pinball machines at Pins Mechanical Co., where visitors can enjoy retro games and duckpin bowling in the Bottleworks District. Photo: © ZionsvilleIndiana.com.
+    Rows of pinball machines line the arcade at Pins Mechanical Co. in the Bottleworks District. © ZionsvilleIndiana.com
   </figcaption>
 </figure>
 
@@ -350,7 +350,7 @@ The pouring activity typically takes about an hour, followed by approximately tw
     <img src="/images/articles/date-ideas-indianapolis-newfields-summer-movies-flyer.webp" alt="Newfields Summer Nights Film Series promotional image showing visitors on the amphitheater lawn in front of an outdoor movie screen in Indianapolis." class="rounded-lg shadow-sm cursor-zoom-in" />
   </a>
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Promotional graphic for Newfields’ Summer Nights Film Series, featuring the outdoor movie screen and grassy amphitheater in Indianapolis. Photo: Newfields.
+    A promotional graphic for Newfields’ Summer Nights Film Series shows the outdoor movie screen and grassy amphitheater in Indianapolis. Photo: Newfields.
   </figcaption>
 </figure>
 
@@ -391,7 +391,7 @@ Guests can bring their own food and beverages or purchase refreshments on-site. 
 <figure class="my-8">
   <img src="/images/articles/date-ideas-indianapolis-symphony-on-the-prairie.webp" alt="Concertgoers seated in lawn chairs watch an illuminated outdoor stage at Symphony on the Prairie at Conner Prairie in Fishers, Indiana." class="w-full h-auto rounded" />
   <figcaption class="text-sm text-stone-600 italic mt-2">
-    Concertgoers enjoy a performance by EagleMania, an Eagles tribute band, during Symphony on the Prairie at Conner Prairie in Fishers. Photo: © ZionsvilleIndiana.com.
+    Concertgoers enjoy a performance by EagleMania, an Eagles tribute band, during Symphony on the Prairie at Conner Prairie in Fishers. © ZionsvilleIndiana.com
   </figcaption>
 </figure>
 
@@ -403,7 +403,7 @@ Guests can bring their own food and beverages or purchase refreshments on-site. 
 
 TreeRunner Grand Park in Westfield is an outdoor adventure park with aerial obstacle courses and zip lines high among the trees. On select evenings, the park hosts Night Forest, a special event where visitors tackle these same courses after dark, surrounded by colorful lights, music, and seasonal themes. Wearing safety harnesses, participants cross rope bridges, navigate climbing obstacles, and ride zip lines between elevated platforms.
 
-The courses offer different difficulty levels, although participants should be comfortable with heights and prepared for physical activity. Closed-toe, closed-heel shoes are required, and advance reservations are recommended. TreeRunner publishes event dates and themes in its online booking calendar.
+The courses vary in difficulty and require participants to be comfortable with heights and physical activity. Closed-toe, closed-heel shoes are required, and advance reservations are recommended. TreeRunner publishes event dates and themes in its online booking calendar.
 
 [Visit TreeRunner Grand Park →](https://treerunnerparks.com/)
 
@@ -413,7 +413,7 @@ The courses offer different difficulty levels, although participants should be c
 
 **Location:** Fountain Square Theatre · [1111 Prospect St., Indianapolis, IN 46203](https://maps.app.goo.gl/v2s8WZ9QiGYMk7v7A)
 
-Spend an evening swing dancing at Fountain Square Theatre, a restored historic ballroom southeast of downtown Indianapolis. The spacious wooden dance floor, vintage architectural details, and live jazz create a memorable setting for couples. On the second and fourth Fridays of each month, the evening begins with a beginner lesson led by Naptown Stomp, followed by social dancing to live music.
+Spend an evening swing dancing at Fountain Square Theatre, a restored historic ballroom southeast of downtown Indianapolis. The ballroom has a spacious wooden dance floor, vintage architectural details, and live jazz. On the second and fourth Fridays of each month, the evening begins with a beginner lesson led by Naptown Stomp, followed by social dancing to live music.
 
 No previous swing-dancing experience is necessary. Instructors introduce basic steps and movements before opening the floor to dancers of all skill levels. Couples can practice together, take breaks to enjoy the music, or watch more experienced dancers. Lessons run from 7:30 to 8:30 p.m., followed by dancing until 11:30 p.m.
 
@@ -429,7 +429,7 @@ Explore Eagle Creek Reservoir from the water with a boat rental from Eagle Creek
 
 Single kayaks and other watercraft are also available for visitors who prefer separate boats or a different style of outing. September has traditionally been part of the rental season, offering an opportunity to enjoy the reservoir as summer transitions into fall. Check Eagle Creek Outfitters’ seasonal hours and rental availability when planning your visit.
 
-[Visit Eagle Creek Outfitters →](http://eaglecreek-outfitters.com/)
+[Visit Eagle Creek Outfitters →](https://eaglecreek-outfitters.com/)
 
 <figure class="my-8">
   <img src="/images/articles/date-ideas-indianapolis-great-blue-heron.webp" alt="Great blue heron standing on a grassy mound beside calm blue water, displaying its long legs, slender neck, and pointed yellow bill." class="w-full h-auto rounded" />
@@ -448,18 +448,18 @@ Americana The Lebanon Grill · [528 Lafayette Ave., Lebanon, IN 46052](https://m
 
 Spend an autumn afternoon at Dull’s Tree Farm in Thorntown during its annual Pumpkin Harvest celebration. Take a hayride to the pumpkin patch, explore the corn maze, or test your aim at the Country Air Cannons. Couples can also feed butterflies when weather permits, enjoy freshly made apple cider donuts, or relax at a picnic table beneath a tree and enjoy the crisp autumn air.
 
-Afterward, head into nearby Lebanon for a casual meal at Americana The Lebanon Grill, a local restaurant with nostalgic American decor and a menu featuring Indiana tenderloins, fried bluegill, and other comfort food favorites.
+Afterward, head into nearby Lebanon for a casual meal at Americana The Lebanon Grill, a local restaurant with nostalgic American decor and a menu featuring Indiana tenderloins, fried bluegill, and other American comfort food.
 
 **Pro Tip:** For a cozy fall gathering, reserve one of the farm’s private fire pits. Roasting sticks are provided, and s’mores kits are available as an optional addition.
 
-[Visit Dull’s Tree Farm →](http://www.dullstreefarm.com/)
+[Visit Dull’s Tree Farm →](https://www.dullstreefarm.com/)
 
 [Visit Americana The Lebanon Grill →](https://www.facebook.com/AmericanaTLG)
 
 <figure class="my-8">
   <img src="/images/articles/date-ideas-indianapolis-dulls-hayride.webp" alt="View from a covered hayride wagon overlooking the corn maze entrance and surrounding cornfields at Dull’s Tree Farm in Thorntown, Indiana." class="w-full h-auto rounded" />
   <figcaption class="text-sm text-stone-600 italic mt-2">
-    A view of the corn maze and surrounding fields from a hayride wagon at Dull’s Tree Farm in Thorntown. Photo: © ZionsvilleIndiana.com.
+    Visitors can see the corn maze and surrounding fields from the hayride wagon at Dull’s Tree Farm in Thorntown. © ZionsvilleIndiana.com
   </figcaption>
 </figure>
 
@@ -485,9 +485,9 @@ Recent festivities have also included psychic readings inside the Dolphin Galler
 Clowes Memorial Hall · [4602 Sunset Ave., Indianapolis, IN 46208](https://maps.app.goo.gl/DDFwPjYeUNP2DHzv9)  
 Murat Theatre at Old National Centre · [502 N. New Jersey St., Indianapolis, IN 46204](https://maps.app.goo.gl/DpZAM7d5HdhM9ZrBA)
 
-Enjoy a professional touring Broadway musical without traveling to New York. The Broadway in Indianapolis series brings acclaimed productions to local stages, including [Clowes Memorial Hall](https://www.butlerartspresents.org/venues/clowes-memorial-hall/) at Butler University and the historic [Murat Theatre at Old National Centre](http://www.oldnationalcentre.com/). Recent shows have included *Les Misérables* at Clowes and *Hamilton* at the Murat.
+Broadway in Indianapolis presents touring Broadway musicals at [Clowes Memorial Hall](https://www.butlerartspresents.org/venues/clowes-memorial-hall/) at Butler University and the historic [Murat Theatre at Old National Centre](https://www.oldnationalcentre.com/). Recent productions have featured *Les Misérables* at Clowes and *Hamilton* at the Murat.
 
-From beloved classics to contemporary hits, these productions feature professional casts, live music, choreography, and elaborate staging. The Murat’s ornate interior adds to the theatrical atmosphere, while Clowes offers another established setting for Broadway performances. Show selections and venues change each season, with schedules published by Broadway in Indianapolis.
+The productions feature professional casts, live music, choreography, and theatrical staging. Show selections and venues change each season, with schedules published by Broadway in Indianapolis.
 
 [Visit Broadway in Indianapolis →](https://indianapolis.broadway.com/)
 
@@ -502,13 +502,13 @@ From beloved classics to contemporary hits, these productions feature profession
     <img src="/images/articles/date-ideas-indianapolis-carmel-christmas-market.webp" alt="Visitors browse illuminated wooden market stalls decorated with Christmas lights at Carmel Christkindlmarkt in Carmel, Indiana." class="rounded-lg shadow-sm cursor-zoom-in" />
   </a>
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Carmel Christkindlmarkt promotional flyer showing the illuminated German Christmas market and its November 21, 2026, opening date. Photo: Carmel Christkindlmarkt.
+    A promotional flyer from a previous Carmel Christkindlmarkt season shows illuminated wooden market stalls on Carter Green. Photo: Carmel Christkindlmarkt.
   </figcaption>
 </figure>
 
 Carmel Christkindlmarkt transforms Carter Green into a traditional European-style Christmas market, complete with wooden vendor huts, festive decorations, and authentic German food. The market typically opens shortly before Thanksgiving and continues through Christmas Eve. Admission is free, and couples can browse handcrafted ornaments and gifts while enjoying bratwurst, raclette, pretzels, and other specialties.
 
-Warm spiced drinks and seasonal entertainment add to the holiday atmosphere, while the nearby Ice at Carter Green skating rink offers another activity for visitors. The market is especially beautiful after dark, when thousands of lights illuminate the vendor huts and surrounding square.
+Warm spiced drinks and seasonal entertainment add to the holiday atmosphere, while the nearby Ice at Carter Green skating rink offers another activity for visitors. After dark, thousands of lights illuminate the vendor huts and surrounding square.
 
 **Pro Tip:** For smaller crowds and shorter lines, visit on a Wednesday or Thursday evening in late November. Saturdays can be especially busy, even early in the season. Free parking is available at the Civic Square and Midtown South garages, both a short walk from the market. A complimentary shuttle also operates on weekends.
 
@@ -531,7 +531,7 @@ Recent displays have also featured a giant illuminated ornament and glowing scul
 <figure class="my-8">
   <img src="/images/articles/date-ideas-indianapolis-newfields-tree-christmas-lights.webp" alt="Large tree covered in thousands of blue and white holiday lights during the Winterlights celebration at Newfields in Indianapolis." class="w-full h-auto rounded" />
   <figcaption class="text-sm text-stone-600 italic mt-2">
-    Thousands of sparkling lights transform the trees and gardens at Newfields during the annual Winterlights holiday celebration. Photo: © ZionsvilleIndiana.com.
+    Thousands of sparkling lights transform the trees and gardens at Newfields during the annual Winterlights holiday celebration. © ZionsvilleIndiana.com
   </figcaption>
 </figure>
 
@@ -541,11 +541,11 @@ Recent displays have also featured a giant illuminated ornament and glowing scul
 
 **Location:** Hobbs Station · [825 Forest Park Dr., Noblesville, IN 46060](https://maps.app.goo.gl/JDmNNJ6WTavmJwrD7)
 
-Step aboard the Nickel Plate Express in Noblesville for Holiday Cheers, a seasonal train excursion exclusively for adults 21 and older. Departing from Hobbs Station in Forest Park, passengers enjoy a festive excursion aboard a vintage passenger car decorated for Christmas. The experience includes holiday music, a seasonal sweet treat, and a commemorative wine glass to take home.
+Step aboard the Nickel Plate Express in Noblesville for Holiday Cheers, a seasonal train excursion exclusively for adults 21 and older. Passengers depart from Hobbs Station in Forest Park aboard a vintage passenger car decorated for the holidays, with holiday music, a seasonal sweet treat, and a commemorative wine glass to take home.
 
 Guests are encouraged to dress for the occasion, whether in holiday sweaters or more elaborate attire. Wine, beer, and seasonal cocktails are available for purchase from the onboard bar. Holiday Cheers runs on select December evenings, with dates published in Nickel Plate Express’s seasonal schedule.
 
-**Pro Tip:** Enjoy dinner before boarding, as Holiday Cheers is not a dinner train. Parking at Forest Park is free, and passengers should arrive 30 minutes before departure for check-in. The onboard bar accepts credit cards only.
+**Pro Tip:** Holiday Cheers is not a dinner train. Plan to eat before boarding and arrive 30 minutes before departure for check-in. Parking at Forest Park is free, and the onboard bar accepts credit cards only.
 
 [Visit Nickel Plate Express →](https://nickelplateexpress.com/train-rides/)
 

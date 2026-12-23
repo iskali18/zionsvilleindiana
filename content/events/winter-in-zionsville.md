@@ -224,7 +224,7 @@ Zionsville Parks & Recreation hosts an evening discussion on wildlife courtship 
 
 ### Groundhog 7-Miler/5-Miler
 
-**Sunday, February 7, 2027 · 1:00 p.m. · Zionsville Community High School, [1000 Mulberry St.](https://maps.app.goo.gl/zjbxWahMeGF4nwUJA) · Free**
+**Sunday, February 7, 2027 · 1:00 p.m. · Zionsville Community High School, [1000 Mulberry St.](https://maps.app.goo.gl/UMqqh2HAWPfm54fz8) · Free**
 
 Hosted by Indy Runners, the five- and seven-mile races start at Zionsville Community High School and follow the Rail Trail. Donations benefit the Zionsville Food Pantry.
 

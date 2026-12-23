@@ -9,7 +9,7 @@ draft: false
 hero_image: /images/articles/indoor-things-to-do-adults-indianapolis-pins-mechanical.webp
 hero_position: "center 45%"
 hero_credit: "Pins Mechanical Co., Indianapolis · © ZionsvilleIndiana.com"
-lastUpdated: "2026-12-10"
+lastUpdated: "2026-12-22"
 ctas:
   - label: Explore more things to do in Zionsville
     href: /things-to-do
@@ -455,12 +455,12 @@ Day passes allow visitors to climb throughout the day, with no advance reservati
 
 [↑ Back to activities](#at-a-glance)
 
-### Zionsville Aquatic Center
+### Zionsville Aquatics Center
 
 **Indoor Swimming, Water Fitness & Swimming Lessons**  
-**Location:** [1000 Mulberry St., Zionsville, IN 46077](https://maps.app.goo.gl/zjbxWahMeGF4nwUJA)
+**Location:** [1000 Mulberry St., Zionsville, IN 46077](https://maps.app.goo.gl/v2Rn9WBCwEJMkx3n9)
 
-Located at Zionsville Community High School, the Zionsville Aquatic Center has an eight-lane, 25-yard lap pool, a shallow instructional pool and a separate diving well. Adult programs range from recreational lap swimming and group swimming lessons to AquaFit water exercise classes and coached swimming through Zionsville Aquatic Masters. AquaFit participants are provided with flotation belts and foam dumbbells.
+Located at Zionsville Community High School, the Zionsville Aquatics Center has an eight-lane, 25-yard lap pool, a shallow instructional pool and a separate diving well. Adult programs range from recreational lap swimming and group swimming lessons to AquaFit water exercise classes and coached swimming through Zionsville Aquatic Masters. AquaFit participants are provided with flotation belts and foam dumbbells.
 
 Community swimming sessions are scheduled around school and athletic programs. Daily swim passes, multi-visit passes and memberships are available. Zionsville Aquatic Masters requires additional registration with the local program and U.S. Masters Swimming. Two community locker rooms are available, and the Aquatic Center’s community entrance is at Door 31 on the south side of the high school.
 
