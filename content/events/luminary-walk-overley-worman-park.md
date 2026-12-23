@@ -11,7 +11,7 @@ endDateTime: "2026-12-29T19:30:00-05:00"
 location: "Overley-Worman Park"
 address: "6040 Godello Circle"
 externalUrl: "https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=29892"
-image: /images/events/luminary-walk-zionsville-single.webp
+image: /images/events/luminary-walk-zionsville-snow.webp
 imageAlt: "Golden paper luminary glowing in the snow."
 hero_position: "center 45%"
 featured: true
