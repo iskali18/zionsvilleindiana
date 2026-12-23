@@ -6,7 +6,7 @@ description: "A guide to the 2026 Christmas season near Zionsville and Indianapo
 category: "discovery"
 hubOrder: 8
 draft: false
-hero_image: /images/articles/christmas-attractions-indianapolis-monument-circle-christmas-nights-of-lights.webp
+hero_image: /images/articles/christmas-attractions-indianapolis-circle-of-lights.webp
 hero_position: "center 55%"
 hero_credit: "Circle of Lights in Downtown Indianapolis · © ZionsvilleIndiana.com"
 lastUpdated: "2026-12-22"
