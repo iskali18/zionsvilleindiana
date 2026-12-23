@@ -30,6 +30,9 @@ export interface SeasonalGuide {
   /** Show this guide every day it is live instead of rotating it with the
    *  others. Use for the one guide that matters most in its season. */
   pinned?: boolean
+  /** Short name for the Guides menu in the site header. Falls back to the
+   *  title when missing. */
+  navLabel?: string
 }
 
 /** How many guides the band renders at once. Three fits the grid; more than
@@ -39,6 +42,7 @@ export const MAX_GUIDES = 3
 export const SEASONAL_GUIDES: SeasonalGuide[] = [
   {
     href: '/articles/fall-activities-zionsville',
+    navLabel: 'Fall in Zionsville',
     title: 'Things to Do in Zionsville in the Fall',
     season: 'fall',
     blurb: 'Festivals, walks, races and seasonal events around town.',
@@ -48,6 +52,7 @@ export const SEASONAL_GUIDES: SeasonalGuide[] = [
   },
   {
     href: '/articles/pumpkin-patches-corn-mazes-near-indianapolis',
+    navLabel: 'Pumpkin Patches & Corn Mazes',
     title: 'Pumpkin Patches & Corn Mazes',
     season: 'fall',
     blurb: 'Compare 17 farms and orchards by cost, activities and what is open when.',
@@ -61,6 +66,7 @@ export const SEASONAL_GUIDES: SeasonalGuide[] = [
   //
   {
     href: '/articles/halloween-zionsville',
+    navLabel: 'Trick-or-Treat Events',
     title: 'Trick-or-Treat & Trunk-or-Treat Events',
     season: 'fall',
     blurb: 'Dates, times, ages and costs for the 2026 events around Zionsville.',
@@ -70,6 +76,7 @@ export const SEASONAL_GUIDES: SeasonalGuide[] = [
   },
   {
     href: '/articles/christmas-holiday-attractions-near-indianapolis',
+    navLabel: 'Holiday Lights & Events',
     title: 'Best Holiday Lights & Events Near Zionsville & Indianapolis',
     season: 'holiday',
     pinned: true,
@@ -80,6 +87,7 @@ export const SEASONAL_GUIDES: SeasonalGuide[] = [
   },
   {
     href: '/articles/indoor-things-to-do-kids',
+    navLabel: 'Indoor Activities for Young Kids',
     title: 'Indoor Things to Do for Young Kids This Winter',
     season: 'winter',
     blurb: '39 play spaces, museums, libraries and classes near Zionsville.',
@@ -89,6 +97,7 @@ export const SEASONAL_GUIDES: SeasonalGuide[] = [
   },
   {
     href: '/articles/indoor-things-to-do-tweens-teens',
+    navLabel: 'Indoor Activities for Older Kids & Teens',
     title: 'Indoor Things to Do for Older Kids & Teens This Winter',
     season: 'winter',
     blurb: '37 indoor places for older kids and teens, from climbing to karting.',
@@ -98,6 +107,7 @@ export const SEASONAL_GUIDES: SeasonalGuide[] = [
   },
   {
     href: '/articles/indoor-things-to-do-adults',
+    navLabel: 'Indoor Activities for Adults',
     title: 'Indoor Things to Do for Adults This Winter',
     season: 'winter',
     blurb: '54 indoor activities for adults, from social games to creative workshops.',
@@ -107,6 +117,7 @@ export const SEASONAL_GUIDES: SeasonalGuide[] = [
   },
   {
     href: '/articles/date-ideas-near-indianapolis',
+    navLabel: 'Date Ideas Near Zionsville & Indy',
     title: 'Date Ideas Near Zionsville & Indy for 2027',
     season: 'winter',
     pinned: true,
@@ -117,6 +128,7 @@ export const SEASONAL_GUIDES: SeasonalGuide[] = [
   },
   {
     href: '/events/winter-in-zionsville',
+    navLabel: 'Winter in Zionsville',
     title: 'Winter in Zionsville',
     season: 'winter',
     pinned: true,
@@ -160,6 +172,22 @@ export function activeGuides(today: Date, limit = MAX_GUIDES): SeasonalGuide[] {
   }
 
   return [...pinned, ...rotating.sort((a, b) => a.priority - b.priority)]
+}
+
+/** Every guide live on the given date, for the Guides menu in the site
+ *  header. Unlike the strip, nothing rotates or gets capped: the menu lists
+ *  all of them, pinned first, then by priority. */
+export function navGuides(today: Date): { label: string; href: string }[] {
+  const iso = [
+    today.getFullYear(),
+    String(today.getMonth() + 1).padStart(2, '0'),
+    String(today.getDate()).padStart(2, '0'),
+  ].join('-')
+  const seen = new Set<string>()
+  return SEASONAL_GUIDES.filter((g) => iso >= g.from && iso <= g.to)
+    .sort((a, b) => Number(!!b.pinned) - Number(!!a.pinned) || a.priority - b.priority)
+    .filter((g) => (seen.has(g.href) ? false : (seen.add(g.href), true)))
+    .map((g) => ({ label: g.navLabel ?? g.title, href: g.href }))
 }
 
 /** Lead-in text for the strip, by season and page kind.

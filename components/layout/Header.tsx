@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { useState } from 'react'
+import { navGuides } from '@/lib/seasonal-guides'
 
 type NavItem = {
   label: string
@@ -31,13 +32,25 @@ const nav: NavItem[] = [
     ],
   },
   { label: 'Things to Do', href: '/things-to-do' },
-  { label: 'Guides', href: '/articles' },
+  // Guides gets its children at render time from lib/seasonal-guides.ts.
+  { label: 'Guides', href: '/articles', children: [] },
   { label: 'About Zionsville', href: '/about' },
 ]
 
 export default function Header() {
   const [open, setOpen] = useState(false)
   const [openDropdown, setOpenDropdown] = useState<string | null>(null)
+  // Mobile menu sections start closed; the arrow beside a section opens it.
+  const [openSection, setOpenSection] = useState<string | null>(null)
+
+  // The Guides menu lists the seasonal guides live today, so it changes with
+  // the seasons on its own. Menus render only when opened, so this runs in
+  // the visitor's browser with their date.
+  const items: NavItem[] = nav.map((item) =>
+    item.label === 'Guides'
+      ? { ...item, children: [{ label: 'All Guides', href: '/articles' }, ...navGuides(new Date())] }
+      : item
+  )
 
   return (
     <header className="bg-white border-b border-stone-200 sticky top-0 z-50 print:hidden">
@@ -48,7 +61,7 @@ export default function Header() {
 
         {/* Desktop nav */}
         <nav className="hidden md:flex items-center gap-6">
-          {nav.map((item) =>
+          {items.map((item) =>
             item.children ? (
               <div
                 key={item.href}
@@ -64,7 +77,7 @@ export default function Header() {
                   <span className="text-base" aria-hidden="true">▾</span>
                 </Link>
                 {openDropdown === item.label && (
-                  <div className="absolute top-full left-0 pt-2 min-w-[14rem]">
+                  <div className="absolute top-full left-0 pt-2 min-w-[14rem] w-max max-w-xs">
                     <div className="bg-white border border-stone-200 rounded-lg shadow-md py-2">
                       {item.children.map((child) => (
                         <Link
@@ -94,7 +107,10 @@ export default function Header() {
         {/* Mobile toggle */}
         <button
           className="md:hidden p-2 text-stone-600"
-          onClick={() => setOpen(!open)}
+          onClick={() => {
+            setOpen(!open)
+            setOpenSection(null)
+          }}
           aria-label="Toggle menu"
         >
           <span className="block w-5 h-0.5 bg-current mb-1" />
@@ -105,17 +121,35 @@ export default function Header() {
 
       {/* Mobile menu */}
       {open && (
-        <div className="md:hidden border-t border-stone-100 bg-white px-4 py-3 flex flex-col gap-3">
-          {nav.map((item) => (
+        <div className="md:hidden border-t border-stone-100 bg-white px-4 py-3 flex flex-col gap-3 max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain">
+          {items.map((item) => (
             <div key={item.href}>
-              <Link
-                href={item.href}
-                className="text-sm font-medium text-stone-700 hover:text-brick-600 block"
-                onClick={() => setOpen(false)}
-              >
-                {item.label}
-              </Link>
-              {item.children && (
+              <div className="flex items-center gap-2">
+                <Link
+                  href={item.href}
+                  className="text-sm font-medium text-stone-700 hover:text-brick-600 block"
+                  onClick={() => setOpen(false)}
+                >
+                  {item.label}
+                </Link>
+                {item.children && (
+                  <button
+                    type="button"
+                    className="px-2 -my-1 py-1 text-base text-stone-500 hover:text-brick-600"
+                    onClick={() => setOpenSection(openSection === item.label ? null : item.label)}
+                    aria-expanded={openSection === item.label}
+                    aria-label={`${openSection === item.label ? 'Hide' : 'Show'} ${item.label} links`}
+                  >
+                    <span
+                      aria-hidden="true"
+                      className={`inline-block transition-transform ${openSection === item.label ? 'rotate-180' : ''}`}
+                    >
+                      ▾
+                    </span>
+                  </button>
+                )}
+              </div>
+              {item.children && openSection === item.label && (
                 <div className="ml-4 mt-2 flex flex-col gap-2 border-l border-stone-200 pl-3">
                   {item.children.map((child) => (
                     <Link
