@@ -9,7 +9,7 @@ draft: false
 hero_image: /images/articles/indoor-things-to-do-adults-indianapolis-pins-mechanical.webp
 hero_position: "center 45%"
 hero_credit: "Pins Mechanical Co., Indianapolis · © ZionsvilleIndiana.com"
-lastUpdated: "2026-12-22"
+lastUpdated: "2026-12-24"
 ctas:
   - label: Explore more things to do in Zionsville
     href: /things-to-do
@@ -109,7 +109,7 @@ Most adventures last 60 minutes, with a 75-minute option also available. All boo
   </figcaption>
 </figure>
 
-Meet at Mahj is a mahjong studio and boutique in the Wessel Building in downtown Zionsville. The studio specializes in American mahjong, a four-player tile game involving strategy, pattern recognition and a bit of luck. Beginners can learn the fundamentals in a two-and-a-half-hour Mahj 101 class, with additional instruction available as their skills develop.
+[Meet at Mahj](/businesses/meet-at-mahj) is a mahjong studio and boutique in the Wessel Building in downtown Zionsville. The studio specializes in American mahjong, a four-player tile game involving strategy, pattern recognition and a bit of luck. Beginners can learn the fundamentals in a two-and-a-half-hour Mahj 101 class, with additional instruction available as their skills develop.
 
 The studio offers daytime and evening open play, multi-week leagues and private group lessons. League participation requires previous instruction and playing proficiency. A monthly membership provides unlimited open play, and the boutique carries mahjong tile sets, mats, racks and other accessories.
 

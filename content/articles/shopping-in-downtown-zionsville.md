@@ -7,7 +7,7 @@ hubOrder: 30
 draft: false
 hero_image: /images/articles/shopping-hero.webp
 hero_position: "center 65%"
-lastUpdated: "2026-12-20"
+lastUpdated: "2026-12-24"
 faqs:
   - q: "Are downtown Zionsville shops open on Sundays?"
     a: "Some downtown shops are open on Sundays, but many independent boutiques are closed on Sundays and Mondays. Check individual business hours or Google listings before making a special trip."
@@ -166,9 +166,9 @@ Food-and-drink shopping downtown is built around take-home treats and ingredient
 - **Local guide:** [Grapevine Cottage](/businesses/grapevine-cottage)
 - Grapevine Cottage is a wine shop with wine, gift baskets, artisan bread, cheese, beer, crackers, snacks, and wine accessories.
 
-### Moody's Butcher Shop
+### Moody’s Butcher Shop
 - **Address:** 20 E. Cedar St
-- **Website:** [moodysbutchershop.com](https://moodysbutchershop.com/zionsville/)
+- **Local guide:** [Moody’s Butcher Shop](/businesses/moodys-butcher-shop)
 - Moody’s Butcher Shop is a full-service butcher with cut-to-order beef, pork, poultry, seafood, charcuterie, wine, craft beer, and market items.
 
 ### My Sugar Pie
@@ -214,7 +214,7 @@ Downtown also has shops for project supplies, classes, games, hobbies, bikes, an
 
 ### Meet at Mahj Studio & Boutique
 - **Address:** 260 S. First St, Suite 4
-- **Website:** [meetatmahj.com](https://www.meetatmahj.com/)
+- **Local guide:** [Meet at Mahj Studio & Boutique](/businesses/meet-at-mahj)
 - Meet at Mahj is a mahjong studio and boutique offering lessons, open play, leagues, private parties, tiles, mats, racks, bags, gifts, and accessories.
 
 ### Persnickety Stitchers

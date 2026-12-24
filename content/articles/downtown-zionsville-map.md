@@ -13,7 +13,7 @@ ctas:
     href: /downtown
   - label: See upcoming events
     href: /events
-lastUpdated: "2026-12-22"
+lastUpdated: "2026-12-24"
 faqs:
   - q: "What does this downtown Zionsville map show?"
     a: "The map covers the brick-paved Village district along Main Street and nearby side streets. It includes numbered markers for restaurants, cafés, retail shops, and galleries, plus locations for public parking lots, public restrooms, the SullivanMunce Cultural Center, and Lions Park."
@@ -113,7 +113,7 @@ The PDF is best for printing. Use the JPEG when you want a phone copy for walkin
 - 49 • [Gifted](/businesses/gifted) — curated gifts, accessories, and jewelry
 - 51 • [A King's Art Studio and Gallery](/businesses/a-kings-art-studio) — original paintings and artisan jewelry
 - 57 • [Abby's Garden Parties](/businesses/abbys-garden-parties) — DIY terrarium bar and plant shop
-- 58 • Meet at Mahj — mahjong classes, leagues, gifts, and accessories
+- 58 • [Meet at Mahj](/businesses/meet-at-mahj) — mahjong classes, leagues, gifts, and accessories
 
 **Specialty Food & Other Shops**
 
@@ -124,7 +124,7 @@ The PDF is best for printing. Use the JPEG when you want a phone copy for walkin
 - 40 • [Angelo's Italian Market](/businesses/angelos-italian-market) — fresh pasta, sauces, and Italian imports
 - 43 • [Grapevine Cottage](/businesses/grapevine-cottage) — wine shop with gift baskets and cheese
 - 44 • eBoom Electric Bikes — electric bike sales, service, and gear
-- 50 • Moody's Butcher Shop — full-service butcher with charcuterie and wine
+- 50 • [Moody's Butcher Shop](/businesses/moodys-butcher-shop) — full-service butcher with charcuterie and wine
 - 52 • Persnickety Stitchers — cross-stitch and needlepoint supplies
 - 55 • Village Stamp & Coin — coins, stamps, and collecting supplies
 - 56 • Not As Famous Cookie Company — gourmet cookies, cookie cakes, and trays
