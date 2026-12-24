@@ -12,7 +12,7 @@ website: "https://www.meetatmahj.com/"
 googleMapsUrl: "https://maps.app.goo.gl/ZZFaurAwqAdqLRHZ9"
 lastVerified: "2026-12-24"
 galleryAlt:
-  - "Players arranging colorful mahjong tiles on a green game table."
+  - "Mahjong tiles and dice on a green playing surface with players arranging their tiles."
 faqs:
   - q: "What is American mahjong?"
     a: "Mahjong is a tile game, usually played by four people, in which players draw and discard tiles to build winning combinations. American mahjong uses a card of winning hands that is updated each year."
