@@ -17,6 +17,7 @@ export interface RestaurantLocation {
   businessPageUrl: string | null
   googleMapsUrl: string | null
   websiteUrl: string | null
+  /** Not shown on the page. */
   menuUrl: string | null
   /** Cuisine tags drive the Cuisine filter. The specialty tags aren't used. */
   tags: string[]
@@ -79,38 +80,10 @@ export function toHref(url: string): string {
   return /^(www\.)?zionsvilleindiana\.com$/.test(hostname) ? pathname + search + hash : url
 }
 
-/** Same page, ignoring "www." and a trailing slash. */
-function sameDestination(a: string, b: string): boolean {
-  const key = (url: string) => {
-    const u = new URL(url)
-    return u.hostname.replace(/^www\./, '') + u.pathname.replace(/\/$/, '') + u.search
-  }
-  return key(a) === key(b)
-}
-
-/** Whether a menu link opens an online ordering portal, going by its address:
- *  an "order." site, a Square store, or an "order" section of the path. */
-function isOrdering(url: string): boolean {
-  const { hostname, pathname } = new URL(url)
-  return (
-    hostname.startsWith('order.') ||
-    hostname.endsWith('.square.site') ||
-    /(^|[/-])order(\/|$)/.test(pathname)
-  )
-}
-
 /** Where the name links: the business page here, then the restaurant's own
  *  site, or null for plain text. */
 export function nameUrl(l: RestaurantLocation): string | null {
   return l.businessPageUrl ?? l.websiteUrl
-}
-
-/** Where the Menu link under the name goes, or null when there is no menu, the
- *  link is an ordering page, or the name already goes to the same page. */
-export function menuPageUrl(l: RestaurantLocation): string | null {
-  if (!l.menuUrl || isOrdering(l.menuUrl)) return null
-  const name = nameUrl(l)
-  return name && sameDestination(name, l.menuUrl) ? null : l.menuUrl
 }
 
 // ─── Display ─────────────────────────────────────────────────────────────────

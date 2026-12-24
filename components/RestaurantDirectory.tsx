@@ -9,7 +9,6 @@ import {
   PRIMARY_FILTERS,
   curly,
   filterLocations,
-  menuPageUrl,
   nameUrl,
   spokenName,
   toHref,
@@ -25,11 +24,9 @@ const COLUMNS = [
 
 const LINK = 'text-brick-600 hover:underline'
 
-/** 44px touch targets for the phone list. Each one grows over plain text or
- *  padding, never over another link, so entries stay compact: the name and
- *  address reach up, the menu link reaches down. */
-const TOUCH_UP = 'relative inline-flex min-h-[44px] items-end -mt-5'
-const TOUCH_DOWN = 'relative inline-flex min-h-[44px] min-w-[44px] items-start -mb-6'
+/** 44px touch target for links in the phone list. It reaches up over plain
+ *  text or padding, never over another link, so entries stay compact. */
+const TOUCH = 'relative inline-flex min-h-[44px] items-end -mt-5'
 
 /** The site's own pages open in place; other sites open in a new tab. */
 function DirectoryLink({
@@ -67,20 +64,6 @@ function Name({ l, className = '' }: { l: RestaurantLocation; className?: string
   ) : (
     <span className={`text-stone-900 ${className}`}>{name}</span>
   )
-}
-
-/** Menu link, when there is one. */
-function MenuLink({ l, className = '' }: { l: RestaurantLocation; className?: string }) {
-  const url = menuPageUrl(l)
-  return url ? (
-    <DirectoryLink
-      url={url}
-      label={`Menu for ${spokenName(l)}`}
-      className={`${LINK} ${className}`}
-    >
-      Menu
-    </DirectoryLink>
-  ) : null
 }
 
 /** Street address, linked to Google Maps when there is a short link. */
@@ -187,10 +170,7 @@ export default function RestaurantDirectory() {
             {rows.map((l) => (
               <li key={l.id} className="border-b border-stone-200 py-3 text-sm leading-snug text-stone-600">
                 <div className="text-base font-semibold leading-snug">
-                  <Name l={l} className={TOUCH_UP} />
-                </div>
-                <div className="empty:hidden">
-                  <MenuLink l={l} className={TOUCH_DOWN} />
+                  <Name l={l} className={TOUCH} />
                 </div>
                 <p className="mt-0.5 text-stone-800">
                   {curly(l.cuisine)}
@@ -198,7 +178,7 @@ export default function RestaurantDirectory() {
                 </p>
                 <p>{l.area}</p>
                 <div>
-                  <Address l={l} className={TOUCH_UP} />
+                  <Address l={l} className={TOUCH} />
                 </div>
               </li>
             ))}
@@ -226,9 +206,6 @@ export default function RestaurantDirectory() {
                   <tr key={l.id} className="border-b border-stone-200 align-top text-stone-600 last:border-0">
                     <th scope="row" className="px-4 py-2.5 text-left font-medium">
                       <Name l={l} />
-                      <span className="mt-0.5 block text-xs empty:hidden">
-                        <MenuLink l={l} />
-                      </span>
                     </th>
                     <td className="px-4 py-2.5">{curly(l.cuisine)}</td>
                     <td className="px-4 py-2.5">{l.diningType}</td>
