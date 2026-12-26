@@ -25,13 +25,14 @@ const nav: NavItem[] = [
     href: '/downtown',
     children: [
       { label: 'Explore Downtown', href: '/downtown' },
-      { label: 'Restaurants', href: '/articles/downtown-zionsville-restaurants' },
+      { label: 'Downtown Restaurants', href: '/articles/downtown-zionsville-restaurants' },
       { label: 'Shopping', href: '/articles/shopping-in-downtown-zionsville' },
       { label: 'Downtown Map', href: '/articles/downtown-zionsville-map' },
       { label: 'DORA (Outdoor Drinks)', href: '/articles/dora' },
     ],
   },
   { label: 'Things to Do', href: '/things-to-do' },
+  { label: 'Restaurants', href: '/restaurants' },
   // Guides gets its children at render time from lib/seasonal-guides.ts.
   { label: 'Guides', href: '/articles', children: [] },
   { label: 'About Zionsville', href: '/about' },
@@ -60,7 +61,7 @@ export default function Header() {
         </Link>
 
         {/* Desktop nav */}
-        <nav className="hidden md:flex items-center gap-6">
+        <nav className="hidden lg:flex items-center gap-6">
           {items.map((item) =>
             item.children ? (
               <div
@@ -106,7 +107,7 @@ export default function Header() {
 
         {/* Mobile toggle */}
         <button
-          className="md:hidden p-2 text-stone-600"
+          className="lg:hidden p-2 text-stone-600"
           onClick={() => {
             setOpen(!open)
             setOpenSection(null)
@@ -121,7 +122,7 @@ export default function Header() {
 
       {/* Mobile menu */}
       {open && (
-        <div className="md:hidden border-t border-stone-100 bg-white px-4 py-3 flex flex-col gap-3 max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain">
+        <div className="lg:hidden border-t border-stone-100 bg-white px-4 py-3 flex flex-col gap-3 max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain">
           {items.map((item) => (
             <div key={item.href}>
               <div className="flex items-center gap-2">
