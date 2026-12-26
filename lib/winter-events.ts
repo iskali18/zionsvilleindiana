@@ -63,6 +63,20 @@ export interface WinterEvent {
 
 export const EVENTS: WinterEvent[] = [
   {
+    name: 'Lincoln Lights',
+    anchor: 'lincoln-lights',
+    start: '2026-12-04',
+    end: '2027-02-14',
+    dateLabel: 'Through Sun, Feb. 14',
+    types: ['Family & Kids', 'Outdoors & Nature'],
+    admission: 'free',
+    time: '5:30\u201311:59 p.m.',
+    organizer: 'Zionsville Parks & Recreation',
+    venue: 'Lincoln Park',
+    summary:
+      'Seasonal lights illuminate the trees and gazebo at Lincoln Park each evening through Valentine\u2019s Day.',
+  },
+  {
     name: 'Luminary Walk at Overley-Worman Park',
     anchor: 'luminary-walk-at-overley-worman-park',
     dates: ['2026-12-29'],

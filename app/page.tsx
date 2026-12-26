@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://zionsvilleindiana.com' },
 }
 
-export const revalidate = 86400
+export const revalidate = 3600
 
 const faqs = [
   {
@@ -114,9 +114,9 @@ const featuredGuides = [
     imageAlt: 'Candlelight Concert at the Scottish Rite Cathedral in Indianapolis',
   },
   {
-    title: '25 Best Christmas Lights & Events Near Zionsville and Indianapolis',
+    title: 'Holiday Lights & Events Near Zionsville and Indianapolis',
     description:
-      'A guide to the 2026 Christmas season near Zionsville and Indianapolis, covering major light displays and holiday attractions, plus Christmas events at local farms.',
+      'Light displays and holiday attractions near Zionsville and Indianapolis, including several that continue into January 2027.',
     href: '/articles/christmas-holiday-attractions-near-indianapolis',
     image: '/images/articles/christmas-attractions-indianapolis-circle-of-lights.webp',
     imageAlt: 'Circle of Lights on Monument Circle in Indianapolis',

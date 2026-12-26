@@ -94,7 +94,7 @@ export async function generateMetadata(): Promise<Metadata> {
   }
 }
 
-export const revalidate = 86400
+export const revalidate = 3600
 
 // Three-letter months for the calendar date badge, which shows them in capitals.
 const BADGE_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']

@@ -11,7 +11,7 @@ ctas:
     href: /events
   - label: Explore Zionsville coffee shops
     href: /articles/coffee-shops
-lastUpdated: "2026-12-24"
+lastUpdated: "2026-12-26"
 faqs:
   - q: "What is there to do in Zionsville, Indiana in winter?"
     a: "Zionsville offers boutique and specialty shopping on brick-paved Main Street, antiques at Brown’s Antiques, local history at the SullivanMunce Cultural Center, hands-on workshops, concerts at the STAR Bank Performing Arts Center and St. Francis In-The-Fields, winter walks on the Big-4 Rail Trail, and seasonal events such as Winterfest."
@@ -81,8 +81,6 @@ Use the table and section links below to find activities by interest or area.
 From late December through March, Zionsville’s winter calendar features seasonal celebrations, outdoor activities, live performances, and community events. Zionsville Parks and Recreation’s Winterfest continues into February with the Lincoln Lights display at Lincoln Park and luminary walks.
 
 [Explore Winter in Zionsville →](/events/winter-in-zionsville)
-
-For Christmas Eve activities and church services, see the [Christmas in Zionsville guide](/events/christmas-in-zionsville).
 
 [↑ Back to activities](#at-a-glance)
 

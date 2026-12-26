@@ -13,14 +13,15 @@ imageAlt: "Families sledding on a hill covered in snow on a sunny winter day."
 photoCredit: "© ZionsvilleIndiana.com"
 hero_position: "center 45%"
 featured: true
+pinned: true
 draft: false
 tags: [family, arts, indoor, outdoor]
-lastUpdated: "2026-12-22"
+lastUpdated: "2026-12-26"
 faqs:
   - q: "When are winter events held in Zionsville?"
-    a: "Winter events in Zionsville take place from late December through March."
+    a: "Winter events in Zionsville take place from late December through March. The Lincoln Lights display at Lincoln Park continues through February 14, 2027."
   - q: "Are there free winter events in Zionsville?"
-    a: "The luminary walks at Overley-Worman Park and Elm Street Green and the First Day Bird Hike are free. Noon Year’s Eve and Fireside Nights require paid registration."
+    a: "Lincoln Lights, the luminary walks at Overley-Worman Park and Elm Street Green, and the First Day Bird Hike are free. Noon Year’s Eve and Fireside Nights require paid registration."
   - q: "Are there winter events for kids in Zionsville?"
     a: "Noon Year’s Eve at Zionsville Town Hall features a countdown to noon on December 31. The Indianapolis Symphony Orchestra presents The Big Note for children ages 3–7 on January 15."
   - q: "What Valentine’s events take place in Zionsville?"
@@ -33,6 +34,7 @@ faqs:
 
 ## Quick Facts
 
+- **Lincoln Lights** illuminates Lincoln Park each evening through February 14.
 - **Fireside Nights** features private igloo rentals at Lincoln Park on February 5–6 and 12–13.
 - **Valentine’s events** range from couples painting to an evening luminary walk at Elm Street Green.
 - **Winter concerts and theater performances** take place at the STAR Bank Performing Arts Center through March.
@@ -45,6 +47,16 @@ faqs:
 ## Winterfest Events
 
 Zionsville Parks & Recreation’s annual Winterfest continues after Christmas with seasonal light displays, igloo rentals, luminary walks, a puzzle swap, and a New Year’s celebration for children.
+
+### Lincoln Lights
+
+**Through Sunday, February 14, 2027 · 5:30–11:59 p.m. · Lincoln Park, [100 W. Oak St.](https://maps.app.goo.gl/zKcxidf1e4uVR2UF7) · Free**
+
+The trees and gazebo at Lincoln Park are illuminated each evening through Valentine’s Day.
+
+[View Winterfest details](https://www.zionsville-in.gov/737/Winterfest).
+
+[↑ Back to schedule](#schedule)
 
 ### Luminary Walk at Overley-Worman Park
 
