@@ -7,7 +7,6 @@ shortDescription: "Casual Tex-Mex restaurant on East Oak Street with tacos, burg
 metaTitle: "Salty Cowboy Tequileria | Tex-Mex in Zionsville, IN"
 metaDescription: "Salty Cowboy Tequileria in downtown Zionsville serves Tex-Mex tacos, burgers, and barbecue with margaritas, tequila, mezcal, and outdoor seating."
 address: "55 E Oak St, Zionsville, IN 46077"
-phone: "(765) 534-7198"
 website: "https://www.saltycowboytequileria.com/"
 googleMapsUrl: "https://maps.app.goo.gl/iZYWn2jLesoozyUZ9"
 lastVerified: "2026-12-20"

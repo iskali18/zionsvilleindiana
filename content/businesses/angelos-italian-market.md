@@ -1,19 +1,22 @@
 ---
-name: "Angelo's Italian Market"
+name: "Angelo’s Italian Market"
 slug: angelos-italian-market
 category: shopping
 area: "downtown"
-shortDescription: "Fresh housemade pasta and authentic specialty goods."
-metaTitle: "Angelo's Italian Market | Fresh Pasta & Italian Goods in Zionsville"
-metaDescription: "Find fresh housemade pasta, authentic sauces, and Italian specialty goods at Angelo's Italian Market in Zionsville, IN. Private cooking classes available."
+shortDescription: "Italian market on South First Street with fresh pasta, sauces and take-and-bake meals."
+metaTitle: "Angelo’s Italian Market | Fresh Pasta & Italian Goods in Zionsville"
+metaDescription: "Angelo’s Italian Market in downtown Zionsville sells fresh pasta, sauces and Italian specialty foods and hosts private pasta-making classes."
 address: "95 S 1st St, Zionsville, IN 46077"
 website: "https://eatangelospasta.com"
 googleMapsUrl: "https://maps.app.goo.gl/HXpRfyuJC8r5LUfV8"
-lastVerified: "2026-05-31"
+lastVerified: "2026-12-25"
 ---
 
-Angelo's Italian Market is a family-owned specialty food shop that opened its Zionsville location in late 2025. The market produces fresh, housemade pasta in various cuts and shapes, paired with signature sauces made from scratch. The inventory includes Italian cheeses, locally sourced meats, fresh-baked focaccia, and specialty dry goods such as premium olive oils and spices.
+Angelo’s Italian Market makes fresh pasta in a variety of shapes and cuts. The South First Street shop sells sauces, Italian specialty foods and take-and-bake meals. Groups can also book private pasta-making classes at the market.
 
-The shop provides multiple catering options, including "take and bake" meals designed for home preparation. For those interested in culinary education, private pasta-making classes are conducted in an on-site classroom. 
+## What you’ll find
 
-
+- **Fresh pasta and pasta sauces**
+- **Meatballs and Italian sausage**
+- **Take-and-bake lasagna and stuffed rigatoni**
+- **Hands-on pasta-making classes**

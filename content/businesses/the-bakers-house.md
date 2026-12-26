@@ -7,7 +7,6 @@ shortDescription: "Specialty sourdough bakery on South Main Street with naturall
 metaTitle: "The Baker’s House | Sourdough Bakery in Zionsville, IN"
 metaDescription: "The Baker’s House is a sourdough bakery in downtown Zionsville, baking naturally leavened breads with organic flour, filtered water, and sea salt."
 address: "365 S Main St, Zionsville, IN 46077"
-phone: "(463) 348-2299"
 website: "https://bakershousebread.com/"
 googleMapsUrl: "https://maps.app.goo.gl/tCi1Gf3jgRCrA4do6"
 lastVerified: "2026-12-20"

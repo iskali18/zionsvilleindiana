@@ -3,14 +3,13 @@ name: "My Sugar Pie"
 slug: my-sugar-pie
 category: dining
 area: "downtown"
-shortDescription: "Gourmet homemade pies on Pine Street, just off Main, with slices, whole pies, and nationwide shipping."
+shortDescription: "Pie bakery on East Pine Street selling whole pies and slices."
 metaTitle: "My Sugar Pie | Gourmet Homemade Pies in Zionsville, IN"
-metaDescription: "My Sugar Pie in downtown Zionsville bakes gourmet homemade pies — fruit, cream, classic, and seasonal — sold by the slice or whole, with shipping available."
+metaDescription: "My Sugar Pie in downtown Zionsville sells whole pies and slices in fruit, cream and seasonal varieties. Select pies ship nationwide."
 address: "40 E Pine St, Zionsville, IN 46077"
-phone: "(317) 733-8717"
 website: "https://www.mysugarpie.com/"
 googleMapsUrl: "https://maps.app.goo.gl/Avon4NXZkmYN9yEs6"
-lastVerified: "2026-05-31"
+lastVerified: "2026-12-25"
 galleryAlt:
 faqs:
   - q: "What kind of pies does My Sugar Pie make?"
@@ -23,7 +22,7 @@ faqs:
     a: "My Sugar Pie participates in seasonal community events. Check the events page on its website for current details."
 ---
 
-My Sugar Pie is a gourmet pie bakery in downtown Zionsville, located on East Pine Street just off Main. The shop carries whole pies and pie slices in fruit, cream, classic, and seasonal flavors that rotate throughout the year.
+My Sugar Pie on East Pine Street sells whole pies and slices in fruit, cream and seasonal varieties, along with its signature Hoosier Sugar Cream pie.
 
 ## The pies
 
@@ -32,4 +31,3 @@ My Sugar Pie offers a wide range of homemade pies, including fruit pies, cream p
 ## Ordering and shipping
 
 Pies can be ordered online for pickup, and many flavors can be shipped nationwide through the shop's online store. For shipped orders, the site provides pie care and reheating instructions to keep pies at their best on arrival.
-

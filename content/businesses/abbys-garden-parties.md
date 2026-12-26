@@ -7,7 +7,6 @@ shortDescription: "DIY terrarium bar and plant shop on East Poplar Street, where
 metaTitle: "Abby’s Garden Parties | Terrarium Bar & Plant Shop in Zionsville, IN"
 metaDescription: "Abby’s Garden Parties is a DIY terrarium bar and plant shop in downtown Zionsville, where visitors build their own terrariums to take home."
 address: "40 E Poplar St, Zionsville, IN 46077"
-phone: "(317) 670-3623"
 website: "https://www.abbysgardenparties.com/"
 googleMapsUrl: "https://maps.app.goo.gl/ou9gxBL8eDir1r9z6"
 lastVerified: "2026-12-14"

@@ -7,7 +7,6 @@ shortDescription: "Fine art gallery and frame shop on South Main Street with ori
 metaTitle: "CV Art and Frame | Art Gallery & Custom Framing in Zionsville, IN"
 metaDescription: "CV Art and Frame in downtown Zionsville specializes in fine art, custom framing, and restoration, with an adjoining Thomas Kinkade Gallery."
 address: "110 S Main St, Zionsville, IN 46077"
-phone: "(317) 873-2976"
 website: "https://cvartandframe.com/"
 googleMapsUrl: "https://maps.app.goo.gl/KU5vNdY8rYGxHQV6A"
 lastVerified: "2026-12-19"

@@ -7,7 +7,6 @@ shortDescription: "Women’s clothing boutique on South Main Street with casual 
 metaTitle: "Southern Fancy Boutique | Women’s Clothing in Zionsville, IN"
 metaDescription: "Southern Fancy Boutique sells women’s clothing and accessories in downtown Zionsville, with casual tops, dresses, denim, and outerwear."
 address: "140 S Main St, Zionsville, IN 46077"
-phone: "(765) 481-5919"
 website: "https://southernfancyboutique.com/"
 googleMapsUrl: "https://maps.app.goo.gl/y4i1TAWn3kW71eVu7"
 lastVerified: "2026-12-14"

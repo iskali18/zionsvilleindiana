@@ -3,16 +3,21 @@ name: "Midwest Jewelers and Estate Buyers"
 slug: midwest-jewelers
 category: shopping
 area: "downtown"
-shortDescription: "Custom jewelry design and professional estate buying services."
+shortDescription: "Jewelry store on South Main Street specializing in estate jewelry and custom designs."
 metaTitle: "Midwest Jewelers & Estate Buyers | Custom Jewelry in Zionsville"
-metaDescription: "Find fine and estate jewelry at Midwest Jewelers in Zionsville. Offering custom design, professional appraisals, and expert jewelry and watch repair."
+metaDescription: "Midwest Jewelers and Estate Buyers in downtown Zionsville sells new and estate jewelry and provides custom design, appraisals and repairs."
 address: "190 S Main St, Zionsville, IN 46077"
-phone: "(317) 733-0099"
 website: "https://midwestestatebuyers.com"
 googleMapsUrl: "https://maps.app.goo.gl/G7AziUxjS52cWxU2A"
-lastVerified: "2026-05-31"
+lastVerified: "2026-12-25"
 ---
 
-Midwest Jewelers and Estate Buyers is a family-owned, full-service jewelry store located on Main Street in Zionsville's historic Village. The 4,000-square-foot showroom features a unique interior with custom oak cases and a large saltwater aquarium, reflecting an "old-world" aesthetic that fits the community's character.
+Midwest Jewelers and Estate Buyers is a family-owned jewelry store on South Main Street. The shop buys and sells estate jewelry, carries new pieces and creates custom designs. Services range from appraisals to jewelry and watch repair.
 
-The store specializes in new and estate fine jewelry, with a particular focus on custom design and award-winning gem cutting. Their on-site goldsmiths use modern CAD technology to help clients create bespoke pieces. Beyond retail, the store offers professional appraisals, watch repair, and a transparent estate buying process for jewelry and family heirlooms.
+## What you’ll find
+
+- **New and estate jewelry and watches**
+- **Engagement rings and custom jewelry design**
+- **Jewelry cleaning and appraisals**
+- **Jewelry and watch repairs**
+- **Estate buying services**

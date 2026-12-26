@@ -7,7 +7,6 @@ shortDescription: "Family-owned antique shop on North Fifth Street with three bu
 metaTitle: "Brown’s Antiques & Lampshades | Antiques in Zionsville, IN"
 metaDescription: "Brown’s Antiques & Lampshades in Zionsville features antiques, vintage furnishings, home accessories, replacement lampshades, and lamp repair services."
 address: "315 N 5th St, Zionsville, IN 46077"
-phone: "(317) 873-2284"
 website: "https://www.brownsantiquesandlampshades.com/"
 googleMapsUrl: "https://maps.app.goo.gl/ke4roQUU5Jcga5kj6"
 lastVerified: "2026-12-19"

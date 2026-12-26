@@ -3,13 +3,13 @@ name: "The Scoop"
 slug: the-scoop
 category: dining
 area: "downtown"
-shortDescription: "Ice cream shop in a restored Victorian building on Main Street."
-metaTitle: "The Scoop Zionsville | Menu, Hours & Main Street Ice Cream"
-metaDescription: "Plan a visit to The Scoop in downtown Zionsville. Find hours, menu highlights, dairy-free and vegan options, patio seating, and location info on Main Street."
+shortDescription: "Ice cream shop in a restored Victorian house on South Main Street with porch and patio seating."
+metaTitle: "The Scoop | Ice Cream in Downtown Zionsville, IN"
+metaDescription: "The Scoop serves ice cream and sorbet in a restored Victorian house in downtown Zionsville, with outdoor seating on the porch and patio."
 address: "305 S Main St, Zionsville, IN 46077"
 website: "https://thescoopmainstreet.com"
 googleMapsUrl: "https://maps.app.goo.gl/yy7jJ84oCnj2QBjV7"
-lastVerified: "2026-05-31"
+lastVerified: "2026-12-25"
 faqs:
   - q: "Where is The Scoop in Zionsville?"
     a: "The Scoop is located at 305 S Main Street in downtown Zionsville, near the south end of the Village."
@@ -25,7 +25,7 @@ faqs:
     a: "Yes. The Scoop is on Main Street, close to the area where the seasonal Zionsville Farmers Market is held."
 ---
 
-The Scoop is a downtown Zionsville ice cream shop at 305 S Main Street, near the south end of the Village. It occupies a restored Victorian building on the brick section of Main Street, with a wraparound porch and outdoor patio seating. The shop was opened by Elizabeth and John Demaree, longtime Zionsville residents, and serves a rotating menu of ice cream flavors, including classic choices, kid-friendly flavors, sorbets, a vegan option, and a no-sugar-added selection.
+The Scoop serves ice cream and sorbet in a restored Victorian house near the south end of Zionsville’s brick Main Street. The selection changes with the seasons, and customers can sit outside on the wraparound porch or patio.
 
 ## Why visit The Scoop
 
@@ -66,5 +66,3 @@ Dietary needs can vary by ingredient, preparation, and cross-contact risk. If al
 ## Seating and setting
 
 The porch and patio set The Scoop apart from a typical ice cream storefront. Outdoor seating is pleasant during warm weather, and availability can depend on the season, weather, and how busy downtown is. On summer weekends, event days, and Farmers Market mornings, the area around Main Street can be busier than usual.
-
-

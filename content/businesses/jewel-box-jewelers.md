@@ -3,16 +3,21 @@ name: "Jewel Box Jewelers"
 slug: jewel-box-jewelers
 category: shopping
 area: "downtown"
-shortDescription: "Zionsville's oldest jewelry store, specializing in service and repair."
+shortDescription: "Jewelry store on South Main Street specializing in custom designs, repairs and appraisals."
 metaTitle: "Jewel Box Jewelers | Jewelry Repair & Sales in Zionsville, IN"
-metaDescription: "Zionsville's oldest jeweler, located in the Village since 1973. Specializing in jewelry and watch repair, custom designs, and estate jewelry buying."
+metaDescription: "Jewel Box Jewelers in downtown Zionsville sells jewelry, creates custom pieces and provides repairs, appraisals and engraving."
 address: "100 S Main St, Zionsville, IN 46077"
-phone: "(317) 873-5076"
 website: "https://jewelboxjewelers.net"
 googleMapsUrl: "https://maps.app.goo.gl/EdYE5N1ZrV5cL3FT6"
-lastVerified: "2026-05-31"
+lastVerified: "2026-12-25"
 ---
 
-Established in 1973, Jewel Box Jewelers is the oldest jewelry store in Zionsville. Located on the corner of Main and Oak Streets, the shop has built a long-standing reputation for professional maintenance and repair services rather than high-pressure sales. 
+Founded in 1973, Jewel Box Jewelers sells jewelry and creates custom pieces at the corner of Main and Oak streets. The shop repairs and appraises jewelry, replaces watch batteries and bands, and arranges off-site watch repairs. It also buys gold, silver, jewelry and watches.
 
-The staff provides expert jewelry and watch repair, ring resizing, and diamond resetting. In addition to a curated selection of gold and silver jewelry and engagement rings, the shop also buys gold, silver, and estate pieces. Most maintenance services, such as jewelry cleaning, are handled on a walk-in basis.
+## What you’ll find
+
+- **Engagement rings, anniversary rings and watches**
+- **Custom jewelry design and engraving**
+- **Jewelry repairs and appraisals**
+- **Watch repairs, batteries and replacement bands**
+- **A buyer for gold, silver, jewelry and watches**

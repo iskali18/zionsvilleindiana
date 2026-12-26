@@ -7,7 +7,6 @@ shortDescription: "Family-owned boutique on South Main Street with classic and c
 metaTitle: "Frances+Parke | Men’s & Women’s Clothing in Zionsville, IN"
 metaDescription: "Frances+Parke is a family-owned boutique in downtown Zionsville with classic and contemporary clothing, accessories, and gifts for men and women."
 address: "98 S Main St, Zionsville, IN 46077"
-phone: "(317) 593-5999"
 website: "https://francesparke.com/"
 googleMapsUrl: "https://maps.app.goo.gl/XQ7EkBNPjJcnu8cR7"
 lastVerified: "2026-12-14"

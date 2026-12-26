@@ -7,7 +7,6 @@ shortDescription: "Breakfast and lunch café on East Pine Street with omelettes,
 metaTitle: "Cafe Patachou on Pine | Breakfast & Lunch in Zionsville, IN"
 metaDescription: "Cafe Patachou on Pine in downtown Zionsville serves breakfast, brunch, and lunch, with omelettes, signature cinnamon toast, salads, and sandwiches."
 address: "95 E Pine St, Zionsville, IN 46077"
-phone: "(317) 344-6700"
 website: "https://www.cafepatachou.com/"
 googleMapsUrl: "https://maps.app.goo.gl/4FZJuHeY6BUDHKE88"
 lastVerified: "2026-12-20"

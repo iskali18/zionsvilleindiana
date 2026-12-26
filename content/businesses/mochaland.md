@@ -7,7 +7,6 @@ shortDescription: "Small-batch specialty roaster with Middle Eastern coffee, sig
 metaTitle: "Mochaland | Middle Eastern Coffee Shop in Zionsville, IN"
 metaDescription: "Turkish coffee, Arabic qahwah, signature lattes, and small-batch roasted beans at Mochaland on Michigan Road in Zionsville, Indiana."
 address: "10895 N Michigan Rd Ste 130, Zionsville, IN 46077"
-phone: ""
 website: "https://mochaland.com"
 googleMapsUrl: "https://maps.app.goo.gl/k9TzyHmb2cfrwp9w8"
 lastVerified: "2026-07-01"

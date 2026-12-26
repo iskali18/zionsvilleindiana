@@ -7,7 +7,6 @@ shortDescription: "Wine shop in a yellow house on South Main Street with a wide 
 metaTitle: "Grapevine Cottage | Wine Shop in Zionsville, IN"
 metaDescription: "Grapevine Cottage is a wine shop in downtown Zionsville specializing in wines with critics’ reviews, craft beer, gourmet foods, and wine accessories."
 address: "61 S Main St, Zionsville, IN 46077"
-phone: "(317) 733-1010"
 website: "https://www.grapevinecottage.com/"
 googleMapsUrl: "https://maps.app.goo.gl/Cw4RsWGa9WXU8Zva7"
 lastVerified: "2026-12-14"

@@ -13,7 +13,7 @@ ctas:
     href: /downtown
   - label: See upcoming events
     href: /events
-lastUpdated: "2026-12-24"
+lastUpdated: "2026-12-26"
 faqs:
   - q: "What does this downtown Zionsville map show?"
     a: "The map covers the brick-paved Village district along Main Street and nearby side streets. It includes numbered markers for restaurants, cafés, retail shops, and galleries, plus locations for public parking lots, public restrooms, the SullivanMunce Cultural Center, and Lions Park."
@@ -64,7 +64,7 @@ The PDF is best for printing. Use the JPEG when you want a phone copy for walkin
 ### Eat & Drink
 
 - 1 • [The Scoop](/businesses/the-scoop) — gourmet ice cream and coffee
-- 2 • Dairy Queen — soft serve, Blizzards, and quick grill items
+- 2 • [Dairy Queen](/businesses/dairy-queen) — soft serve, Blizzards, and quick grill items
 - 3 • [The Friendly Tavern](/businesses/friendly-tavern) — classic American food in a neighborhood pub
 - 4 • [Gables Bagels](/businesses/gables-bagels) — freshly baked bagels
 - 5 • [Zionsville Pizzeria](/businesses/zionsville-pizzeria) — gourmet pizza, salads, and sub sandwiches
@@ -94,7 +94,7 @@ The PDF is best for printing. Use the JPEG when you want a phone copy for walkin
 - 47 • [Green Apple Active Apparel](/businesses/green-apple-boutique) — activewear and lifestyle clothing
 - 48 • [Brick Street Bridal](/businesses/brick-street-bridal) — private bridal boutique
 - 53 • [Nikki Blaine Couture](/businesses/nikki-blaine-couture) — evening wear, prom, and bridal
-- 54 • Robert Goodman Jewelers — ethically sourced jewelry and custom design
+- 54 • [Robert Goodman Jewelers](/businesses/robert-goodman-jewelers) — ethically sourced jewelry and custom design
 
 **Gifts, Home, Books & Art**
 
@@ -104,12 +104,12 @@ The PDF is best for printing. Use the JPEG when you want a phone copy for walkin
 - 25 • [Art IN Hand Gallery](/businesses/art-in-hand-gallery) — cooperative gallery featuring local artists
 - 26 • [Fivethirty Home](/businesses/fivethirty-home) — painted furniture, home décor, and gifts
 - 31 • [Blooms by Dragonfly](/businesses/blooms-by-dragonfly) — florist with seasonal arrangements
-- 36 • The Curious Squirrel Bookshop — independent bookstore amplifying underrepresented voices
+- 36 • [Curious Squirrel Bookshop](/businesses/curious-squirrel-books) — independent bookstore amplifying underrepresented voices
 - 37 • [Thomas Kinkade Gallery](/businesses/cv-art-and-frame) — Thomas Kinkade paintings and collectibles
 - 39 • [Black Dog Books](/businesses/black-dog-books) — collectible, gently read, and local books
 - 42 • [Out of the Blue Art Studios](/businesses/out-of-the-blue-art-studio) — working studio with original contemporary art
 - 45 • [Village Home](/businesses/village-home) — home décor, furnishings, and interior design
-- 46 • Watch Us Weave — handwoven goods, fiber art, and classes
+- 46 • [Watch Us Weave](/businesses/watch-us-weave-studio) — handwoven goods, fiber art, and classes
 - 49 • [Gifted](/businesses/gifted) — curated gifts, accessories, and jewelry
 - 51 • [A King's Art Studio and Gallery](/businesses/a-kings-art-studio) — original paintings and artisan jewelry
 - 57 • [Abby's Garden Parties](/businesses/abbys-garden-parties) — DIY terrarium bar and plant shop
@@ -123,11 +123,11 @@ The PDF is best for printing. Use the JPEG when you want a phone copy for walkin
 - 32 • [My Sugar Pie](/businesses/my-sugar-pie) — homemade gourmet pies
 - 40 • [Angelo's Italian Market](/businesses/angelos-italian-market) — fresh pasta, sauces, and Italian imports
 - 43 • [Grapevine Cottage](/businesses/grapevine-cottage) — wine shop with gift baskets and cheese
-- 44 • eBoom Electric Bikes — electric bike sales, service, and gear
+- 44 • [eBoom Electric Bikes](/businesses/eboom-electric-bikes) — electric bike sales, service, and gear
 - 50 • [Moody's Butcher Shop](/businesses/moodys-butcher-shop) — full-service butcher with charcuterie and wine
-- 52 • Persnickety Stitchers — cross-stitch and needlepoint supplies
-- 55 • Village Stamp & Coin — coins, stamps, and collecting supplies
-- 56 • Not As Famous Cookie Company — gourmet cookies, cookie cakes, and trays
+- 52 • [Persnickety Stitchers](/businesses/persnickety-stitchers) — cross-stitch and needlepoint supplies
+- 55 • [Village Stamp and Coin](/businesses/village-stamp-and-coin) — coins, stamps, and collecting supplies
+- 56 • [Not As Famous Cookie Co.](/businesses/not-as-famous-cookie-co) — gourmet cookies, cookie cakes, and trays
 
 ## Keep exploring downtown Zionsville
 

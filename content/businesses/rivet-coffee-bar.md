@@ -7,7 +7,6 @@ shortDescription: "Specialty coffee bar on the Graham Rahal campus off 106th Str
 metaTitle: "RIVET Coffee Bar | Specialty Coffee in Zionsville, IN"
 metaDescription: "RIVET Coffee Bar in Zionsville serves specialty coffee roasted in Westfield, Liège waffles, sandwiches, and baked goods on the Graham Rahal campus."
 address: "10850 Creek Way, Zionsville, IN 46077"
-phone: "(463) 229-3777"
 website: "https://www.rivetcoffee.com/"
 googleMapsUrl: "https://maps.app.goo.gl/6KtbMahPmJ9xrvZA9"
 lastVerified: "2026-12-16"

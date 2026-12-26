@@ -7,7 +7,6 @@ shortDescription: "Home décor and furnishings shop on East Cedar Street, with i
 metaTitle: "Village Home | Home Décor & Interior Design in Zionsville, IN"
 metaDescription: "Village Home is a home décor and furnishings shop on Cedar Street in downtown Zionsville that also offers interior design services."
 address: "27 E Cedar St, Zionsville, IN 46077"
-phone: "(317) 973-5252"
 website: "https://www.facebook.com/VillageHomeZionsville"
 googleMapsUrl: "https://maps.app.goo.gl/fjMgxgE74gLGG8nP8"
 lastVerified: "2026-12-14"

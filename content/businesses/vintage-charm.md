@@ -7,7 +7,6 @@ shortDescription: "Boutique on South Main Street with contemporary women’s clo
 metaTitle: "Vintage Charm | Women’s Boutique in Zionsville, IN"
 metaDescription: "Vintage Charm is a women’s boutique in downtown Zionsville with contemporary clothing, jewelry, accessories, home décor, and gifts."
 address: "130 S Main St, Zionsville, IN 46077"
-phone: "(317) 344-6304"
 website: "https://www.shopvintagecharm.com/"
 googleMapsUrl: "https://maps.app.goo.gl/UvLCmVmr5uvJw5nh6"
 lastVerified: "2026-12-14"

@@ -7,7 +7,6 @@ shortDescription: "Key West-inspired restaurant on South Main Street with Caribb
 metaTitle: "Tipsy Mermaid | Key West-Inspired Restaurant in Zionsville, IN"
 metaDescription: "Tipsy Mermaid Conch House & Cocktails in downtown Zionsville serves Key West and Caribbean-style food, seafood, Cuban sandwiches, cocktails, and weekend brunch."
 address: "135 S Main St, Zionsville, IN 46077"
-phone: "(317) 973-8795"
 website: "https://tipsymermaid.com/"
 googleMapsUrl: "https://maps.app.goo.gl/AMG1iwBGbrWYj5bXA"
 lastVerified: "2026-12-22"

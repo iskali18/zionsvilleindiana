@@ -7,7 +7,6 @@ shortDescription: "Florist on South Main Street with custom floral arrangements,
 metaTitle: "Zionsville Flower Company | Florist in Zionsville, IN"
 metaDescription: "Zionsville Flower Company is a florist in downtown Zionsville with custom floral arrangements, wedding flowers, orchids, plants, gifts, and local delivery."
 address: "275 S Main St, Zionsville, IN 46077"
-phone: "(317) 873-2926"
 website: "https://zionsvilleflowerdelivery.com/"
 googleMapsUrl: "https://maps.app.goo.gl/ePh7UrVXbLA4rUAA6"
 lastVerified: "2026-12-17"

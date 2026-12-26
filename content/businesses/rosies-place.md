@@ -1,16 +1,15 @@
 ---
-name: "Rosie's Place"
+name: "Rosie’s Place"
 slug: rosies-place
 category: dining
 area: "downtown"
-shortDescription: "Breakfast, brunch & lunch café known for Gooey Butter Cookies."
-metaTitle: "Rosie's Place | Breakfast & Brunch in Zionsville, IN"
-metaDescription: "Rosie's Place serves breakfast, brunch, and lunch in downtown Zionsville, with Gooey Butter Cookies, omelets, sandwiches, salads, and brunch cocktails."
+shortDescription: "Family-owned café on South Main Street serving breakfast, brunch and lunch."
+metaTitle: "Rosie’s Place | Breakfast & Brunch in Zionsville, IN"
+metaDescription: "Rosie’s Place in downtown Zionsville serves breakfast, brunch and lunch and sells its signature Gooey Butter Cookies."
 address: "10 S Main St, Zionsville, IN 46077"
-phone: "(317) 344-6500"
 website: "https://rosiesplace.net"
 googleMapsUrl: "https://maps.app.goo.gl/CugU99JpWeq5gG168"
-lastVerified: "2026-05-24"
+lastVerified: "2026-12-25"
 galleryAlt:
   - "Corner storefront of Rosie's Place in downtown Zionsville, with the round Rosie's Place sign, dark striped awnings, and sidewalk patio seating along brick Main Street."
   - "Glass entrance door marked 10 S. Main and the round hanging Rosie's Place sign at the café in downtown Zionsville."
@@ -23,7 +22,7 @@ faqs:
     a: "Yes. The Gooey Butter Cookies, in original, chocolate, and seasonal flavors, are sold under their own label and ship nationwide from their website."
 ---
 
-Rosie's Place is a family-owned breakfast, brunch, and lunch café on Main Street in the heart of the Village, open in Zionsville since 2014. The restaurant is named for the grandmother of owner Debbi Bourgerie, who runs it with her husband, Michael. Most items — baked goods, bread, dressings, and soups — are made from scratch.
+Rosie’s Place is a family-owned café on South Main Street. The café serves omelets, eggs Benedict and pancakes for breakfast and sandwiches, salads and house-made soups for lunch. Its signature Gooey Butter Cookies are sold at the bakery counter.
 
 ## Breakfast, brunch, and lunch
 

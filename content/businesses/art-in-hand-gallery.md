@@ -7,7 +7,6 @@ shortDescription: "Artist-owned cooperative gallery on South Main Street featuri
 metaTitle: "Art IN Hand Gallery | Local Art Gallery in Zionsville, IN"
 metaDescription: "Art IN Hand Gallery is an artist-owned cooperative in downtown Zionsville featuring paintings, jewelry, pottery, glass, and handcrafted works by local artists."
 address: "211 S Main St, Zionsville, IN 46077"
-phone: "(317) 733-8426"
 website: "https://www.artinhandgallery.com/"
 googleMapsUrl: "https://maps.app.goo.gl/KEErQLoxgrsC3yvz6"
 lastVerified: "2026-12-19"

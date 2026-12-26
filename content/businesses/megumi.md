@@ -7,7 +7,6 @@ shortDescription: "Japanese restaurant on South Main Street with hibachi, sushi,
 metaTitle: "Megumi | Japanese Hibachi & Sushi in Zionsville, IN"
 metaDescription: "Megumi is a Japanese restaurant on Main Street in Zionsville serving hibachi, sushi, ramen, udon, and bubble tea, with dine-in and carryout options."
 address: "640 S Main St, Zionsville, IN 46077"
-phone: "(317) 619-7073"
 website: "https://megumizionsville.com/"
 googleMapsUrl: "https://maps.app.goo.gl/bNsPXw4Av2hATUCP9"
 lastVerified: "2026-12-16"

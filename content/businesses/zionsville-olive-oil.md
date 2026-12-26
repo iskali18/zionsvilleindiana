@@ -7,7 +7,6 @@ shortDescription: "Specialty shop on East Pine Street with extra virgin olive oi
 metaTitle: "Zionsville Olive Oil | Olive Oil & Balsamic Vinegar in Zionsville, IN"
 metaDescription: "Zionsville Olive Oil on Pine Street in downtown Zionsville sells extra virgin olive oils, infused oils, and balsamic vinegars to sample before buying."
 address: "31 E Pine St, Zionsville, IN 46077"
-phone: "(317) 973-5583"
 website: "https://www.zionsvilleoliveoil.com/"
 googleMapsUrl: "https://maps.app.goo.gl/b3uT4ttqYpyiaTe27"
 lastVerified: "2026-12-14"

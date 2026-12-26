@@ -7,7 +7,6 @@ shortDescription: "Flower shop on South Main Street specializing in custom flora
 metaTitle: "From Bud to Blooms | Florist in Zionsville, IN"
 metaDescription: "From Bud to Blooms is a florist in downtown Zionsville specializing in custom floral arrangements, wedding flowers, sympathy flowers, and event floral design."
 address: "275 S Main St, Zionsville, IN 46077"
-phone: "(317) 979-8776"
 website: "https://www.frombudtoblooms.com/"
 googleMapsUrl: "https://maps.app.goo.gl/fLjbmiL3MZvtejji7"
 lastVerified: "2026-12-17"

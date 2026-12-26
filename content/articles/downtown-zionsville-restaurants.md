@@ -9,7 +9,7 @@ draft: false
 hero_image: /images/articles/restaurants-downtown-zionsville-hero.webp
 hero_credit: "© ZionsvilleIndiana.com"
 hero_position: "center 65%"
-lastUpdated: "2026-12-22"
+lastUpdated: "2026-12-26"
 faqs:
   - q: "What are the best restaurants in downtown Zionsville?"
     a: "Downtown Zionsville has restaurants across a range of styles — French cuisine at Auberge, New American with live music at Cobblestone, an oyster bar at Noah Grant's, Italian at Convivio, and casual options like Rush on Main and The Friendly Tavern. The right choice depends on what you're in the mood for."
@@ -182,7 +182,7 @@ Downtown dessert stops include ice cream, pies, soft serve, and other classic tr
 ### Dairy Queen
 
 * **Address:** 340 S. First St
-* **Website:** [dairyqueen.com](https://www.dairyqueen.com/)
+* **Local guide:** [Dairy Queen](/businesses/dairy-queen)
 * Dairy Queen on South First Street serves soft serve, Blizzards, sundaes, ice cream cakes, burgers, chicken baskets, fries, and other quick grill items.
 
 ### My Sugar Pie

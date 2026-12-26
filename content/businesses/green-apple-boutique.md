@@ -7,7 +7,6 @@ shortDescription: "Activewear, lifestyle clothing, and accessories for men and w
 metaTitle: "Green Apple Boutique | Activewear in Zionsville, IN"
 metaDescription: "Green Apple Boutique sells activewear, lifestyle clothing, footwear, and accessories in downtown Zionsville, with apparel for men and women."
 address: "20 N Main St, Zionsville, IN 46077"
-phone: "(317) 586-8727"
 website: "https://www.thegreenappleboutique.com/"
 googleMapsUrl: "https://maps.app.goo.gl/qSBbmFMWNfLLqEKC6"
 lastVerified: "2026-12-14"

@@ -7,7 +7,6 @@ shortDescription: "Fashion designer Nikki Blaine’s boutique and studio on Nort
 metaTitle: "Nikki Blaine Couture | Evening Wear & Bridal in Zionsville, IN"
 metaDescription: "Nikki Blaine Couture is a fashion boutique and design studio in downtown Zionsville specializing in custom evening wear, prom dresses, and bridal designs."
 address: "99 N First St, Suite 100, Zionsville, IN 46077"
-phone: "(877) 464-5542"
 website: "https://nikkiblaine.com/"
 googleMapsUrl: "https://maps.app.goo.gl/CU9LsNZngJQGDs3w8"
 lastVerified: "2026-12-14"

@@ -7,7 +7,6 @@ shortDescription: "Coworking space in a former church on North Main Street with 
 metaTitle: "COhatch | Coworking Space in Zionsville, IN"
 metaDescription: "COhatch is a coworking space in a former church in downtown Zionsville, with private offices, meeting rooms, event spaces, and day passes."
 address: "75 N Main St, Zionsville, IN 46077"
-phone: "(317) 225-5805"
 website: "https://www.cohatch.com/locations/indianapolis/zionsville/"
 googleMapsUrl: "https://maps.app.goo.gl/pnRK3S54v94vnoQn8"
 lastVerified: "2026-12-19"

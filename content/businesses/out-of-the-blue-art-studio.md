@@ -7,7 +7,6 @@ shortDescription: "Working art studio and gallery on South Main Street featuring
 metaTitle: "Out of the Blue Art Studio | Art Studio & Classes in Zionsville, IN"
 metaDescription: "Out of the Blue Art Studio in downtown Zionsville features original paintings, hand-painted porcelain, mixed-media artwork, classes, and workshops."
 address: "74 S Main St, Zionsville, IN 46077"
-phone: "(317) 607-3300"
 website: "https://outofthebluezionsville.com/"
 googleMapsUrl: "https://maps.app.goo.gl/gyXFbiaj89xh3fjf8"
 lastVerified: "2026-12-19"

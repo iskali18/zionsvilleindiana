@@ -7,7 +7,6 @@ shortDescription: "Fly fishing and kayak outfitter on South Main Street with gea
 metaTitle: "Moving Water Outfitters | Fly Fishing & Kayak Shop in Zionsville, IN"
 metaDescription: "Moving Water Outfitters in Zionsville is a fly fishing and kayak outfitter with rods, reels, flies, kayaks, fly tying supplies, classes, and guide services."
 address: "675 S Main St, Suite 100, Zionsville, IN 46077"
-phone: "(317) 733-3014"
 website: "https://www.mwoutfitters.com/"
 googleMapsUrl: "https://maps.app.goo.gl/QAkZbW7V2u292N8QA"
 lastVerified: "2026-12-23"

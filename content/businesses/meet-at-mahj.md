@@ -7,7 +7,6 @@ shortDescription: "American mahjong studio and boutique on South First Street wi
 metaTitle: "Meet at Mahj | Mahjong Studio & Boutique in Zionsville, IN"
 metaDescription: "Meet at Mahj is an American mahjong studio and boutique in downtown Zionsville, with lessons, open play, leagues, private parties, and game supplies."
 address: "260 S First St, Suite 4, Zionsville, IN 46077"
-phone: "(317) 763-0239"
 website: "https://www.meetatmahj.com/"
 googleMapsUrl: "https://maps.app.goo.gl/ZZFaurAwqAdqLRHZ9"
 lastVerified: "2026-12-24"

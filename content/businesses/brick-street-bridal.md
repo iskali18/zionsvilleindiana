@@ -7,7 +7,6 @@ shortDescription: "Bridal boutique on North Main Street with wedding gowns, priv
 metaTitle: "Brick Street Bridal | Wedding Dresses in Zionsville, IN"
 metaDescription: "Brick Street Bridal is a bridal boutique on Main Street in downtown Zionsville, with wedding gowns, private appointments, and suit and tuxedo rental."
 address: "40 N Main St, Zionsville, IN 46077"
-phone: "(317) 344-0116"
 website: "https://brickstreetbridal.com/"
 googleMapsUrl: "https://maps.app.goo.gl/NsneAQvgcsuqdsXL7"
 lastVerified: "2026-12-14"

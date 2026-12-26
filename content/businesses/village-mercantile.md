@@ -7,7 +7,6 @@ shortDescription: "Shop on South Main Street with women’s clothing, accessorie
 metaTitle: "Village Mercantile | Women’s Clothing & Gifts in Zionsville, IN"
 metaDescription: "Village Mercantile sells women’s clothing, accessories, gifts, home décor, and locally made goods on Main Street in downtown Zionsville."
 address: "285 S Main St, Zionsville, IN 46077"
-phone: "(317) 973-5013"
 website: "https://www.facebook.com/villagemercantilezionsville"
 googleMapsUrl: "https://maps.app.goo.gl/DvtwgJmpm7D9KTfi9"
 lastVerified: "2026-12-14"

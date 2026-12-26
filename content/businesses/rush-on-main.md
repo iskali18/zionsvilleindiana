@@ -7,7 +7,6 @@ shortDescription: "Family-owned restaurant and bar on South Main Street speciali
 metaTitle: "Rush on Main | Chicago-Style Restaurant & Bar in Zionsville, IN"
 metaDescription: "Rush on Main is a family-owned restaurant and bar in downtown Zionsville serving Chicago-style hot dogs, Italian beef sandwiches, burgers, and cocktails."
 address: "112 S Main St, Zionsville, IN 46077"
-phone: "(317) 344-2416"
 website: "https://rushonmain.com/"
 googleMapsUrl: "https://maps.app.goo.gl/AJXqcm6419Zujrwz9"
 lastVerified: "2026-12-22"

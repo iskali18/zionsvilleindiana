@@ -7,7 +7,6 @@ shortDescription: "Full-service butcher on East Cedar Street with cut-to-order m
 metaTitle: "Moody’s Butcher Shop | Butcher in Zionsville, IN"
 metaDescription: "Moody’s Butcher Shop in downtown Zionsville sells cut-to-order meats, house-made sausages, fresh seafood, charcuterie, and specialty groceries."
 address: "20 E Cedar St, Zionsville, IN 46077"
-phone: "(317) 873-1800"
 website: "https://moodysbutchershop.com/zionsville/"
 googleMapsUrl: "https://maps.app.goo.gl/NVejmpFQspBKgCwM8"
 lastVerified: "2026-12-24"

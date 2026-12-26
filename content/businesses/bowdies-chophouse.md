@@ -7,7 +7,6 @@ shortDescription: "Upscale steakhouse on the Graham Rahal campus off 106th Stree
 metaTitle: "Bowdie’s Chophouse | Steakhouse in Zionsville, IN"
 metaDescription: "Bowdie’s Chophouse is an upscale steakhouse in Zionsville with prime steaks, seafood, weekend brunch, wine, craft cocktails, and private dining."
 address: "10814 Creek Way, Suite 2, Zionsville, IN 46077"
-phone: "(317) 680-8230"
 website: "https://bowdieschophouse.com/locations/zionsville/"
 googleMapsUrl: "https://maps.app.goo.gl/w3TPdsxNF7Yx6vzT9"
 lastVerified: "2026-12-16"

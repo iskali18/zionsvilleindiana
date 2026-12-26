@@ -7,7 +7,6 @@ shortDescription: "Florist and gift shop in downtown Zionsville with custom flor
 metaTitle: "Blooms by Dragonfly | Florist in Zionsville, IN"
 metaDescription: "Blooms by Dragonfly is a florist and gift shop in downtown Zionsville with custom floral arrangements, wedding flowers, plants, and local delivery."
 address: "176 S Main St, Zionsville, IN 46077"
-phone: "(317) 973-1788"
 website: "https://www.bloomsbydragonfly.com/"
 googleMapsUrl: "https://maps.app.goo.gl/jKgqC3kHYXCwpow19"
 lastVerified: "2026-12-17"

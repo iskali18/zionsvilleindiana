@@ -3,14 +3,13 @@ name: "Gifted"
 slug: gifted
 category: shopping
 area: "downtown"
-shortDescription: "Specialty boutique on Cedar Street with curated items sourced from Europe and the United States, plus candles, jewelry, and baskets."
+shortDescription: "Gift shop on East Cedar Street with jewelry, home accents, children’s toys and specialty foods."
 metaTitle: "Gifted | Specialty Boutique in Zionsville, IN"
-metaDescription: "Gifted is a specialty boutique just off Main Street in downtown Zionsville, with curated items sourced from Europe and the U.S., plus candles and jewelry."
+metaDescription: "Gifted in downtown Zionsville carries handbags, jewelry, candles, tableware, toys and specialty foods from Europe and the United States."
 address: "12 E Cedar St, Zionsville, IN 46077"
-phone: "(317) 875-2003"
 website: "https://www.giftedshoppe.com/"
 googleMapsUrl: "https://maps.app.goo.gl/qkdV6cLYg6sL8CY36"
-lastVerified: "2026-05-31"
+lastVerified: "2026-12-25"
 galleryAlt:
 faqs:
   - q: "What kind of gifts does Gifted sell?"
@@ -21,9 +20,9 @@ faqs:
     a: "Yes. Gifted offers complimentary gift wrapping in store, and also sells gift baskets and helps customers assemble custom baskets."
 ---
 
-Gifted is a specialty boutique on Cedar Street, just off Main Street in downtown Zionsville. Described by its owners as "European-inspired," the shop carries a curated mix of accessories, children's items, home goods, candles, jewelry, gourmet products, and baskets, with items personally sourced from across Europe and the United States.
+Gifted is a gift shop on East Cedar Street, just off Main Street. The owners select goods from Europe and the United States, from handbags and jewelry to children’s toys, candles and hand-painted tableware.
 
-## What you'll find
+## What you’ll find
 
 The boutique stocks specialty items across several categories:
 
@@ -38,4 +37,3 @@ The boutique stocks specialty items across several categories:
 ## Gift wrapping and baskets
 
 Gifted offers **complimentary gift wrapping** in store. The shop also sells gift baskets that customers can fill with selected items, and customers may bring their own baskets to fill.
-

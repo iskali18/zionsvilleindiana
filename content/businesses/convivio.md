@@ -3,19 +3,20 @@ name: "Convivio Italian Artisan Cuisine"
 slug: convivio
 category: dining
 area: "downtown"
-shortDescription: "Artisan Italian cuisine featuring fresh handmade pasta."
+shortDescription: "Italian restaurant on South Main Street specializing in fresh pasta and pizza."
 metaTitle: "Convivio | Artisan Italian Pasta & Pizza in Zionsville, Indiana"
-metaDescription: "Experience authentic Italian dining at Convivio in Zionsville, IN. Featuring fresh housemade pasta, wood-fired pizza, and a seasonally changing menu."
+metaDescription: "Convivio in downtown Zionsville serves fresh pasta and pizza. An open kitchen gives diners a view of the pasta-making process."
 address: "40 S Main St, Zionsville, IN 46077"
-phone: "(317) 733-3600"
 website: "https://convivioindy.com"
 googleMapsUrl: "https://maps.app.goo.gl/1pyjhjfnD9Ze82fb9"
-lastVerified: "2026-05-31"
+lastVerified: "2026-12-25"
 ---
 
-Convivio Italian Artisan Cuisine utilizes a farm-to-table approach for its traditional Italian menu on Main Street. The restaurant is known for its handmade fresh pasta, which is produced using specialized Italian machines visible to diners from the open kitchen. 
+Convivio Italian Artisan Cuisine serves fresh pasta and pizza on South Main Street. From the dining room, guests can watch the kitchen team make pasta on machines imported from Italy.
 
-The menu changes seasonally to incorporate fresh ingredients and includes artisan wood-fired pizzas and regionally inspired Italian specials. Outdoor patio seating is available during warmer months. Given its popularity, reservations are recommended, particularly for weekend dining.
+## What you’ll find
 
-Reservations are available through [Toast Tables](https://tables.toasttab.com/restaurants/0b67ea2a-f6cb-47de-a454-a7258bcb6780/reserve).
-
+- **Fresh pasta and pizza**
+- **Bruschetta, Italian cheeses and prosciutto**
+- **Seafood dishes, soups and salads**
+- **Italian desserts**

@@ -7,7 +7,7 @@ hubOrder: 30
 draft: false
 hero_image: /images/articles/shopping-hero.webp
 hero_position: "center 65%"
-lastUpdated: "2026-12-24"
+lastUpdated: "2026-12-26"
 faqs:
   - q: "Are downtown Zionsville shops open on Sundays?"
     a: "Some downtown shops are open on Sundays, but many independent boutiques are closed on Sundays and Mondays. Check individual business hours or Google listings before making a special trip."
@@ -138,10 +138,10 @@ Downtown gift and home shops cover flowers, furniture, lighting, décor, paper g
 - **Local guide:** [Zionsville Flower Company](/businesses/zionsville-flower-company)
 - Zionsville Flower Company creates custom floral arrangements for holidays, sympathy flowers, weddings, gifts, and special events.
 
-### Zionsville Lighting
+### Zionsville Lighting Center
 - **Address:** 66 E. Cedar St
-- **Website:** [zionsvillelightingcenter.com](https://www.zionsvillelightingcenter.com/)
-- Zionsville Lighting sells and repairs lighting, including lamps, shades, fixtures, and custom lamp work.
+- **Local guide:** [Zionsville Lighting Center](/businesses/zionsville-lighting)
+- Zionsville Lighting Center sells and repairs lighting, including lamps, shades, fixtures, and custom lamp work.
 
 ---
 
@@ -178,7 +178,7 @@ Food-and-drink shopping downtown is built around take-home treats and ingredient
 
 ### Not As Famous Cookie Co.
 - **Address:** 30 E. Poplar St
-- **Website:** [notasfamouscookie.square.site](https://notasfamouscookie.square.site/)
+- **Local guide:** [Not As Famous Cookie Co.](/businesses/not-as-famous-cookie-co)
 - Not As Famous Cookie Co. sells gourmet cookies, mini bites, cookie trays, and cookie cakes for pickup, delivery, and shipping.
 
 ### The Baker’s House
@@ -209,7 +209,7 @@ Downtown also has shops for project supplies, classes, games, hobbies, bikes, an
 
 ### eBoom Electric Bikes
 - **Address:** 47 S. Main St
-- **Website:** [eboomelectricbikes.com](https://www.eboomelectricbikes.com/)
+- **Local guide:** [eBoom Electric Bikes](/businesses/eboom-electric-bikes)
 - eBoom Electric Bikes sells e-bikes, e-trikes, cycling gear, and accessories, with bike service and repairs for electric and traditional bikes.
 
 ### Meet at Mahj Studio & Boutique
@@ -219,7 +219,7 @@ Downtown also has shops for project supplies, classes, games, hobbies, bikes, an
 
 ### Persnickety Stitchers
 - **Address:** 58A N. Main St
-- **Website:** [persnicketystitchers.com](https://www.persnicketystitchers.com/)
+- **Local guide:** [Persnickety Stitchers](/businesses/persnickety-stitchers)
 - Persnickety Stitchers carries cross-stitch and needlepoint supplies, specialty threads, canvases, patterns, and stitching accessories.
 
 ### The Village Yarn Company
@@ -229,11 +229,12 @@ Downtown also has shops for project supplies, classes, games, hobbies, bikes, an
 
 ### Village Stamp and Coin
 - **Address:** 115 N. Main St
+- **Local guide:** [Village Stamp and Coin](/businesses/village-stamp-and-coin)
 - Village Stamp and Coin serves stamp and coin collectors with dealer services, hobby supplies, and collectibles.
 
 ### Watch Us Weave Studio
 - **Address:** 45 S. Elm St
-- **Website:** [watchusfarm.com](https://www.watchusfarm.com/)
+- **Local guide:** [Watch Us Weave Studio](/businesses/watch-us-weave-studio)
 - Watch Us Weave Studio is a fiber arts studio from Watch Us Farm, supporting adults with intellectual disabilities through weaving, handmade goods, classes, and community programs.
 
 ---
@@ -261,7 +262,7 @@ Downtown Zionsville has three jewelry shops within the Main Street shopping dist
 
 ### Robert Goodman Jewelers
 - **Address:** 106 N. Main St
-- **Website:** [robertgoodmanjewelers.com](https://www.robertgoodmanjewelers.com/)
+- **Local guide:** [Robert Goodman Jewelers](/businesses/robert-goodman-jewelers)
 - Robert Goodman Jewelers specializes in custom jewelry design, jewelry restoration, jewelry repair, watch repair, appraisals, and engraving.
 
 ---
@@ -275,10 +276,10 @@ Downtown’s bookshops are small, independent places for browsing: one with rare
 - **Local guide:** [Black Dog Books](/businesses/black-dog-books)
 - Black Dog Books carries rare and collectible books, fine bindings, gently read and new books, local-author titles, and general stock across many subjects.
 
-### Curious Squirrel Books
+### Curious Squirrel Bookshop
 - **Address:** 120 S. Main St
-- **Website:** [curioussquirrelbooks.com](https://www.curioussquirrelbooks.com/)
-- Curious Squirrel Books is a mission-driven independent bookshop with a diverse selection and an emphasis on marginalized voices and underrepresented stories.
+- **Local guide:** [Curious Squirrel Bookshop](/businesses/curious-squirrel-books)
+- Curious Squirrel Bookshop is a mission-driven independent bookshop with a diverse selection and an emphasis on marginalized voices and underrepresented stories.
 
 ---
 
@@ -331,7 +332,7 @@ Downtown galleries and studios make art part of the shopping district, from co-o
 
 ## A Note for Outdoor Lovers
 
-[Moving Water Outfitters](https://www.mwoutfitters.com/) is a fly fishing and kayak outfitter located at 675 S. Main St — further south on Main Street and walkable from the Village district, though outside the main shopping stretch. They offer fly-casting and kayaking lessons and carry gear for both.
+[Moving Water Outfitters](/businesses/moving-water-outfitters) is a fly fishing and kayak outfitter located at 675 S. Main St — further south on Main Street and walkable from the Village district, though outside the main shopping stretch. They offer fly-casting and kayaking lessons and carry gear for both.
 
 ---
 
