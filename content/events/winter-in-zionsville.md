@@ -16,7 +16,7 @@ featured: true
 pinned: true
 draft: false
 tags: [family, arts, indoor, outdoor]
-lastUpdated: "2026-12-26"
+lastUpdated: "2026-12-28"
 faqs:
   - q: "When are winter events held in Zionsville?"
     a: "Winter events in Zionsville take place from late December through March. The Lincoln Lights display at Lincoln Park continues through February 14, 2027."
@@ -70,7 +70,7 @@ Zionsville Parks & Recreation hosts an evening walk along a trail lined with lum
 
 ### Noon Year’s Eve
 
-**Thursday, December 31, 2026 · 11:00 a.m.–1:00 p.m. · Zionsville Town Hall, [1100 W. Oak St.](https://maps.app.goo.gl/bWgSmaKtAMVRLCK29) · Ages 2 and older**
+**Thursday, December 31, 2026 · 11:00 a.m.–1:00 p.m. · Zionsville Town Hall, [1100 W. Oak St.](https://maps.app.goo.gl/bWgSmaKtAMVRLCK29) · Ages 2 and older · Sold Out**
 
 Children celebrate the new year with activities and a countdown to noon. Advance registration is required for both children and accompanying adults. Registration is $12 for residents and $15 for nonresidents.
 
@@ -80,9 +80,9 @@ Children celebrate the new year with activities and a countdown to noon. Advance
 
 ### Winterfest Puzzle Competition
 
-**Thursday, January 7, 2027 · 6:00–8:00 p.m. · [COhatch Zionsville](/businesses/cohatch), [75 N. Main St.](https://maps.app.goo.gl/pnRK3S54v94vnoQn8) · Ages 14 and older**
+**Thursday, January 7, 2027 · 6:00–8:00 p.m. · [COhatch Zionsville](/businesses/cohatch), [75 N. Main St.](https://maps.app.goo.gl/pnRK3S54v94vnoQn8) · Ages 14 and older · Sold Out**
 
-Teams of up to four compete to complete a 500-piece jigsaw puzzle. Registration is limited to 10 teams and costs $35 per resident team or $40 per nonresident team.
+Teams of up to four compete to complete a 500-piece jigsaw puzzle. Registration for all 10 team spots is full.
 
 [View competition details](https://www.zionsville-in.gov/742/Puzzle-Swap).
 

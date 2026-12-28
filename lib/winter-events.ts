@@ -79,6 +79,7 @@ export const EVENTS: WinterEvent[] = [
   {
     name: 'Luminary Walk at Overley-Worman Park',
     anchor: 'luminary-walk-at-overley-worman-park',
+    href: '/events/luminary-walk-overley-worman-park',
     dates: ['2026-12-29'],
     types: ['Family & Kids', 'Outdoors & Nature'],
     admission: 'free',
@@ -89,13 +90,14 @@ export const EVENTS: WinterEvent[] = [
   {
     name: 'Noon Year\u2019s Eve',
     anchor: 'noon-years-eve',
+    href: '/events/noon-years-eve',
     dates: ['2026-12-31'],
     types: ['Family & Kids'],
     admission: 'ticketed',
     time: '11:00 a.m.\u20131:00 p.m.',
     organizer: 'Zionsville Parks & Recreation',
     venue: 'Zionsville Town Hall',
-    summary: 'Children celebrate the new year with activities and a countdown to noon.',
+    summary: 'Sold out \u00b7 Children celebrate the new year with activities and a countdown to noon.',
   },
   {
     name: 'First Day Bird Hike',
@@ -118,7 +120,7 @@ export const EVENTS: WinterEvent[] = [
     time: '6:00\u20138:00 p.m.',
     venue: 'COhatch Zionsville',
     organizer: 'Zionsville Parks & Recreation',
-    summary: 'Teams of up to four race to complete a 500-piece jigsaw puzzle.',
+    summary: 'Sold out \u00b7 Teams of up to four race to complete a 500-piece jigsaw puzzle.',
   },
   {
     name: 'The Big Note: Indianapolis Symphony Orchestra',
@@ -146,6 +148,7 @@ export const EVENTS: WinterEvent[] = [
   {
     name: 'First Come, First Hung Art Exhibition',
     anchor: 'first-come-first-hung-art-exhibition',
+    href: '/events/first-come-first-hung',
     start: '2027-01-23',
     end: '2027-02-20',
     types: ['Arts & Classes'],
@@ -180,6 +183,7 @@ export const EVENTS: WinterEvent[] = [
   {
     name: 'Zionsville Puzzle Swap',
     anchor: 'zionsville-puzzle-swap',
+    href: '/events/puzzle-swap',
     dates: ['2027-01-30'],
     types: ['Community & Fundraisers'],
     admission: 'free',
@@ -203,6 +207,7 @@ export const EVENTS: WinterEvent[] = [
   {
     name: 'Fireside Nights',
     anchor: 'fireside-nights',
+    href: '/events/fireside-nights',
     dates: ['2027-02-05', '2027-02-06', '2027-02-12', '2027-02-13'],
     listLabel: 'Fri\u2013Sat, Feb. 5\u20136 and 12\u201313',
     types: ['Family & Kids', 'Outdoors & Nature'],
@@ -238,6 +243,7 @@ export const EVENTS: WinterEvent[] = [
   {
     name: 'Groundhog 7-Miler/5-Miler',
     anchor: 'groundhog-7-miler5-miler',
+    href: '/events/groundhog-7-miler',
     dates: ['2027-02-07'],
     types: ['Outdoors & Nature', 'Community & Fundraisers'],
     admission: 'free',
@@ -261,6 +267,7 @@ export const EVENTS: WinterEvent[] = [
   {
     name: 'Valentine Luminary Walk',
     anchor: 'valentine-luminary-walk',
+    href: '/events/luminary-walks-elm-street-green',
     dates: ['2027-02-14'],
     types: ['Family & Kids', 'Outdoors & Nature', 'Valentine\u2019s Day'],
     admission: 'free',
@@ -273,6 +280,7 @@ export const EVENTS: WinterEvent[] = [
   {
     name: 'SFZ Concert Series: Haewon Yang',
     anchor: 'sfz-concert-series-haewon-yang',
+    href: '/events/sfz-concert-series',
     dates: ['2027-02-21'],
     types: ['Performances'],
     admission: 'unknown',
@@ -294,6 +302,7 @@ export const EVENTS: WinterEvent[] = [
   {
     name: 'Sip, Stroll & Shop: College Spirit',
     anchor: 'sip-stroll--shop-college-spirit',
+    href: '/events/sip-stroll-and-shop',
     dates: ['2027-03-11'],
     types: ['Shopping'],
     admission: 'free',

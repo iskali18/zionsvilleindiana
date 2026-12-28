@@ -217,12 +217,13 @@ export default function WinterEventTable() {
                       </td>
                     )}
                     <td className="px-4 py-3 align-top">
-                      {/* Events with their own page link to it; events with a
-                          section on this page link there; the rest show as
-                          plain text. */}
+                      {/* Events with their own page link to it in a new tab, so
+                          the filtered table stays open; events with a section
+                          on this page jump there; the rest show as plain text. */}
                       {e.href || e.anchor ? (
                         <a
                           href={e.href ?? `#${e.anchor}`}
+                          {...(e.href ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                           className="font-medium text-brick-600 no-underline hover:underline"
                         >
                           {e.name}

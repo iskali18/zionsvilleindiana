@@ -13,8 +13,9 @@ externalUrl: "https://zionsvillein.myrec.com/info/activities/program_details.asp
 image: /images/events/noon-years-eve-zionsville-kids.webp
 imageAlt: "Three children celebrating with colorful party hats, novelty glasses, party blowers and falling confetti against a bright yellow background."
 featured: true
+soldOut: true
 tags: [holiday, family, indoor]
-lastUpdated: "2026-11-30"
+lastUpdated: "2026-12-28"
 faqs:
   - q: "When is Noon Year’s Eve in Zionsville?"
     a: "Noon Year’s Eve takes place Thursday, December 31, 2026, from 11:00 a.m. to 1:00 p.m. at Zionsville Town Hall."
@@ -29,7 +30,7 @@ faqs:
 ## Quick Facts
 
 - Families can welcome 2027 with a countdown to noon and a New Year’s toast.
-- All participants, including accompanying adults, must register in advance.
+- The 2026 celebration is sold out.
 
 </div>
 
@@ -41,12 +42,12 @@ faqs:
 | **Location** | Zionsville Town Hall · [1100 W. Oak St., Zionsville](https://maps.app.goo.gl/bWgSmaKtAMVRLCK29) |
 | **Ages** | 2 and older |
 | **Admission** | $12 for residents · $15 for nonresidents |
-| **Registration** | Required in advance · Space limited |
+| **Registration** | Sold out |
 
 ## Event Overview
 
 For families with young children, midnight can be a little too late to ring in the New Year. Noon Year’s Eve at Zionsville Town Hall offers a daytime celebration with music, dancing, family activities, and snacks, leading up to a countdown to noon and a toast to 2027.
 
-A Zionsville tradition since 2015, the annual celebration is part of Parks & Recreation’s Winterfest. Advance registration is required for every participant, including adults. Space is limited, so families are encouraged to reserve their spots early.
+A Zionsville tradition since 2015, the annual celebration is part of Parks & Recreation’s Winterfest. Advance registration is required for every participant, including adults.
 
-**[Register for Noon Year’s Eve →](https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=29892)**
+**[View the Noon Year’s Eve program listing →](https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=29892)**
