@@ -67,7 +67,7 @@ export interface Performance {
   /** Replaces the time line built from `shows` when it can't say it well,
    *  such as a run with a matinee. */
   timeLabel?: string
-  /** Where it happens, short enough for a table cell. "Location TBD" when
+  /** Where it happens, short enough for a table cell. Omit when
    *  no source gives it. */
   venue?: string
   /** Who runs it, when that isn't the school. */
@@ -137,7 +137,6 @@ export const PERFORMANCES: Performance[] = [
       { date: '2027-03-12' },
       { date: '2027-03-13' },
     ],
-    venue: 'Location TBD',
     admission: 'unknown',
     summary:
       'In Shakespeare\u2019s London, brothers Nick and Nigel Bottom are struggling to write a hit play.',
@@ -198,11 +197,14 @@ export const PERFORMANCES: Performance[] = [
     name: 'Disney\u2019s Aladdin JR.',
     school: 'pleasant-view',
     shows: [
-      { date: '2027-03-18' },
-      { date: '2027-03-19' },
-      { date: '2027-03-20' },
+      { date: '2027-03-18', time: '5:30 p.m.' },
+      { date: '2027-03-18', time: '7:30 p.m.' },
+      { date: '2027-03-19', time: '5:30 p.m.' },
+      { date: '2027-03-19', time: '7:30 p.m.' },
+      { date: '2027-03-20', time: '5:30 p.m.' },
+      { date: '2027-03-20', time: '7:30 p.m.' },
     ],
-    venue: 'Location TBD',
+    timeLabel: '5:30 and 7:30 p.m.',
     admission: 'unknown',
     summary:
       'Pleasant View students take audiences to Agrabah, where Aladdin discovers a magic lamp.',
@@ -215,7 +217,6 @@ export const PERFORMANCES: Performance[] = [
       { date: '2027-03-19' },
       { date: '2027-03-20' },
     ],
-    venue: 'Location TBD',
     admission: 'unknown',
     summary:
       'When Marty the zebra sets out to explore life beyond New York\u2019s Central Park Zoo, three friends go looking for him.',
@@ -228,7 +229,6 @@ export const PERFORMANCES: Performance[] = [
       { date: '2027-03-19' },
       { date: '2027-03-20' },
     ],
-    venue: 'Location TBD',
     admission: 'unknown',
     summary:
       'In Trailside\u2019s production, a young clownfish named Nemo lands in a dentist\u2019s aquarium in Sydney.',
@@ -252,7 +252,6 @@ export const PERFORMANCES: Performance[] = [
     shows: [
       { date: '2027-03-23' },
     ],
-    venue: 'Location TBD',
     admission: 'unknown',
     summary:
       'Elementary string players join Zionsville West\u2019s fifth grade orchestra in concert.',
@@ -303,7 +302,6 @@ export const PERFORMANCES: Performance[] = [
     shows: [
       { date: '2027-05-07', time: '7:00\u20139:00 p.m.' },
     ],
-    venue: 'Location TBD',
     admission: 'unknown',
     summary:
       'The high school\u2019s jazz ensembles take the stage for *Jazz, Jive, and Java*, the band program\u2019s spring jazz showcase.',
@@ -377,7 +375,6 @@ export const PERFORMANCES: Performance[] = [
     shows: [
       { date: '2027-05-17' },
     ],
-    venue: 'Location TBD',
     admission: 'unknown',
     summary:
       'May-Fest features all four Zionsville West orchestras, from fifth grade through eighth grade.',
