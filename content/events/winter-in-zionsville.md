@@ -164,7 +164,7 @@ The STAR Bank Performing Arts Center hosts student concerts and theater producti
 
 | Performance | Date | Time |
 | :--- | :--- | :--- |
-| Mr Zionsville | Thu, Jan. 21 | 6:30 p.m. |
+| Mr. Zionsville | Thu, Jan. 21 | 6:30 p.m. |
 | One Acts | Thu, Jan. 28 | 7:00 p.m. |
 | Winter Choral Concert | Tue, March 16 | 7:00 p.m. |
 | Winter Band Concert | Mon, March 22 | 7:00 p.m. |

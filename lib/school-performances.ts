@@ -53,7 +53,7 @@ export type Admission = 'free' | 'ticketed' | 'unknown'
 export interface Show {
   /** YYYY-MM-DD */
   date: string
-  /** Clock time. Omit when unpublished — the table shows TBA. */
+  /** Clock time. Omit when unpublished — the table shows "Time TBD". */
   time?: string
 }
 
@@ -67,13 +67,15 @@ export interface Performance {
   /** Replaces the time line built from `shows` when it can't say it well,
    *  such as a run with a matinee. */
   timeLabel?: string
-  /** Where it happens, short enough for a table cell. Omit when unconfirmed. */
+  /** Where it happens, short enough for a table cell. "Location TBD" when
+   *  no source gives it. */
   venue?: string
   /** Who runs it, when that isn't the school. */
   organizer?: string
   /** One short line on what it is. Omit until the copy is supplied. */
   summary?: string
-  /** The performance's own page on this site, when it has one. */
+  /** Where the name links: the performance's own page on this site, or its
+   *  section on the school performances page ("#anchor"). */
   href?: string
 }
 
@@ -81,66 +83,192 @@ const PAC = 'STAR Bank Performing Arts Center'
 
 export const PERFORMANCES: Performance[] = [
   {
-    name: 'Mr Zionsville',
+    name: 'Mr. Zionsville',
     school: 'zchs',
-    shows: [{ date: '2027-01-21', time: '6:30 p.m.' }],
-    admission: 'unknown',
+    shows: [
+      { date: '2027-01-21', time: '6:30 p.m.' },
+    ],
+    admission: 'ticketed',
     venue: PAC,
     summary:
-      'Zionsville Community High School students take the stage for the annual Mr Zionsville competition.',
+      'Seniors compete for the title of Mr. Zionsville in a talent show modeled on a pageant.',
+    href: '#mr-zionsville',
   },
   {
     name: 'One Acts',
     school: 'zchs',
-    shows: [{ date: '2027-01-28', time: '7:00 p.m.' }],
+    shows: [
+      { date: '2027-01-28', time: '7:00 p.m.' },
+    ],
     admission: 'unknown',
     venue: PAC,
-    summary: 'High school theater students present an evening of short plays.',
+    summary:
+      'High school theater students present an evening of one-act plays.',
+    href: '#one-acts',
   },
   {
     name: 'Zionsville Winter Guard Invitational',
     school: 'zchs',
-    shows: [{ date: '2027-02-06', time: '9:00 a.m.\u201310:00 p.m.' }],
+    shows: [
+      { date: '2027-02-06', time: '9:00 a.m.\u201310:00 p.m.' },
+    ],
     admission: 'ticketed',
     venue: 'Zionsville Community High School',
-    organizer: 'Zionsville Band Boosters',
-    summary: 'Winter guard teams compete in choreographed routines set to music.',
-    href: '/events/zionsville-winter-guard-invitational',
+    summary:
+      'Winter guard teams compete in an Indiana High School Color Guard Association contest.',
+    href: '#zionsville-winter-guard-invitational',
   },
   {
     name: 'ZSI @ Home',
     school: 'zchs',
-    shows: [{ date: '2027-02-06' }],
+    shows: [
+      { date: '2027-02-06' },
+    ],
     admission: 'unknown',
     venue: PAC,
-    organizer: 'Zionsville Show Choirs',
-    summary: 'Zionsville Community High School\u2019s show choirs perform for their hometown audience.',
-    href: '/events/zsi-at-home',
+    summary:
+      'February 6 is a home date on the Zionsville Show Choirs competition calendar.',
+    href: '#zionsville-show-choirs--zsi--home',
+  },
+  {
+    name: 'Something Rotten! JR.',
+    school: 'zms',
+    shows: [
+      { date: '2027-03-12' },
+      { date: '2027-03-13' },
+    ],
+    venue: 'Location TBD',
+    admission: 'unknown',
+    summary:
+      'In Shakespeare\u2019s London, brothers Nick and Nigel Bottom are struggling to write a hit play.',
+    href: '#zionsville-middle-school--something-rotten-jr',
+  },
+  {
+    name: 'Beetlejuice JR.',
+    school: 'zwms',
+    shows: [
+      { date: '2027-03-12', time: '7:00 p.m.' },
+      { date: '2027-03-13', time: '2:00 p.m.' },
+      { date: '2027-03-13', time: '7:00 p.m.' },
+    ],
+    timeLabel: 'Friday 7:00 p.m. \u00b7 Saturday 2:00 and 7:00 p.m.',
+    admission: 'unknown',
+    venue: 'Zionsville West Middle School',
+    summary:
+      'Lydia Deetz discovers that two ghosts still live in her family\u2019s new home.',
+    href: '#zionsville-west-middle-school--beetlejuice-jr',
+  },
+  {
+    name: 'Fifth and Seventh Grade Choir Adjudication Concert',
+    school: 'zwms',
+    shows: [
+      { date: '2027-03-16', time: '6:30 p.m.' },
+    ],
+    admission: 'unknown',
+    venue: 'Zionsville West Middle School',
+    summary:
+      'Zionsville West\u2019s fifth and seventh grade choirs sing for judges who evaluate each group\u2019s performance and give the singers feedback.',
+    href: '#fifth-and-seventh-grade-choir-adjudication-concert',
+  },
+  {
+    name: 'Sixth and Eighth Grade Choir Adjudication Concert',
+    school: 'zwms',
+    shows: [
+      { date: '2027-03-16', time: '7:35 p.m.' },
+    ],
+    admission: 'unknown',
+    venue: 'Zionsville West Middle School',
+    summary:
+      'The sixth and eighth grade choirs at Zionsville West perform their concert selections for judges.',
+    href: '#sixth-and-eighth-grade-choir-adjudication-concert',
   },
   {
     name: 'Winter Choral Concert',
     school: 'zchs',
-    shows: [{ date: '2027-03-16', time: '7:00 p.m.' }],
+    shows: [
+      { date: '2027-03-16', time: '7:00 p.m.' },
+    ],
     admission: 'unknown',
     venue: PAC,
-    summary: 'An evening of vocal music featuring students from the high school\u2019s choral program.',
+    summary:
+      'High school choirs perform their winter concert selections.',
+    href: '#winter-choral-concert',
+  },
+  {
+    name: 'Disney\u2019s Aladdin JR.',
+    school: 'pleasant-view',
+    shows: [
+      { date: '2027-03-18' },
+      { date: '2027-03-19' },
+      { date: '2027-03-20' },
+    ],
+    venue: 'Location TBD',
+    admission: 'unknown',
+    summary:
+      'Pleasant View students take audiences to Agrabah, where Aladdin discovers a magic lamp.',
+    href: '#pleasant-view-elementary--disneys-aladdin-jr',
+  },
+  {
+    name: 'Madagascar \u2013 A Musical Adventure KIDS',
+    school: 'eagle',
+    shows: [
+      { date: '2027-03-19' },
+      { date: '2027-03-20' },
+    ],
+    venue: 'Location TBD',
+    admission: 'unknown',
+    summary:
+      'When Marty the zebra sets out to explore life beyond New York\u2019s Central Park Zoo, three friends go looking for him.',
+    href: '#eagle-elementary--madagascar--a-musical-adventure-kids',
+  },
+  {
+    name: 'Disney\u2019s Finding Nemo KIDS',
+    school: 'trailside',
+    shows: [
+      { date: '2027-03-19' },
+      { date: '2027-03-20' },
+    ],
+    venue: 'Location TBD',
+    admission: 'unknown',
+    summary:
+      'In Trailside\u2019s production, a young clownfish named Nemo lands in a dentist\u2019s aquarium in Sydney.',
+    href: '#trailside-elementary--disneys-finding-nemo-kids',
   },
   {
     name: 'Winter Band Concert',
     school: 'zchs',
-    shows: [{ date: '2027-03-22', time: '7:00 p.m.' }],
+    shows: [
+      { date: '2027-03-22', time: '7:00 p.m.' },
+    ],
     admission: 'unknown',
     venue: PAC,
-    summary: 'The Freshman Band, Symphonic Band, and Wind Ensemble perform in the annual March concert.',
+    summary:
+      'The Freshman Band, Symphonic Band, and Wind Ensemble share the stage for the winter band concert.',
+    href: '#winter-band-concert',
+  },
+  {
+    name: 'Fifth Grade and Elementary Orchestra Concert',
+    school: 'zwms',
+    shows: [
+      { date: '2027-03-23' },
+    ],
+    venue: 'Location TBD',
+    admission: 'unknown',
+    summary:
+      'Elementary string players join Zionsville West\u2019s fifth grade orchestra in concert.',
+    href: '#fifth-grade-and-elementary-orchestra-concert',
   },
   {
     name: 'Winter Orchestra Concert',
     school: 'zchs',
-    shows: [{ date: '2027-03-24', time: '7:00 p.m.' }],
-    admission: 'unknown',
+    shows: [
+      { date: '2027-03-24', time: '7:00 p.m.' },
+    ],
+    admission: 'ticketed',
     venue: PAC,
     summary:
-      'All four ZCHS orchestras preview their competition music ahead of the Indiana State School Music Association (ISSMA) contests in April.',
+      'High school orchestra students preview music for the Indiana State School Music Association\u2019s large group contest.',
+    href: '#winter-orchestra-concert',
   },
   {
     name: 'Spring Play',
@@ -149,22 +277,85 @@ export const PERFORMANCES: Performance[] = [
       { date: '2027-04-15', time: '7:00 p.m.' },
       { date: '2027-04-16', time: '7:00 p.m.' },
       { date: '2027-04-17', time: '2:00 p.m.' },
-      { date: '2027-04-17', time: '7:00 p.m.' },
     ],
-    timeLabel: '7:00 p.m. \u00b7 Saturday matinee at 2:00 p.m.',
+    timeLabel: 'Thursday and Friday 7:00 p.m. \u00b7 Saturday 2:00 p.m.',
     admission: 'unknown',
+    venue: PAC,
+    summary:
+      'Student actors take the stage for two evening performances of the spring play and a Saturday matinee.',
+    href: '#spring-play',
   },
   {
     name: 'Spring Choir Concert',
     school: 'zchs',
-    shows: [{ date: '2027-05-04', time: '7:00 p.m.' }],
+    shows: [
+      { date: '2027-05-04', time: '7:00 p.m.' },
+    ],
     admission: 'unknown',
+    venue: PAC,
+    summary:
+      'High school singers present their spring choral program.',
+    href: '#spring-choir-concert',
   },
   {
     name: 'Jazz, Jive, and Java',
     school: 'zchs',
-    shows: [{ date: '2027-05-07', time: '7:00 p.m.' }],
+    shows: [
+      { date: '2027-05-07', time: '7:00\u20139:00 p.m.' },
+    ],
+    venue: 'Location TBD',
     admission: 'unknown',
+    summary:
+      'The high school\u2019s jazz ensembles take the stage for *Jazz, Jive, and Java*, the band program\u2019s spring jazz showcase.',
+    href: '#jazz-jive-and-java',
+  },
+  {
+    name: 'Fifth Grade Band Spring Concert',
+    school: 'zwms',
+    shows: [
+      { date: '2027-05-11', time: '6:00 p.m.' },
+    ],
+    admission: 'unknown',
+    venue: 'Zionsville West Middle School, West Hall',
+    summary:
+      'Fifth graders at Zionsville West perform music from their first year in the middle school band.',
+    href: '#fifth-grade-band-spring-concert',
+  },
+  {
+    name: 'Sixth Grade Band Spring Concert',
+    school: 'zwms',
+    shows: [
+      { date: '2027-05-11', time: '7:00 p.m.' },
+    ],
+    admission: 'unknown',
+    venue: 'Zionsville West Middle School, West Hall',
+    summary:
+      'Sixth grade musicians from Zionsville West present their spring band program in West Hall.',
+    href: '#sixth-grade-band-spring-concert',
+  },
+  {
+    name: 'Seventh Grade Band Spring Concert',
+    school: 'zwms',
+    shows: [
+      { date: '2027-05-12', time: '6:00 p.m.' },
+    ],
+    admission: 'unknown',
+    venue: 'Zionsville West Middle School, West Hall',
+    summary:
+      'The Zionsville West seventh grade band performs its spring program in West Hall.',
+    href: '#seventh-grade-band-spring-concert',
+  },
+  {
+    name: 'Eighth Grade Band and Jazz Band Spring Concert',
+    school: 'zwms',
+    shows: [
+      { date: '2027-05-12', time: '7:00 p.m.' },
+    ],
+    admission: 'unknown',
+    venue: 'Zionsville West Middle School, West Hall',
+    summary:
+      'The eighth grade band and the school\u2019s jazz band share the stage at Zionsville West.',
+    href: '#eighth-grade-band-and-jazz-band-spring-concert',
   },
   {
     name: 'Show Choir Finale',
@@ -175,18 +366,82 @@ export const PERFORMANCES: Performance[] = [
       { date: '2027-05-15', time: '7:00 p.m.' },
     ],
     admission: 'unknown',
+    venue: PAC,
+    summary:
+      'The Choralaires and Royalaires close the Zionsville show choir season with three evening performances of *Finale*.',
+    href: '#show-choir-finale',
   },
   {
-    name: 'Spring Senior Recognition Band Concert',
-    school: 'zchs',
-    shows: [{ date: '2027-05-17', time: '7:00 p.m.' }],
+    name: 'May-Fest Orchestra Concert',
+    school: 'zwms',
+    shows: [
+      { date: '2027-05-17' },
+    ],
+    venue: 'Location TBD',
     admission: 'unknown',
+    summary:
+      'May-Fest features all four Zionsville West orchestras, from fifth grade through eighth grade.',
+    href: '#may-fest-orchestra-concert',
   },
   {
-    name: 'Orchestra Spring Concert & Senior Recognition',
+    name: 'Spring Band Concert & Senior Recognition',
     school: 'zchs',
-    shows: [{ date: '2027-05-18', time: '7:00 p.m.' }],
+    shows: [
+      { date: '2027-05-17', time: '7:00 p.m.' },
+    ],
     admission: 'unknown',
+    venue: PAC,
+    summary:
+      'The spring band concert honors graduating seniors.',
+    href: '#spring-band-concert--senior-recognition',
+  },
+  {
+    name: 'Seventh and Eighth Grade Spring Choir Concert',
+    school: 'zwms',
+    shows: [
+      { date: '2027-05-18', time: '7:00 p.m.' },
+    ],
+    admission: 'unknown',
+    venue: 'Zionsville West Middle School',
+    summary:
+      'The Swing Choir joins Zionsville West\u2019s seventh and eighth grade choirs for their spring concert.',
+    href: '#seventh-and-eighth-grade-spring-choir-concert',
+  },
+  {
+    name: 'Spring Orchestra Concert & Senior Recognition',
+    school: 'zchs',
+    shows: [
+      { date: '2027-05-18', time: '7:00 p.m.' },
+    ],
+    admission: 'ticketed',
+    venue: PAC,
+    summary:
+      'Students from all four high school orchestras \u2014 Concert, Sinfonia, Philharmonic, and Chamber \u2014 perform in the spring concert.',
+    href: '#spring-orchestra-concert--senior-recognition',
+  },
+  {
+    name: 'Fifth Grade Spring Choir Concert',
+    school: 'zwms',
+    shows: [
+      { date: '2027-05-19', time: '6:45 p.m.' },
+    ],
+    admission: 'unknown',
+    venue: 'Zionsville West Middle School',
+    summary:
+      'Zionsville West\u2019s fifth grade singers present their spring choir program.',
+    href: '#fifth-grade-spring-choir-concert',
+  },
+  {
+    name: 'Sixth Grade Spring Choir Concert',
+    school: 'zwms',
+    shows: [
+      { date: '2027-05-19', time: '7:45 p.m.' },
+    ],
+    admission: 'unknown',
+    venue: 'Zionsville West Middle School',
+    summary:
+      'The sixth grade choir presents its spring concert at Zionsville West.',
+    href: '#sixth-grade-spring-choir-concert',
   },
 ]
 
@@ -248,11 +503,11 @@ export function formatDates(dates: string[]): string {
 }
 
 /** The time line under the name: the timeLabel when set; otherwise the time
- *  when every upcoming show shares it; TBA when no time is published. */
+ *  when every upcoming show shares it; "Time TBD" when no time is published. */
 export function formatTimes(p: Performance): string {
   if (p.timeLabel) return p.timeLabel
   const dates = new Set(upcomingDates(p))
-  const times = [...new Set(p.shows.filter((s) => dates.has(s.date)).map((s) => s.time ?? 'TBA'))]
+  const times = [...new Set(p.shows.filter((s) => dates.has(s.date)).map((s) => s.time ?? 'Time TBD'))]
   return times.length === 1 ? times[0] : times.join(' \u00b7 ')
 }
 

@@ -56,20 +56,48 @@ function buildRows(list: Performance[]): Row[] {
 
 /** Zionsville school concerts and performances. Layout and styling follow
  *  WinterEventTable (Date · Event · Description, with the time and location
- *  under the event name). One school filter, as on the school calendar but
- *  with one school at a time: All Schools, then each school that has an
- *  upcoming performance, in SCHOOLS order. Past performances drop off by the
- *  visitor's date (see lib/school-performances.ts). */
-export default function SchoolPerformancesTable() {
-  const [school, setSchool] = useState<SchoolKey | 'all'>('all')
+ *  under the event name). The school filter works like the school calendar's:
+ *  every school starts selected; each school button turns that school on or
+ *  off; "All schools" selects every school, or clears them all when every
+ *  school is already selected. Only schools with an upcoming performance get
+ *  a button, in SCHOOLS order. Past performances drop off by the visitor's
+ *  date (see lib/school-performances.ts). */
+/** Shows a summary with *asterisk* italics (show titles) rendered as <em>,
+ *  so descriptions can use the same markup as the page text. */
+function Summary({ text }: { text?: string }) {
+  if (!text) return null
+  return (
+    <>
+      {text.split(/(\*[^*]+\*)/).map((part, i) =>
+        part.startsWith('*') && part.endsWith('*') && part.length > 2 ? (
+          <em key={i}>{part.slice(1, -1)}</em>
+        ) : (
+          part
+        ),
+      )}
+    </>
+  )
+}
 
+export default function SchoolPerformancesTable() {
   const schools = schoolsWithPerformances()
-  // A school whose last performance has passed falls back to All Schools.
-  const active = school !== 'all' && schools.includes(school) ? school : 'all'
+  // Schools the visitor has turned off. Tracking the "off" set means every
+  // school starts on, including any added later.
+  const [off, setOff] = useState<Set<SchoolKey>>(new Set())
+
+  const isAllActive = schools.every((k) => !off.has(k))
+  const toggleSchool = (k: SchoolKey) =>
+    setOff((prev) => {
+      const next = new Set(prev)
+      if (next.has(k)) next.delete(k)
+      else next.add(k)
+      return next
+    })
+  const toggleAll = () => setOff(isAllActive ? new Set(schools) : new Set())
 
   const rows = useMemo(
-    () => buildRows(upcomingPerformances().filter((p) => active === 'all' || p.school === active)),
-    [active],
+    () => buildRows(upcomingPerformances().filter((p) => !off.has(p.school))),
+    [off],
   )
 
   if (schools.length === 0) return null
@@ -77,17 +105,24 @@ export default function SchoolPerformancesTable() {
   return (
     <div className="not-prose mt-6 mb-10">
       <div className="flex flex-wrap gap-2">
-        <Toggle label="All Schools" active={active === 'all'} onClick={() => setSchool('all')} />
+        <Toggle label="All schools" active={isAllActive} onClick={toggleAll} />
         {schools.map((k) => (
           <Toggle
             key={k}
             label={SCHOOLS[k].short}
-            active={active === k}
-            onClick={() => setSchool(k)}
+            active={!off.has(k)}
+            onClick={() => toggleSchool(k)}
           />
         ))}
       </div>
 
+      {rows.length === 0 && (
+        <p className="mt-6 text-sm text-stone-600">
+          No performances match the selected schools. Click &ldquo;All schools&rdquo; to show them all.
+        </p>
+      )}
+
+      {rows.length > 0 && (
       <div className="mt-6 overflow-hidden rounded-lg border border-stone-200">
         <table className="w-full border-collapse text-sm">
           {/* Read by screen readers and search engines, hidden on screen. */}
@@ -142,12 +177,12 @@ export default function SchoolPerformancesTable() {
                       {/* The third column is hidden on mobile, so its contents
                           fold in here instead. */}
                       {p.summary && (
-                        <p className="m-0 text-xs text-stone-500 sm:hidden">{p.summary}</p>
+                        <p className="m-0 text-xs text-stone-500 sm:hidden"><Summary text={p.summary} /></p>
                       )}
                       {detail && <p className="m-0 text-xs text-stone-400 sm:hidden">{detail}</p>}
                     </td>
                     <td className="hidden px-4 py-3 align-top text-sm text-stone-600 sm:table-cell">
-                      {p.summary}
+                      <Summary text={p.summary} />
                       {detail && (
                         <span className="mt-0.5 block text-xs text-stone-400">{detail}</span>
                       )}
@@ -159,6 +194,7 @@ export default function SchoolPerformancesTable() {
           </tbody>
         </table>
       </div>
+      )}
     </div>
   )
 }

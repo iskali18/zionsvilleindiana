@@ -134,7 +134,7 @@ export const EVENTS: WinterEvent[] = [
       'Orchestra musicians present a musical story about a young boy searching for a note he heard at a concert.',
   },
   {
-    name: 'Mr Zionsville',
+    name: 'Mr. Zionsville',
     href: 'https://zionsvillepac.ludus.com/',
     anchor: 'zionsville-community-high-school-performances',
     dates: ['2027-01-21'],
@@ -143,7 +143,7 @@ export const EVENTS: WinterEvent[] = [
     time: '6:30 p.m.',
     venue: 'STAR Bank Performing Arts Center',
     summary:
-      'Zionsville Community High School students take the stage for the annual Mr Zionsville competition.',
+      'Zionsville Community High School students take the stage for the annual Mr. Zionsville competition.',
   },
   {
     name: 'First Come, First Hung Art Exhibition',
