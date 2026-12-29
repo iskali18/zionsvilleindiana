@@ -11,7 +11,7 @@ print_hide_body: true
 ctas:
   - label: Visit the official ZCS calendar
     href: https://www.zcs.k12.in.us/about-zcs/calendars
-lastUpdated: "2026-11-20"
+lastUpdated: "2026-12-28"
 faqs:
   - q: "When does Zionsville school start in 2026?"
     a: "The first student day for Zionsville Community Schools (ZCS) is Tuesday, August 4, 2026."
@@ -37,7 +37,10 @@ faqs:
 
 Zionsville Community Schools (ZCS) includes six elementary schools — Boone Meadow, Eagle, Pleasant View, Stonegate, Trailside, and Union — plus Zionsville Middle School (ZMS), Zionsville West Middle School (ZWMS), and Zionsville Community High School (ZCHS). Use this calendar to find back-to-school events, breaks, no-school days, and graduation. Choose one school or combine schools to see dates that apply to your family, then print a personalized calendar.
 
-For the next school year, see the [Zionsville School Calendar 2027–2028](/articles/zcs-school-calendar-2027-2028).
+<div className="my-6 max-w-2xl py-3 px-5 bg-white border-l-4 border-brick-600 rounded-r-lg">
+<p className="!my-0"><strong>Next school year:</strong> <a href="/articles/zcs-school-calendar-2027-2028" className="no-underline hover:underline">Zionsville School Calendar 2027–2028 →</a></p>
+<p className="!my-0"><strong>Concerts &amp; theater:</strong> <a href="/events/zionsville-school-performances" className="no-underline hover:underline">Zionsville School Concerts &amp; Performances →</a></p>
+</div>
 
 <div className="my-6 max-w-2xl py-4 px-5 bg-village-50 rounded-lg">
 <p className="!my-0 !mb-3 text-lg font-semibold text-stone-800">Printable Schedule Tools</p>

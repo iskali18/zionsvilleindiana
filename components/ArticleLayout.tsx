@@ -266,6 +266,9 @@ export default function ArticleLayout({ meta, contentHtml, pathPrefix = '', chil
                 <Link
                   key={cta.href}
                   href={cta.href}
+                  {...(/^https?:\/\//.test(cta.href)
+                    ? { target: '_blank', rel: 'noopener noreferrer' }
+                    : {})}
                   className="text-sm text-brick-600 hover:text-brick-700 font-medium"
                 >
                   {cta.label} →

@@ -208,7 +208,7 @@ export const SEASON_LABELS: Record<Season, Record<StripKind, string>> = {
   winter: {
     listing: 'Planning the season?',
     event: 'Explore winter in Zionsville',
-    schoolBreak: 'Making plans for winter break?',
+    schoolBreak: 'Looking for things to do this winter?',
   },
   spring: {
     listing: 'Planning the season?',
