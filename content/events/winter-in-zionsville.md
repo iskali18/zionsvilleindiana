@@ -1,5 +1,5 @@
 ---
-title: "Winter in Zionsville"
+title: "Winter Events in Zionsville"
 description: "Winter events in Zionsville from late December through March, with Winterfest, Valentine’s events, downtown shopping, concerts, and art exhibitions."
 metaTitle: "Winter in Zionsville 2026–2027: Winter Events"
 metaDescription: "Find winter events in Zionsville, from igloo rentals and luminary walks to Valentine’s events, downtown shopping, concerts, and art exhibitions."
@@ -8,15 +8,15 @@ schemaType: WebPage
 startDate: "2026-12-29"
 endDate: "2027-03-24"
 location: "Zionsville, Indiana"
-image: /images/events/winter-in-zionsville-sledding-hill.webp
-imageAlt: "Families sledding on a hill covered in snow on a sunny winter day."
+image: /images/events/winter-events-in-zionsville-hero.webp
+imageAlt: "Brick-paved street in downtown Zionsville at dusk, with illuminated storefronts, historic brick buildings, and bare winter trees."
 photoCredit: "© ZionsvilleIndiana.com"
-hero_position: "center 45%"
+hero_position: "center 65%"
 featured: true
 pinned: true
 draft: false
 tags: [family, arts, indoor, outdoor]
-lastUpdated: "2026-12-28"
+lastUpdated: "2026-12-29"
 faqs:
   - q: "When are winter events held in Zionsville?"
     a: "Winter events in Zionsville take place from late December through March. The Lincoln Lights display at Lincoln Park continues through February 14, 2027."

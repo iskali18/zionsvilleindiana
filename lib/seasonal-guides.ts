@@ -128,8 +128,8 @@ export const SEASONAL_GUIDES: SeasonalGuide[] = [
   },
   {
     href: '/events/winter-in-zionsville',
-    navLabel: 'Winter in Zionsville',
-    title: 'Winter in Zionsville',
+    navLabel: 'Winter Events in Zionsville',
+    title: 'Winter Events in Zionsville',
     season: 'winter',
     pinned: true,
     blurb: 'Winterfest, Valentine\u2019s events, concerts, and more from late December through March.',

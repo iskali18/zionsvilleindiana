@@ -476,16 +476,16 @@ export default function HomePage() {
                   className="group relative aspect-[16/9] rounded-lg overflow-hidden bg-stone-200 block"
                 >
                   <Image
-                    src="/images/events/winter-in-zionsville-sledding-hill.webp"
-                    alt="People carry sleds and snow tubes up a wide, snow-covered sledding hill under a bright blue sky in Zionsville, Indiana."
+                    src="/images/events/winter-events-in-zionsville-hero.webp"
+                    alt="Brick-paved street in downtown Zionsville at dusk, with illuminated storefronts, historic brick buildings, and bare winter trees."
                     fill
                     sizes="(min-width: 1024px) 536px, 100vw"
-                    className="object-cover object-[center_45%] group-hover:scale-105 transition-transform duration-300"
+                    className="object-cover object-[center_65%] group-hover:scale-105 transition-transform duration-300"
                     quality={65}
                   />
                 </Link>
                 <figcaption className="text-xs text-stone-500 italic mt-2">
-                  People sled down a snow-covered hill at Mulberry Fields Park on a clear winter afternoon.{' '}
+                  Downtown Zionsville at dusk in winter.{' '}
                   <span className="not-italic">© ZionsvilleIndiana.com</span>
                 </figcaption>
               </figure>
@@ -495,7 +495,7 @@ export default function HomePage() {
                   className="group inline-block"
                 >
                   <h2 className="font-display text-3xl text-stone-900 group-hover:text-brick-600 transition-colors leading-tight mb-4">
-                    Winter in Zionsville
+                    Winter Events in Zionsville
                   </h2>
                 </Link>
                 <p className="text-stone-700 leading-relaxed mb-6">
