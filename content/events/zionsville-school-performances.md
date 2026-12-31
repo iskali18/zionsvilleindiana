@@ -11,6 +11,8 @@ location: "Zionsville, Indiana"
 image: /images/events/zionsville-school-performances-hero.webp
 imageAlt: "Musical theater cast performing onstage before a seated audience at the STAR Bank Performing Arts Center in Zionsville, Indiana."
 featured: true
+cardPosition: 6
+cardBadge: "School Events"
 draft: false
 tags: [music, family, indoor]
 lastUpdated: "2026-12-29"

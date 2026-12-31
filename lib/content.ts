@@ -543,7 +543,8 @@ export function getFeaturedEvents(
       // On a tie, events that have not started yet go first.
       .sort((a, b) => a.key.localeCompare(b.key) || Number(a.ongoing) - Number(b.ongoing))
       .map(({ e }) => e)
-    upcoming = [...byCardDate.filter((e) => e.pinned), ...byCardDate.filter((e) => !e.pinned)].slice(0, limit)
+    const ordered = [...byCardDate.filter((e) => e.pinned), ...byCardDate.filter((e) => !e.pinned)]
+    upcoming = placeCards(ordered).slice(0, limit)
   } else {
     upcoming = current.slice(0, limit)
   }
@@ -561,6 +562,22 @@ export function getFeaturedEvents(
 
   const fillSlots = limit - upcoming.length
   return [...upcoming, ...sortedPerennials.slice(0, fillSlots)]
+}
+
+/** Moves each event that sets `cardPosition` to that spot, counting from 1.
+ *  The other cards keep their order around it. A position past the end of the
+ *  list puts the card last. If two events set the same position, the one that
+ *  sorts first gets it and the other takes the next spot. */
+function placeCards(events: EventMeta[]): EventMeta[] {
+  const hasSpot = (e: EventMeta) => Number(e.cardPosition) >= 1
+  const list = events.filter((e) => !hasSpot(e))
+  let next = 0
+  for (const e of events.filter(hasSpot).sort((a, b) => a.cardPosition! - b.cardPosition!)) {
+    const index = Math.max(Math.floor(e.cardPosition!) - 1, next)
+    list.splice(index, 0, e)
+    next = index + 1
+  }
+  return list
 }
 
 /** True for a start/end run that began before today and has not ended —
