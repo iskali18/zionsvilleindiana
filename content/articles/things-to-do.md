@@ -11,7 +11,7 @@ ctas:
     href: /events
   - label: Explore Zionsville coffee shops
     href: /articles/coffee-shops
-lastUpdated: "2026-12-30"
+lastUpdated: "2026-12-31"
 faqs:
   - q: "What is there to do in Zionsville, Indiana in winter?"
     a: "Zionsville offers boutique and specialty shopping on brick-paved Main Street, antiques at Brown’s Antiques, local history at the SullivanMunce Cultural Center, hands-on workshops, concerts at the STAR Bank Performing Arts Center and St. Francis In-The-Fields, winter walks on the Big-4 Rail Trail, and seasonal events such as Winterfest."
@@ -44,6 +44,7 @@ Use the table and section links below to find activities by interest or area.
 | [Try specialty coffee, chocolates, and pastries](#specialty-coffee-chocolates-and-local-treats) | Local cafés, chocolatiers, and bakeries |
 | [Dine at local restaurants](#restaurants) | Downtown Zionsville, Boone Village, Michigan Road, Holliday Farms |
 | [Enjoy farm-to-table dining](#traders-point-creamery) | Traders Point Creamery |
+| [Watch dairy cows being milked](#traders-point-creamery) | Traders Point Creamery |
 | [Learn or play mahjong](#meet-at-mahj) | Meet at Mahj |
 | [Shop for antiques](#antiques) | Brown’s Antiques |
 | [Browse local art galleries](#art-galleries) | Art IN Hand Gallery, Thomas Kinkade Gallery, and other downtown galleries |
@@ -203,9 +204,13 @@ For a special-occasion dinner, **Bowdie’s Chophouse** on the Graham Rahal Camp
 
 ### Traders Point Creamery {#traders-point-creamery}
 
-Traders Point Creamery is a working organic dairy farm with a farm store and The Loft Restaurant, which serves farm-to-table meals inside a restored 19th-century barn. Visitors can also shop for the farm’s organic dairy products.
+Traders Point Creamery is a working organic dairy farm with a farm store selling its organic dairy products and The Loft Restaurant, which serves farm-to-table meals inside a restored 19th-century barn.
+
+During the winter months, visitors can watch the dairy cows being milked at 6:30 p.m., Tuesday through Saturday.
 
 [Explore Traders Point Creamery →](https://www.traderspointcreamery.com/)
+
+[View evening cow milking details →](https://www.traderspointcreamery.com/events/tours/)
 
 [↑ Back to activities](#at-a-glance)
 
