@@ -4,7 +4,7 @@ metaTitle: "Best Christmas Lights & Holiday Events Near Indianapolis 2026"
 metaDescription: "Explore 25 Christmas attractions near Indianapolis in 2026, including holiday lights, markets, train rides, and live shows. Filter by type or free admission."
 description: "A guide to the 2026 Christmas season near Zionsville and Indianapolis, covering major light displays and holiday attractions, plus Christmas events at local farms."
 category: "discovery"
-hubOrder: 8
+hubOrder: 930
 draft: false
 hero_image: /images/articles/christmas-attractions-indianapolis-circle-of-lights.webp
 hero_position: "center 55%"

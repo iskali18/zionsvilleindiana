@@ -1,9 +1,11 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import Header from '@/components/layout/Header'
 import Footer from '@/components/layout/Footer'
 import Breadcrumb from '@/components/ui/Breadcrumb'
 import RestaurantDirectory from '@/components/RestaurantDirectory'
+import { LOCATIONS, nameUrl, type RestaurantLocation } from '@/lib/restaurants'
 
 const PAGE_URL = 'https://zionsvilleindiana.com/restaurants'
 const TITLE = 'Zionsville, IN Restaurants, Cafés & Dining Guide'
@@ -34,34 +36,99 @@ const ctas = [
   { label: 'Zionsville coffee shops', href: '/articles/coffee-shops' },
 ]
 
+/** Schema.org type for a location, from its dining style and tags. */
+function schemaType(l: RestaurantLocation): string {
+  if (l.diningType === 'Café' && l.tags.includes('Coffee')) return 'CafeOrCoffeeShop'
+  if (l.diningType === 'Dessert shop' && l.tags.includes('Ice Cream')) return 'IceCreamShop'
+  if (l.diningType === 'Bakery / dessert shop') return 'Bakery'
+  if (l.diningType === 'Grab & go') return l.tags.includes('Bakery') ? 'Bakery' : 'FoodEstablishment'
+  return 'Restaurant'
+}
+
+/** Every location in the directory, built from lib/restaurants.json. */
+const itemListSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Restaurants & Dining in Zionsville',
+  url: PAGE_URL,
+  itemListOrder: 'https://schema.org/ItemListUnordered',
+  numberOfItems: LOCATIONS.length,
+  itemListElement: LOCATIONS.map((l, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    item: {
+      '@type': schemaType(l),
+      name: l.name,
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: l.address,
+        addressLocality: l.city,
+        addressRegion: l.state,
+        postalCode: l.zip,
+        addressCountry: 'US',
+      },
+      servesCuisine: l.cuisine,
+      // Left out of the JSON when there is no link.
+      url: nameUrl(l) ?? undefined,
+    },
+  })),
+}
+
 export default function RestaurantsPage() {
   return (
     <>
-      <Header />
-      <main className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
-        <Breadcrumb items={[{ label: 'Restaurants', href: '/restaurants' }]} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
+      />
 
-        <h1 className="mt-6 font-display text-4xl text-stone-900">Restaurants &amp; Dining in Zionsville</h1>
-        <div className="mt-4 space-y-3 text-stone-600 leading-relaxed">
-          <p>
-            Zionsville’s dining options range from French bistros and Italian restaurants along downtown’s brick
-            Main Street to neighborhood pubs, steakhouses and fast-casual restaurants along Michigan Road and
-            Whitestown Parkway.
-          </p>
-          <p>
-            Explore restaurants, cafés, bakeries, ice cream shops and markets with ready-to-eat meals. Filter by
-            cuisine, dining style, or location.
-          </p>
+      <Header />
+      <main>
+        {/* Same hero as the articles (components/ArticleLayout.tsx). */}
+        <div className="relative h-72 sm:h-96 bg-stone-900 overflow-hidden">
+          <Image
+            src="/images/articles/zionsville-restaurants-hero.webp"
+            alt="A plate of spaghetti topped with meat sauce, grated cheese, and fresh herbs, with warm, softly blurred lights in the background."
+            fill
+            className="object-cover opacity-90"
+            style={{ objectPosition: 'center 30%' }}
+            priority
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
+
+          <div className="absolute top-4 left-4 sm:left-6">
+            <Breadcrumb items={[{ label: 'Restaurants', href: '/restaurants' }]} light />
+          </div>
+
+          <div className="absolute bottom-0 left-0 right-0 px-4 sm:px-6 pb-6">
+            <h1 className="font-display text-3xl sm:text-4xl text-white font-bold leading-tight">
+              Restaurants &amp; Dining in Zionsville
+            </h1>
+          </div>
         </div>
 
-        <RestaurantDirectory />
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
+          <div className="space-y-3 text-stone-600 leading-relaxed">
+            <p>
+              Zionsville’s dining options range from French bistros and Italian restaurants along downtown’s brick
+              Main Street to neighborhood pubs, steakhouses and fast-casual restaurants along Michigan Road and
+              Whitestown Parkway.
+            </p>
+            <p>
+              Explore restaurants, cafés, bakeries, ice cream shops and markets with ready-to-eat meals. Filter by
+              cuisine, dining style, or location.
+            </p>
+          </div>
 
-        <div className="mt-10 pt-6 border-t border-stone-200 flex flex-wrap gap-6">
-          {ctas.map((cta) => (
-            <Link key={cta.href} href={cta.href} className="text-sm text-brick-600 hover:text-brick-700 font-medium">
-              {cta.label} →
-            </Link>
-          ))}
+          <RestaurantDirectory />
+
+          <div className="mt-10 pt-6 border-t border-stone-200 flex flex-wrap gap-6">
+            {ctas.map((cta) => (
+              <Link key={cta.href} href={cta.href} className="text-sm text-brick-600 hover:text-brick-700 font-medium">
+                {cta.label} →
+              </Link>
+            ))}
+          </div>
         </div>
       </main>
       <Footer />

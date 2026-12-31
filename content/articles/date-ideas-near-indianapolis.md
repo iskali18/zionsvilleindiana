@@ -4,7 +4,7 @@ metaTitle: "24 Date Ideas Near Zionsville & Indianapolis (2027)"
 metaDescription: "Explore 24 date ideas near Zionsville and Indianapolis for 2027, with concerts, creative workshops, outdoor activities, and seasonal events."
 description: "A month-by-month guide to 24 date ideas near Zionsville and Indianapolis, with two activities for every month of 2027, from concerts and classes to outdoor activities and seasonal events."
 category: "discovery"
-hubOrder: 110
+hubOrder: 8
 draft: false
 hero_image: /images/articles/candlelight-concert-scottish-rite-cathedral-indianapolis.webp
 hero_position: "center 47%"

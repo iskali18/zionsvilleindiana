@@ -82,7 +82,7 @@ export const SEASONAL_GUIDES: SeasonalGuide[] = [
     pinned: true,
     blurb: '25 light displays, holiday festivals, and Santa visits near Zionsville.',
     from: '2026-11-21',
-    to: '2027-01-01',
+    to: '2026-12-29',
     priority: 15,
   },
   {

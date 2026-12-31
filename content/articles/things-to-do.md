@@ -11,7 +11,7 @@ ctas:
     href: /events
   - label: Explore Zionsville coffee shops
     href: /articles/coffee-shops
-lastUpdated: "2026-12-26"
+lastUpdated: "2026-12-30"
 faqs:
   - q: "What is there to do in Zionsville, Indiana in winter?"
     a: "Zionsville offers boutique and specialty shopping on brick-paved Main Street, antiques at Brown’s Antiques, local history at the SullivanMunce Cultural Center, hands-on workshops, concerts at the STAR Bank Performing Arts Center and St. Francis In-The-Fields, winter walks on the Big-4 Rail Trail, and seasonal events such as Winterfest."
@@ -187,7 +187,7 @@ Coffee shops, bakeries, and specialty food stores can be found throughout Zionsv
 
 Dining in Zionsville extends well beyond Main Street, with restaurants located throughout Boone Village, West Oak Street, Michigan Road, and newer developments across town.
 
-For restaurants on and near Main Street, see the [downtown restaurant guide](/articles/downtown-zionsville-restaurants).
+For restaurants on and near Main Street, see the [downtown restaurant guide](/articles/downtown-zionsville-restaurants). For restaurants across town, see the [Zionsville restaurant directory](/restaurants).
 
 **Boone Village and West Oak Street** offer seasonal Northern Italian cuisine at **Good Omen**, North Indian dishes at **Saffron**, New York-style pizza at **Amore Pizzeria**, Mexican cuisine at **Toro Z Mexican Restaurant**, and Japanese dishes at **Happy Kitchen & Sushi Bar**.
 

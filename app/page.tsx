@@ -1,557 +1,717 @@
-import type { Metadata } from 'next'
 import Link from 'next/link'
-import Image from 'next/image'
-import Header from '@/components/layout/Header'
-import Footer from '@/components/layout/Footer'
-import { getFeaturedEvents, formatOccurrenceList, eventHref, formatRunDates } from '@/lib/content'
-import { eventCardTime } from '@/lib/weekend'
-import SeasonalGuidesStrip from '@/components/SeasonalGuidesStrip'
-import BeehiivForm, { NEWSLETTER_HEADING, NEWSLETTER_DESCRIPTION } from '@/components/BeehiivForm'
 
-export const metadata: Metadata = {
-  title: 'Zionsville Indiana — Events, Downtown & Community Guide',
-  description:
-    'Your guide to the Town of Zionsville, Indiana (Boone County, 46077). Find upcoming events, explore downtown shopping and restaurants, and learn about parks, trails, and community life.',
-  alternates: { canonical: 'https://zionsvilleindiana.com' },
-}
-
-export const revalidate = 3600
-
-const faqs = [
-  {
-    q: 'What is Zionsville known for?',
-    a: 'Zionsville is known for its historic brick-paved Main Street and the Village district, a walkable area of locally owned shops, restaurants, and cafés. It is also known for its highly rated school district and well-maintained neighborhoods.',
-  },
-  {
-    q: 'What county is Zionsville, Indiana in?',
-    a: 'Zionsville is located in Boone County, Indiana.',
-  },
-  {
-    q: 'When is the Zionsville Farmers Market?',
-    a: 'The 2026 Zionsville Farmers Market season ran every Saturday from May 16 through September 26, 8:00–11:30 AM, at 340 S Main Street in the Village. The 2027 dates will be added here once they are announced.',
-  },
-  {
-    q: 'When is the Zionsville Fall Festival?',
-    a: 'The 2026 Zionsville Fall Festival was held September 11–13 at Lions Park, 11053 Sycamore Street. The 2027 dates will be added here once they are announced.',
-  },
-  {
-    q: 'What is the Village in Zionsville?',
-    a: "The Village refers to Zionsville's historic downtown area and surrounding neighborhoods, including the brick-paved Main Street district and nearby residential streets.",
-  },
-  {
-  q: 'Where is the best parking downtown?',
-  a: 'The primary parking lot is at the intersection of Main Street and Sycamore Road, and is accessible via Main Street or First Street. Street parking along Main Street is available but fills quickly on busy weekends. Additional parking is available on nearby side streets and in public lots around the Village, including nearby Lions Park, all within a short walk of downtown shops and restaurants.',
-  },
-  {
-    q: 'Is Zionsville a good place to live?',
-    a: 'Zionsville consistently ranks among the top communities in Indiana. It offers highly rated schools in the Zionsville Community Schools district, a walkable Village district, abundant parks and trails, and easy access to Indianapolis.',
-  },
-]
-
-const homepageSchema = {
-  '@context': 'https://schema.org',
-  '@graph': [
+export default function Home() {
+  // -------- CUISINES (3 live, 3 coming soon) --------
+  const cuisines = [
     {
-      '@type': 'Organization',
-      '@id': 'https://zionsvilleindiana.com/#organization',
-      name: 'Zionsville Indiana',
-      alternateName: 'ZionsvilleIndiana.com',
-      url: 'https://zionsvilleindiana.com',
-      logo: 'https://zionsvilleindiana.com/images/logo.png',
+      name: 'Filipino',
+      slug: 'filipino',
+      emoji: '🇵🇭',
+      blurb:
+        'Bold and savory food shaped by indigenous, Chinese, Spanish, and American influences — with rice as the everyday anchor.',
+      status: 'live' as const,
     },
     {
-      '@type': 'WebSite',
-      '@id': 'https://zionsvilleindiana.com/#website',
-      url: 'https://zionsvilleindiana.com',
-      name: 'Zionsville Indiana',
-      alternateName: 'ZionsvilleIndiana.com',
-      publisher: { '@id': 'https://zionsvilleindiana.com/#organization' },
+      name: 'Korean',
+      slug: 'korean',
+      emoji: '🇰🇷',
+      blurb:
+        'Grilled meats, fermented stews, and a constant rotation of small side dishes called banchan.',
+      status: 'live' as const,
     },
     {
-      '@type': 'City',
-      name: 'Zionsville',
-      alternateName: 'Town of Zionsville',
-      containedInPlace: { '@type': 'State', name: 'Indiana' },
-      address: {
-        '@type': 'PostalAddress',
-        addressLocality: 'Zionsville',
-        addressRegion: 'IN',
-        postalCode: '46077',
-        addressCountry: 'US',
-      },
-      description:
-        'Zionsville is a town in Boone County, Indiana, known for its historic brick streets, Village district, and community events.',
+      name: 'Thai',
+      slug: 'thai',
+      emoji: '🇹🇭',
+      blurb:
+        'Built on the four-flavor balance — sweet, sour, salty, and spicy — across every dish.',
+      status: 'live' as const,
     },
     {
-      '@type': 'FAQPage',
-      mainEntity: faqs.map(({ q, a }) => ({
-        '@type': 'Question',
-        name: q,
-        acceptedAnswer: { '@type': 'Answer', text: a },
-      })),
+      name: 'Chinese',
+      slug: 'chinese',
+      emoji: '🇨🇳',
+      blurb:
+        'Sub-guides for Cantonese, Sichuan, and Beijing cooking in development.',
+      status: 'coming-soon' as const,
     },
-  ],
-}
+    {
+      name: 'Japanese',
+      slug: 'japanese',
+      emoji: '🇯🇵',
+      blurb:
+        'A cuisine built on respect for ingredients and quiet precision — from sushi to ramen to grilled skewers.',
+      status: 'coming-soon' as const,
+    },
+    {
+      name: 'Vietnamese',
+      slug: 'vietnamese',
+      emoji: '🇻🇳',
+      blurb:
+        'Fresh herbs at the table and bright, balanced flavors — diners build each bite themselves.',
+      status: 'coming-soon' as const,
+    },
+  ]
 
-const quickLinks: { label: string; href: string; highlight?: boolean }[] = [
-  { label: 'School Calendar', href: '/articles/zcs-school-calendar' },
-  { label: 'Things to Do', href: '/things-to-do' },
-  { label: 'Downtown Map', href: '/articles/downtown-zionsville-map' },
-  { label: 'Sip, Stroll & Shop', href: '/events/sip-stroll-and-shop' },
-  { label: 'Brick Street Market', href: '/events/brick-street-market' },
-  { label: 'Date Ideas for 2027', href: '/articles/date-ideas-near-indianapolis' },
-  // Always last, with an orange border to set it apart from the content links.
-  { label: 'Newsletter', href: '/newsletter', highlight: true },
-]
+  // -------- DISH SHOWCASE (vertical, alternating layout) --------
+  // Replace placeholderColor with actual <img src> when photos are ready.
+  const showcaseDishes = [
+    {
+      name: 'Lumpia Shanghai',
+      cuisine: 'Filipino',
+      href: '/cuisines/filipino#lumpia-shanghai',
+      image: '/images/filipino/filipino-lumpia-shanghai.jpg',
+      blurb:
+        'Small, crispy fried spring rolls filled with seasoned ground pork — closer to a finger-food appetizer than a main.',
+    },
+    {
+      name: 'Bibimbap',
+      cuisine: 'Korean',
+      href: '/cuisines/korean#bibimbap',
+      image: '/images/korean/korean-bibimbap.jpg',
+      blurb:
+        'A rice bowl topped with seasoned vegetables, a protein, and a fried egg — mixed together with sweet-spicy chili paste.',
+    },
+    {
+      name: 'Pad Thai',
+      cuisine: 'Thai',
+      href: '/cuisines/thai#pad-thai',
+      image: '/images/thai/thai-pad-thai.jpg',
+      blurb:
+        'Stir-fried thin rice noodles in a tamarind sauce, finished with crushed peanuts and a wedge of lime.',
+    },
+    {
+      name: 'Chicken Adobo',
+      cuisine: 'Filipino',
+      href: '/cuisines/filipino#chicken-adobo',
+      image: '/images/filipino/filipino-chicken-adobo.jpg',
+      blurb:
+        'Chicken slow-cooked in vinegar, garlic, bay leaves, and peppercorns until the sauce reduces to a thick, dark coating.',
+    },
+    {
+      name: 'Tteokbokki',
+      cuisine: 'Korean',
+      href: '/cuisines/korean#tteokbokki',
+      image: '/images/korean/korean-tteokbokki.jpg',
+      blurb:
+        'Chewy rice cakes simmered in a sweet-spicy gochujang sauce — soft, elastic, and bold in flavor.',
+    },
+    {
+      name: 'Khao Soi',
+      cuisine: 'Thai',
+      href: '/cuisines/thai#khao-soi',
+      image: '/images/thai/thai-khao-soi.jpg',
+      blurb:
+        'A northern Thai coconut curry noodle soup with both boiled and crispy fried egg noodles in the same bowl.',
+    },
+  ]
 
-const featuredGuides = [
-  {
-    title: 'Date Ideas Near Zionsville and Indianapolis for 2027',
-    description:
-      'Two date ideas for every month of 2027, from concerts and creative classes to outdoor activities and seasonal events.',
-    href: '/articles/date-ideas-near-indianapolis',
-    image: '/images/articles/candlelight-concert-scottish-rite-cathedral-indianapolis.webp',
-    imageAlt: 'Candlelight Concert at the Scottish Rite Cathedral in Indianapolis',
-  },
-  {
-    title: 'Holiday Lights & Events Near Zionsville and Indianapolis',
-    description:
-      'Light displays and holiday attractions near Zionsville and Indianapolis, including several that continue into January 2027.',
-    href: '/articles/christmas-holiday-attractions-near-indianapolis',
-    image: '/images/articles/christmas-attractions-indianapolis-circle-of-lights.webp',
-    imageAlt: 'Circle of Lights on Monument Circle in Indianapolis',
-  },
-  {
-    title: 'Indoor Things to Do for Adults Near Zionsville and Indianapolis',
-    description:
-      'Explore social games, indoor sports, live performances, creative workshops, museums, and free library programs for adults.',
-    href: '/articles/indoor-things-to-do-adults',
-    image: '/images/articles/indoor-things-to-do-adults-indianapolis-pins-mechanical.webp',
-    imageAlt: 'Pins Mechanical Co. in Indianapolis',
-  },
-]
-
-export default function HomePage() {
-  const events = getFeaturedEvents(6, { homepage: true })
+  // -------- EXPLORE FOODS --------
+  const exploreFoods = [
+    {
+      name: 'Curries Around the World',
+      slug: 'curries',
+      emoji: '🍛',
+      blurb:
+        'Compare curry traditions across cultures and see how ingredients and flavor structure change.',
+    },
+    {
+      name: 'Noodles & Pasta',
+      slug: 'noodles',
+      emoji: '🍜',
+      blurb:
+        'From ramen to pho to pasta, explore how cultures build meals around noodles.',
+    },
+    {
+      name: 'Soups & Stews',
+      slug: 'soups',
+      emoji: '🍲',
+      blurb:
+        'From light broths to slow-simmered classics, understand what makes each style distinct.',
+    },
+    {
+      name: 'Sandwiches Worldwide',
+      slug: 'sandwiches',
+      emoji: '🥪',
+      blurb:
+        'Banh mi, tortas, gyros, and more — global sandwiches with very different identities.',
+    },
+  ]
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(homepageSchema) }}
-      />
-      <Header />
+      {/* ========== HERO ========== */}
+      <section className="section-dark relative overflow-hidden">
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0"
+          style={{
+            background:
+              'radial-gradient(circle at 30% 20%, rgba(193, 122, 74, 0.10) 0%, transparent 55%), radial-gradient(circle at 70% 80%, rgba(193, 122, 74, 0.06) 0%, transparent 55%)',
+          }}
+        />
 
-      <main>
-        {/* ── Hero — single column ─────────────────────────────────────── */}
-        <section
-          className="relative bg-stone-900 text-white overflow-hidden"
-          style={{ minHeight: '380px' }}
-        >
-          <div className="absolute inset-0">
-            <Image
-              /* src="/images/zionsville-indiana-main-street.webp"*/
-              src="/images/christmas-town-tree-zionsville.webp"
-              alt="Illuminated Christmas tree in downtown Zionsville, Indiana, with people gathered near storefronts decorated with holiday lights."
-              fill
-              className="object-cover object-[center_75%] opacity-45"
-              priority
-              quality={60}
-            />
-          </div>
-          <div className="relative max-w-6xl mx-auto px-4 sm:px-6 py-20">
-            <div className="max-w-2xl">
-              <p className="text-brick-300 text-sm font-medium uppercase tracking-widest mb-3">
-                Historic Charm, Modern Living
-              </p>
-              <h1 className="font-display text-4xl sm:text-5xl font-bold leading-tight mb-5">
-                Your Guide to Zionsville, Indiana
-              </h1>
-              <p className="text-stone-300 text-base max-w-md mb-8 leading-relaxed">
-                Explore{' '}
-                <Link
-                  href="/events"
-                  className="underline hover:no-underline"
-                >
-                events
-                </Link>
-                ,{' '}
-                <Link
-                  href="/downtown"
-                  className="underline hover:no-underline"
-                >
-                downtown
-                </Link>
-                ,{' '}
-                <Link
-                  href="/things-to-do"
-                  className="underline hover:no-underline"
-                >
-                things to do
-                </Link>
-                , and what&apos;s happening in Zionsville —
-                updated regularly.
-              </p>
-              <div className="flex flex-wrap gap-3">
-                <Link
-                  href="/events"
-                  className="bg-brick-500 hover:bg-brick-600 text-white px-5 py-2.5 rounded font-medium transition-colors text-sm"
-                >
-                  Upcoming Events
-                </Link>
-                <Link
-                  href="/downtown"
-                  className="border border-white/40 hover:border-white text-white px-5 py-2.5 rounded font-medium transition-colors text-sm"
-                >
-                  Explore Downtown
-                </Link>
-              </div>
-            </div>
-          </div>
-        </section>
+        <div className="section-inner relative py-12 text-center sm:py-14 lg:py-16">
+          <p className="section-kicker-dark mb-6">A Guide to Global Cuisines</p>
+          <h1
+            className="font-script mb-5"
+            style={{
+              color: 'var(--text-inverse)',
+              fontSize: 'clamp(56px, 9vw, 104px)',
+              lineHeight: 0.95,
+            }}
+          >
+            Get Nom
+          </h1>
+          <p
+            className="mx-auto max-w-xl text-base leading-7 sm:text-lg"
+            style={{ color: 'var(--text-inverse-soft)' }}
+          >
+            Understand cuisines, dishes, and food styles so trying something new
+            feels easier, more informed, and more fun.
+          </p>
+        </div>
+      </section>
 
-        {/* ── Quick links ──────────────────────────────────────────────── */}
-        <section className="bg-white border-b border-stone-100">
-          <div className="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center gap-2 flex-wrap">
-            <span className="text-xs text-stone-400 uppercase tracking-wider shrink-0 mr-1">
-              Quick Links:
-            </span>
-            {quickLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={`shrink-0 text-sm text-stone-600 hover:text-brick-600 border ${
-                  link.highlight ? 'border-brick-500' : 'border-stone-200 hover:border-brick-300'
-                } px-3 py-1 rounded-full transition-colors`}
-              >
-                {link.label}
-              </Link>
-            ))}
-          </div>
-        </section>
-
-        {/* ── Upcoming Events ──────────────────────────────────────────── */}
-        <section className="max-w-6xl mx-auto px-4 sm:px-6 py-10">
-          <div className="mb-8">
-            <Link
-              href="/events"
-              className="group inline-flex items-center gap-2 text-stone-900 hover:text-brick-600 transition-colors"
+      {/* ========== CUISINES GRID (3 live + 3 coming soon) ========== */}
+      <section className="section-warm py-16 sm:py-20">
+        <div className="section-inner">
+          <div className="mb-10 text-center">
+            <p className="section-kicker">Start with cuisines</p>
+            <h2
+              className="mt-3 text-4xl sm:text-5xl"
+              style={{ color: 'var(--text)' }}
             >
-              <h2 className="font-display text-3xl">Upcoming Events</h2>
-              <span className="text-2xl transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
-            </Link>
-            <p className="text-stone-500 mt-1">
-              What&apos;s happening in Zionsville
-            </p>
-          </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {events.map((event) => (
-              <Link
-                key={event.slug}
-                href={eventHref(event)}
-                className="group bg-white rounded-lg overflow-hidden border border-stone-200 hover:border-brick-300 hover:shadow-md transition-all"
-              >
-                <div className="relative aspect-[16/9] bg-stone-100">
-                  <Image
-                    src={event.image}
-                    alt={event.imageAlt}
-                    fill
-                    sizes="(min-width: 1024px) 352px, (min-width: 640px) 50vw, 100vw"
-                    className="object-cover group-hover:scale-105 transition-transform duration-300"
-                    quality={65}
-                  />
-                  {/* On the photo, not above the date, so this card's title
-                      lines up with the other cards in the row. */}
-                  {(event.soldOut || event.pinned) && (
-                    <span className="absolute top-2 left-2 bg-white/90 text-stone-800 text-xs font-semibold uppercase tracking-wide px-2 py-0.5 rounded shadow-sm pointer-events-none">
-                      {event.soldOut ? 'Sold Out' : 'Featured'}
-                    </span>
-                  )}
-                  {event.photoCredit && (
-                    <p
-                      className="absolute bottom-2 right-3 text-white/60 text-xs pointer-events-none"
-                      style={{ textShadow: '0 1px 3px rgba(0,0,0,0.8)' }}
-                    >
-                      {event.photoCredit}
-                    </p>
-                  )}
-                </div>
-                <div className="p-4">
-                  <p className="text-xs text-brick-600 font-medium mb-1 line-clamp-2">
-                    {[
-                      event.perennial
-                        ? event.perennialLabel
-                        : (event.occurrences?.length
-                            ? formatOccurrenceList(event.occurrences)
-                            : null) ??
-                          event.recurrenceLabel ??
-                          formatRunDates(event.startDate, event.endDate),
-                      eventCardTime(event),
-                    ]
-                      .filter(Boolean)
-                      .join(' · ')}
-                  </p>
-                  <h3 className="font-display text-lg text-stone-900 group-hover:text-brick-600 transition-colors">
-                    {event.title}
-                  </h3>
-                  <p className="text-sm text-stone-500 mt-1 line-clamp-2">
-                    {event.description}
-                  </p>
-                </div>
-              </Link>
-            ))}
-          </div>
-          <div className="flex gap-4 mt-6">
-            <Link
-                href="/events"
-                className="text-md text-brick-600 hover:text-brick-700 font-medium"
-              >
-            View all events →
-            </Link>
-            <Link
-                href="/events/this-weekend"
-                className="text-md text-brick-600 hover:text-brick-700 font-medium"
-              >
-            This weekend →
-            </Link>
-          </div>
-
-          {/* Seasonal guides as secondary navigation, inside the events
-              section so the whole area reads as one block. Renders
-              nothing out of season. */}
-          <SeasonalGuidesStrip tone="bare" className="mt-6" />
-        </section>
-
-        {/* ── Downtown Zionsville ───────────────────────────────────────── */}
-        <section className="bg-stone-100 py-10">
-          <div className="max-w-6xl mx-auto px-4 sm:px-6">
-            <div className="max-w-3xl mb-8">
-              <Link
-                href="/downtown"
-                className="group inline-flex items-center gap-2 text-stone-900 hover:text-brick-600 transition-colors mb-3"
-              >
-                <h2 className="font-display text-3xl">Downtown Zionsville</h2>
-                <span className="text-2xl transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
-              </Link>
-              <p className="text-stone-500 mb-8">
-              Restaurants, shops, and outdoor drinks in the Village district.  
-              </p>
-            </div>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-6">
-              <Link
-                href="/articles/downtown-zionsville-restaurants"
-                className="group bg-white rounded-lg overflow-hidden border border-stone-200 hover:border-brick-300 hover:shadow-md transition-all"
-              >
-                <div className="relative aspect-[16/9] bg-stone-100">
-                  <Image
-                    src="/images/downtown/zionsville-downtown-dining.jpg"
-                    alt="Restaurants in downtown Zionsville"
-                    fill
-                    sizes="(min-width: 1024px) 352px, (min-width: 640px) 50vw, 100vw"
-                    className="object-cover group-hover:scale-105 transition-transform duration-300"
-                    quality={65}
-                  />
-                </div>
-                <div className="p-4">
-                  <h3 className="font-display text-lg text-stone-900 group-hover:text-brick-600 transition-colors">
-                    Restaurants
-                  </h3>
-                  <p className="text-sm text-stone-500 mt-1 line-clamp-2">
-                    Restaurants, cafés, and casual meals in the Village
-                  </p>
-                </div>
-              </Link>
-              <Link
-                href="/articles/shopping-in-downtown-zionsville"
-                className="group bg-white rounded-lg overflow-hidden border border-stone-200 hover:border-brick-300 hover:shadow-md transition-all"
-              >
-                <div className="relative aspect-[16/9] bg-stone-100">
-                  <Image
-                    src="/images/events/ladies-night-zionsville-duo-boutique-parade-night.webp"
-                    alt="Shopping in downtown Zionsville"
-                    fill
-                    sizes="(min-width: 1024px) 352px, (min-width: 640px) 50vw, 100vw"
-                    className="object-cover object-top group-hover:scale-105 transition-transform duration-300"
-                    quality={65}
-                  />
-                </div>
-                <div className="p-4">
-                  <h3 className="font-display text-lg text-stone-900 group-hover:text-brick-600 transition-colors">
-                    Shopping
-                  </h3>
-                  <p className="text-sm text-stone-500 mt-1 line-clamp-2">
-                    Boutiques, gifts, home décor, and local shops
-                  </p>
-                </div>
-              </Link>
-              <Link
-                href="/articles/dora"
-                className="group bg-white rounded-lg overflow-hidden border border-stone-200 hover:border-brick-300 hover:shadow-md transition-all"
-              >
-                <div className="relative aspect-[16/9] bg-stone-100">
-                  <Image
-                    src="/images/zionsville-dora.webp"
-                    alt="DORA in downtown Zionsville"
-                    fill
-                    sizes="(min-width: 1024px) 352px, (min-width: 640px) 50vw, 100vw"
-                    className="object-cover group-hover:scale-105 transition-transform duration-300"
-                    quality={65}
-                  />
-                </div>
-                <div className="p-4">
-                  <h3 className="font-display text-lg text-stone-900 group-hover:text-brick-600 transition-colors">
-                    Outdoor Drinks Downtown
-                  </h3>
-                  <p className="text-sm text-stone-500 mt-1 line-clamp-2">
-                    Carry approved drinks in the designated outdoor refreshment area (DORA)
-                  </p>
-                </div>
-              </Link>
-            </div>
-            <Link
-              href="/downtown"
-              className="text-sm text-brick-600 hover:text-brick-700 font-medium"
-            >
-              Downtown guide & itineraries →
-            </Link>
-          </div>
-        </section>
-
-        {/* ── Featured Guides ──────────────────────────────────────────── */}
-        <section className="bg-stone-50 py-10">
-          <div className="max-w-6xl mx-auto px-4 sm:px-6">
-            <div className="mb-8">
-              <Link
-                href="/articles"
-                className="group inline-flex items-center gap-2 text-stone-900 hover:text-brick-600 transition-colors"
-              >
-                <h2 className="font-display text-3xl">Featured Guides</h2>
-                <span className="text-2xl transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
-              </Link>
-              <p className="text-stone-500 mt-1">
-                Seasonal attractions, indoor activities, and date ideas near Zionsville and Indianapolis.
-              </p>
-            </div>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-              {featuredGuides.map((guide) => (
-                <Link
-                  key={guide.href}
-                  href={guide.href}
-                  className="group bg-white rounded-lg overflow-hidden border border-stone-200 hover:border-brick-300 hover:shadow-md transition-all"
-                >
-                  <div className="relative aspect-[16/9] bg-stone-100">
-                    <Image
-                      src={guide.image}
-                      alt={guide.imageAlt}
-                      fill
-                      sizes="(min-width: 1024px) 352px, (min-width: 640px) 50vw, 100vw"
-                      className="object-cover group-hover:scale-105 transition-transform duration-300"
-                      quality={65}
-                    />
-                  </div>
-                  <div className="p-4">
-                    <h3 className="font-display text-lg text-stone-900 group-hover:text-brick-600 transition-colors">
-                      {guide.title}
-                    </h3>
-                    <p className="text-sm text-stone-500 mt-1 line-clamp-2">
-                      {guide.description}
-                    </p>
-                  </div>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* ── Featured Article ─────────────────────────────────────────── */}
-        <section className="bg-white py-10">
-          <div className="max-w-6xl mx-auto px-4 sm:px-6">
-            <p className="text-xs uppercase tracking-widest text-brick-600 font-medium mb-3">
-              Featured Article
-            </p>
-            <div className="grid lg:grid-cols-2 gap-8 items-start">
-              <figure className="m-0">
-                <Link
-                  href="/events/winter-in-zionsville"
-                  className="group relative aspect-[16/9] rounded-lg overflow-hidden bg-stone-200 block"
-                >
-                  <Image
-                    src="/images/events/winter-events-in-zionsville-hero.webp"
-                    alt="Brick-paved street in downtown Zionsville at dusk, with illuminated storefronts, historic brick buildings, and bare winter trees."
-                    fill
-                    sizes="(min-width: 1024px) 536px, 100vw"
-                    className="object-cover object-[center_65%] group-hover:scale-105 transition-transform duration-300"
-                    quality={65}
-                  />
-                </Link>
-                <figcaption className="text-xs text-stone-500 italic mt-2">
-                  Downtown Zionsville at dusk in winter.{' '}
-                  <span className="not-italic">© ZionsvilleIndiana.com</span>
-                </figcaption>
-              </figure>
-              <div>
-                <Link
-                  href="/events/winter-in-zionsville"
-                  className="group inline-block"
-                >
-                  <h2 className="font-display text-3xl text-stone-900 group-hover:text-brick-600 transition-colors leading-tight mb-4">
-                    Winter Events in Zionsville
-                  </h2>
-                </Link>
-                <p className="text-stone-700 leading-relaxed mb-6">
-                  From late December through March, Zionsville’s winter calendar features
-                  Winterfest activities, Valentine’s events, concerts, theater performances, art
-                  exhibitions, and creative workshops. Explore seasonal events and activities
-                  throughout the winter months.
-                </p>
-                <Link
-                  href="/events/winter-in-zionsville"
-                  className="inline-block bg-brick-500 hover:bg-brick-600 text-white px-5 py-2.5 rounded font-medium transition-colors text-sm"
-                >
-                  Read the guide →
-                </Link>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* ── Newsletter sign-up (beehiiv Slim form) ─────────────────── */}
-        <section className="bg-white py-10">
-          <div className="max-w-3xl mx-auto px-4 sm:px-6">
-            <BeehiivForm
-              form="slim"
-              heading={NEWSLETTER_HEADING}
-              description={NEWSLETTER_DESCRIPTION}
-            />
-          </div>
-        </section>
-
-        {/* ── FAQ ──────────────────────────────────────────────────────── */}
-        <section className="bg-white py-10">
-          <div className="max-w-3xl mx-auto px-4 sm:px-6">
-            <h2 className="font-display text-3xl text-stone-900 mb-8">
-              Common questions about Zionsville
+              Explore Cuisines
             </h2>
-            <dl className="space-y-4">
-              {faqs.map(({ q, a }) => (
-                <div
-                  key={q}
-                  className="bg-stone-50 rounded-lg p-5 border border-stone-200"
-                >
-                  <dt className="font-display text-base font-semibold text-stone-900 mb-2">
-                    {q}
-                  </dt>
-                  <dd className="text-stone-600 text-sm leading-relaxed">
-                    {a}
-                  </dd>
-                </div>
-              ))}
-            </dl>
+            <p
+              className="mx-auto mt-4 max-w-2xl text-base sm:text-lg"
+              style={{ color: 'var(--text-soft)' }}
+            >
+              Learn what dishes to expect, how flavors differ, and what to try
+              first.
+            </p>
           </div>
-        </section>
-      </main>
 
-      <Footer />
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {cuisines.map((cuisine) => {
+              const isLive = cuisine.status === 'live'
+
+              const cardInner = (
+                <>
+                  <div className="mb-3 flex items-center justify-between">
+                    <div
+                      className="pill-brand flex h-10 w-10 items-center justify-center rounded-md text-xl"
+                      style={!isLive ? { filter: 'grayscale(1)' } : undefined}
+                    >
+                      {cuisine.emoji}
+                    </div>
+                    {!isLive && (
+                      <span
+                        className="text-[11px] font-semibold uppercase tracking-[0.16em]"
+                        style={{ color: 'var(--text-muted)' }}
+                      >
+                        Coming Soon
+                      </span>
+                    )}
+                  </div>
+                  <h3
+                    className="text-xl font-semibold"
+                    style={{ color: 'var(--text)' }}
+                  >
+                    {cuisine.name}
+                  </h3>
+                  <p
+                    className="mt-2 text-sm leading-6 sm:text-[15px]"
+                    style={{ color: 'var(--text-soft)' }}
+                  >
+                    {cuisine.blurb}
+                  </p>
+                  {isLive && (
+                    <div className="card-cta">Explore {cuisine.name} →</div>
+                  )}
+                </>
+              )
+
+              if (isLive) {
+                return (
+                  <Link
+                    key={cuisine.slug}
+                    href={`/cuisines/${cuisine.slug}`}
+                    className="card-editorial card-compact group"
+                  >
+                    {cardInner}
+                  </Link>
+                )
+              }
+
+              return (
+                <div
+                  key={cuisine.slug}
+                  aria-disabled="true"
+                  className="card-editorial card-compact"
+                  style={{
+                    opacity: 0.7,
+                    cursor: 'default',
+                    pointerEvents: 'none',
+                  }}
+                >
+                  {cardInner}
+                </div>
+              )
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* ========== SHARED INGREDIENTS ========== */}
+      <section className="section-alt py-16 sm:py-20">
+        <div className="section-inner-narrow">
+          <div className="mb-8">
+            <p className="section-kicker">Shared Ingredients</p>
+            <h2
+              className="mt-3 text-4xl sm:text-5xl"
+              style={{ color: 'var(--text)' }}
+            >
+              Fish Sauce
+            </h2>
+          </div>
+
+          <div className="space-y-5" style={{ color: 'var(--text)' }}>
+            <p className="text-base leading-7 sm:text-lg">
+              One of the most recognizable threads through Asian cooking is fish
+              sauce — a clear, amber liquid made by salting small fish or
+              anchovies and letting them ferment for months. The result is
+              intensely savory and pungent on its own, but disappears into
+              dishes as a deep, salty backbone. Across coastal Asia, nearly
+              every cuisine developed its own version, each with its own name,
+              strength, and role at the table.
+            </p>
+
+            <p className="text-base leading-7 sm:text-lg">
+              The thing that surprises most diners is what fish sauce actually
+              <em> does</em> in these cuisines. It is not a flavoring poured on
+              top — it is the foundational source of salt. Where Western
+              cooking reaches for table salt, Southeast Asian cooking reaches
+              for fish sauce. That is why the same liquid that smells alarming
+              from the bottle vanishes into balanced, savory dishes once
+              cooked.
+            </p>
+
+            <p className="text-base leading-7 sm:text-lg">
+              The pattern is older and broader than Asia. Ancient Romans made{' '}
+              <em>garum</em> — a fermented fish sauce traded across the
+              Mediterranean and used the same way modern cooks use fish sauce
+              today. Worcestershire sauce, the British condiment found on
+              steaks and in Bloody Marys, is a direct descendant: anchovies
+              fermented in vinegar with spices. The technique is one of the
+              oldest in human cooking, and it never went away.
+            </p>
+          </div>
+
+          {/* Fish sauce photo placeholder — 4:3, centered */}
+          <div className="mx-auto mt-10 max-w-2xl">
+            <div
+              className="relative w-full overflow-hidden rounded-md"
+              style={{
+                background:
+                  'linear-gradient(135deg, var(--bg-warm) 0%, var(--brand-soft) 100%)',
+                aspectRatio: '4 / 3',
+                border: '1px solid var(--border)',
+              }}
+            >
+              <div
+                className="absolute inset-0 flex items-center justify-center"
+                style={{ color: 'var(--text-muted)' }}
+              >
+                <span className="text-sm font-medium uppercase tracking-[0.18em]">
+                  Photo: Fish Sauce
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-10 overflow-x-auto">
+            <table
+              className="w-full border-collapse text-sm sm:text-base"
+              style={{ color: 'var(--text)' }}
+            >
+              <thead>
+                <tr style={{ background: 'var(--bg-warm)' }}>
+                  <th
+                    className="border p-3 text-left font-semibold"
+                    style={{ borderColor: 'var(--border-strong)' }}
+                  >
+                    Cuisine
+                  </th>
+                  <th
+                    className="border p-3 text-left font-semibold"
+                    style={{ borderColor: 'var(--border-strong)' }}
+                  >
+                    Local Name
+                  </th>
+                  <th
+                    className="border p-3 text-left font-semibold"
+                    style={{ borderColor: 'var(--border-strong)' }}
+                  >
+                    Where You'll See It
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    Vietnamese
+                  </td>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    <em>Nước mắm</em>
+                  </td>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    Dipping sauces, pho broth, marinades
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    Thai
+                  </td>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    <em>Nam pla</em>
+                  </td>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    Pad Thai, Tom Yum, the kruang prung table caddy
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    Filipino
+                  </td>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    <em>Patis</em>
+                  </td>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    Sinigang, sawsawan dipping sauces
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    Korean
+                  </td>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    <em>Aekjeot</em>
+                  </td>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    Kimchi fermentation, savory stews
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    Ancient Roman
+                  </td>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    <em>Garum</em>
+                  </td>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    Traded across the Mediterranean as a savory condiment
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    British
+                  </td>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    Worcestershire sauce
+                  </td>
+                  <td
+                    className="border p-3 align-top"
+                    style={{ borderColor: 'var(--border)' }}
+                  >
+                    Steaks, gravies, Bloody Marys, Caesar dressing
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p
+            className="mt-8 text-sm italic"
+            style={{ color: 'var(--text-muted)' }}
+          >
+            More shared-ingredient threads coming soon — rice across Asia,
+            fermented pastes, sour soups, and more.
+          </p>
+        </div>
+      </section>
+
+      {/* ========== DISH SHOWCASE — vertical, alternating layout ========== */}
+      <section className="section-base py-16 sm:py-20">
+        <div className="section-inner">
+          <div className="mb-12 text-center">
+            <p className="section-kicker">A taste of what's inside</p>
+            <h2
+              className="mt-3 text-4xl sm:text-5xl"
+              style={{ color: 'var(--text)' }}
+            >
+              Featured Dishes
+            </h2>
+            <p
+              className="mx-auto mt-4 max-w-2xl text-base sm:text-lg"
+              style={{ color: 'var(--text-soft)' }}
+            >
+              Six dishes from our launch cuisines — click through to learn what
+              they are, how they're served, and how to order them.
+            </p>
+          </div>
+
+          <div className="space-y-12 sm:space-y-16">
+            {showcaseDishes.map((dish, idx) => {
+              const isReversed = idx % 2 === 1
+              return (
+                <Link
+                  key={dish.name}
+                  href={dish.href}
+                  className="block group"
+                >
+                  <div
+                    className={`grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-10 md:items-center ${
+                      isReversed ? 'md:[&>*:first-child]:order-2' : ''
+                    }`}
+                  >
+                    {/* Photo placeholder — swap for image when ready */}
+                    <div
+                      className="relative w-full overflow-hidden rounded-md"
+                      style={{
+                        background:
+                          'linear-gradient(135deg, var(--bg-warm) 0%, var(--brand-soft) 100%)',
+                        aspectRatio: '4 / 3',
+                        border: '1px solid var(--border)',
+                      }}
+                    >
+                      <div
+                        className="absolute inset-0 flex items-center justify-center"
+                        style={{ color: 'var(--text-muted)' }}
+                      >
+                        <span className="text-sm font-medium uppercase tracking-[0.18em]">
+                          Photo: {dish.name}
+                        </span>
+                      </div>
+                    </div>
+
+                    {/* Text */}
+                    <div className="px-1">
+                      <p
+                        className="text-xs font-semibold uppercase tracking-[0.18em]"
+                        style={{ color: 'var(--brand)' }}
+                      >
+                        {dish.cuisine}
+                      </p>
+                      <h3
+                        className="mt-2 text-3xl sm:text-4xl"
+                        style={{ color: 'var(--text)' }}
+                      >
+                        {dish.name}
+                      </h3>
+                      <p
+                        className="mt-4 text-base leading-7 sm:text-lg"
+                        style={{ color: 'var(--text-soft)' }}
+                      >
+                        {dish.blurb}
+                      </p>
+                      <div
+                        className="mt-5 text-sm font-semibold"
+                        style={{ color: 'var(--brand)' }}
+                      >
+                        Read about {dish.name} →
+                      </div>
+                    </div>
+                  </div>
+                </Link>
+              )
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* ========== EXPLORE FOODS (DARK) ========== */}
+      <section className="section-dark-alt relative overflow-hidden py-16 sm:py-20">
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0"
+          style={{
+            background:
+              'radial-gradient(circle at 20% 50%, rgba(193, 122, 74, 0.10) 0%, transparent 60%)',
+          }}
+        />
+
+        <div className="section-inner relative">
+          <div className="mb-10 text-center">
+            <p className="section-kicker-dark">Compare dish styles</p>
+            <h2
+              className="mt-3 text-4xl sm:text-5xl"
+              style={{ color: 'var(--text-inverse)' }}
+            >
+              Explore Foods
+            </h2>
+            <p
+              className="mx-auto mt-4 max-w-2xl text-base sm:text-lg"
+              style={{ color: 'var(--text-inverse-soft)' }}
+            >
+              See how different cultures approach similar foods, from curries to
+              soups to sandwiches.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+            {exploreFoods.map((food) => (
+              <Link
+                key={food.slug}
+                href={`/explore/${food.slug}`}
+                className="card-dark card-tight group block"
+              >
+                <div className="mb-3 flex items-center gap-3">
+                  <div className="pill-brand-dark flex h-10 w-10 items-center justify-center rounded-md text-xl">
+                    {food.emoji}
+                  </div>
+                  <h3
+                    className="text-xl font-semibold"
+                    style={{ color: 'var(--text-inverse)' }}
+                  >
+                    {food.name}
+                  </h3>
+                </div>
+                <p
+                  className="text-sm leading-6 sm:text-[15px]"
+                  style={{ color: 'var(--text-inverse-soft)' }}
+                >
+                  {food.blurb}
+                </p>
+                <div
+                  className="mt-4 text-sm font-semibold"
+                  style={{ color: 'var(--brand)' }}
+                >
+                  Compare food styles →
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ========== HOW GETNOM HELPS ========== */}
+      <section className="section-alt py-16 sm:py-20">
+        <div className="section-inner">
+          <div className="mx-auto mb-10 max-w-4xl text-center">
+            <p className="section-kicker">Why GetNom</p>
+            <h2
+              className="mt-3 text-4xl sm:text-5xl"
+              style={{ color: 'var(--text)' }}
+            >
+              How GetNom Helps
+            </h2>
+          </div>
+
+          <div className="mx-auto grid max-w-4xl grid-cols-1 gap-4 md:grid-cols-3">
+            <div className="card-editorial card-tight text-center">
+              <div className="mb-3 text-3xl">🎯</div>
+              <h3
+                className="text-lg font-semibold"
+                style={{ color: 'var(--text)' }}
+              >
+                Know Before You Go
+              </h3>
+              <p
+                className="mt-2 text-sm leading-6"
+                style={{ color: 'var(--text-soft)' }}
+              >
+                Understand dishes before you step into a restaurant.
+              </p>
+            </div>
+
+            <div className="card-editorial card-tight text-center">
+              <div className="mb-3 text-3xl">🪜</div>
+              <h3
+                className="text-lg font-semibold"
+                style={{ color: 'var(--text)' }}
+              >
+                Progress at Your Pace
+              </h3>
+              <p
+                className="mt-2 text-sm leading-6"
+                style={{ color: 'var(--text-soft)' }}
+              >
+                Start with approachable options and explore more when you are
+                ready.
+              </p>
+            </div>
+
+            <div className="card-editorial card-tight text-center">
+              <div className="mb-3 text-3xl">🌍</div>
+              <h3
+                className="text-lg font-semibold"
+                style={{ color: 'var(--text)' }}
+              >
+                Discover Globally
+              </h3>
+              <p
+                className="mt-2 text-sm leading-6"
+                style={{ color: 'var(--text-soft)' }}
+              >
+                Compare how different cultures prepare similar foods.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
     </>
   )
 }

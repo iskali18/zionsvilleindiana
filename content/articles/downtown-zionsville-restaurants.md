@@ -9,7 +9,10 @@ draft: false
 hero_image: /images/articles/restaurants-downtown-zionsville-hero.webp
 hero_credit: "© ZionsvilleIndiana.com"
 hero_position: "center 65%"
-lastUpdated: "2026-12-26"
+ctas:
+  - label: "All Zionsville restaurants"
+    href: "/restaurants"
+lastUpdated: "2026-12-30"
 faqs:
   - q: "What are the best restaurants in downtown Zionsville?"
     a: "Downtown Zionsville has restaurants across a range of styles — French cuisine at Auberge, New American with live music at Cobblestone, an oyster bar at Noah Grant's, Italian at Convivio, and casual options like Rush on Main and The Friendly Tavern. The right choice depends on what you're in the mood for."

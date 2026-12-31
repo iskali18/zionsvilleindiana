@@ -114,6 +114,9 @@ export default function BusinessesPage() {
           <Link href="/events" className="text-sm text-brick-600 hover:text-brick-700 font-medium">
             See upcoming events →
           </Link>
+          <Link href="/restaurants" className="text-sm text-brick-600 hover:text-brick-700 font-medium">
+            All Zionsville restaurants →
+          </Link>
         </div>
       </main>
       <Footer />

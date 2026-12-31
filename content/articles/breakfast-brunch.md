@@ -8,11 +8,13 @@ draft: false
 hero_image: /images/articles/breakfast-brunch.webp
 hero_position: "center 35%"
 ctas:
+  - label: "All Zionsville restaurants"
+    href: "/restaurants"
   - label: "Downtown Zionsville restaurants"
     href: "/articles/downtown-zionsville-restaurants"
   - label: "Zionsville coffee shops"
     href: "/articles/coffee-shops"
-lastUpdated: "2026-12-20"
+lastUpdated: "2026-12-30"
 faqs:
   - q: "Where can I get breakfast in Zionsville?"
     a: "For a full sit-down breakfast or brunch, try Rosie’s Place, Lincoln Square Pancake House, Egg Republic, Auberge, or Café Patachou on Pine."

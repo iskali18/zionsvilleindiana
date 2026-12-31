@@ -13,23 +13,44 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://zionsvilleindiana.com/articles' },
 }
 
+/** The restaurant directory is its own page, not an article, so its card is
+ *  set here. hubOrder places it among the articles, lowest first. */
+const RESTAURANTS_CARD = {
+  href: '/restaurants',
+  title: 'Restaurants & Dining in Zionsville',
+  description:
+    'Find restaurants, cafés, bakeries, ice cream shops and grab & go options. Filter by cuisine, dining style and location.',
+  image: '/images/articles/zionsville-restaurants-hero.webp',
+  hubOrder: 116,
+}
+
 export default function ArticlesPage() {
   // Hide drafts from the public hub. Drafts remain directly accessible at their URL for previewing.
   // Articles with hideFromHub are live pages that are linked from elsewhere but not listed here.
   const articles = getAllArticles().filter((a) => !a.draft && !a.hideFromHub && a.slug !== 'things-to-do')
 
-  // ItemList schema with the visible articles
+  const cards = articles.map((a) => ({
+    href: `/articles/${a.slug}`,
+    title: a.title,
+    description: a.description ?? a.metaDescription,
+    image: a.hero_image,
+    hubOrder: a.hubOrder ?? Number.MAX_SAFE_INTEGER,
+  }))
+  const after = cards.findIndex((c) => c.hubOrder > RESTAURANTS_CARD.hubOrder)
+  cards.splice(after === -1 ? cards.length : after, 0, RESTAURANTS_CARD)
+
+  // ItemList schema with the visible cards
   const itemListSchema = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: 'Articles & Guides about Zionsville, Indiana',
     url: 'https://zionsvilleindiana.com/articles',
-    numberOfItems: articles.length,
-    itemListElement: articles.map((a, i) => ({
+    numberOfItems: cards.length,
+    itemListElement: cards.map((c, i) => ({
       '@type': 'ListItem',
       position: i + 1,
-      url: `https://zionsvilleindiana.com/articles/${a.slug}`,
-      name: a.title,
+      url: `https://zionsvilleindiana.com${c.href}`,
+      name: c.title,
     })),
   }
 
@@ -54,21 +75,21 @@ export default function ArticlesPage() {
           </p>
         </div>
 
-        {articles.length === 0 ? (
+        {cards.length === 0 ? (
           <p className="text-stone-400 text-sm">No articles published yet. Check back soon.</p>
         ) : (
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {articles.map((article) => (
+            {cards.map((card) => (
               <Link
-                key={article.slug}
-                href={`/articles/${article.slug}`}
+                key={card.href}
+                href={card.href}
                 className="group bg-white rounded-lg overflow-hidden border border-stone-200 hover:border-brick-300 hover:shadow-md transition-all"
               >
-                {article.hero_image && (
+                {card.image && (
                   <div className="relative aspect-[16/9] bg-stone-100">
                     <Image
-                      src={article.hero_image}
-                      alt={article.title}
+                      src={card.image}
+                      alt={card.title}
                       fill
                       sizes="(min-width: 1024px) 352px, (min-width: 640px) 50vw, 100vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-300"
@@ -77,10 +98,10 @@ export default function ArticlesPage() {
                 )}
                 <div className="p-4">
                   <h2 className="font-display text-lg text-stone-900 group-hover:text-brick-600 transition-colors">
-                    {article.title}
+                    {card.title}
                   </h2>
                   <p className="text-sm text-stone-500 mt-1 line-clamp-2">
-                    {article.description ?? article.metaDescription}
+                    {card.description}
                   </p>
                 </div>
               </Link>

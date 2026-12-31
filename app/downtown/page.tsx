@@ -491,12 +491,20 @@ export default function DowntownPage() {
             <p className="text-stone-700 leading-relaxed mb-4">
               Beyond downtown, Zionsville offers parks, trails, restaurants, shops, and family activities.
             </p>
-            <Link
-              href="/things-to-do"
-              className="inline-block text-sm text-brick-600 hover:text-brick-700 font-medium mb-6"
-            >
-              Explore more around Zionsville →
-            </Link>
+            <div className="mb-6 flex flex-wrap gap-6">
+              <Link
+                href="/things-to-do"
+                className="text-sm text-brick-600 hover:text-brick-700 font-medium"
+              >
+                Explore more around Zionsville →
+              </Link>
+              <Link
+                href="/restaurants"
+                className="text-sm text-brick-600 hover:text-brick-700 font-medium"
+              >
+                All Zionsville restaurants →
+              </Link>
+            </div>
             {/* Rotates with the season on its own, so this section needs no
                 seasonal edits. */}
             <SeasonalGuidesStrip />

@@ -8,7 +8,10 @@ hubOrder: 50
 draft: false
 hero_image: /images/articles/coffee-to-go.webp
 hero_position: "center 45%"
-lastUpdated: "2026-12-23"
+ctas:
+  - label: "All Zionsville restaurants"
+    href: "/restaurants"
+lastUpdated: "2026-12-30"
 faqs:
   - q: "What coffee shops are in downtown Zionsville?"
     a: "Roasted in the Village on East Pine Street is downtown Zionsville’s independent coffee shop, located near the brick Main Street area."
