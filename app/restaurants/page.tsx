@@ -74,6 +74,9 @@ const itemListSchema = {
   })),
 }
 
+/** Credit for the hero photo. Update it when the photo changes. */
+const HERO_CREDIT = 'Thai Eatery, Michigan Road · © ZionsvilleIndiana.com'
+
 export default function RestaurantsPage() {
   return (
     <>
@@ -88,7 +91,7 @@ export default function RestaurantsPage() {
         <div className="relative h-72 sm:h-96 bg-stone-900 overflow-hidden">
           <Image
             src="/images/articles/zionsville-restaurants-hero.webp"
-            alt="A plate of spaghetti topped with meat sauce, grated cheese, and fresh herbs, with warm, softly blurred lights in the background."
+            alt="Dining area at Thai Eatery in Zionsville with brown booth seating, a marble-top table, hanging greenery, and a backlit bar."
             fill
             className="object-cover opacity-90"
             style={{ objectPosition: 'center 30%' }}
@@ -104,8 +107,17 @@ export default function RestaurantsPage() {
             <h1 className="font-display text-3xl sm:text-4xl text-white font-bold leading-tight">
               Restaurants &amp; Dining in Zionsville
             </h1>
+            {/* Desktop: credit sits on the photo, bottom right. */}
+            <p
+              className="hidden sm:block absolute bottom-2 right-3 text-white/60 text-xs"
+              style={{ textShadow: '0 1px 3px rgba(0,0,0,0.8)' }}
+            >
+              {HERO_CREDIT}
+            </p>
           </div>
         </div>
+        {/* Mobile: credit goes below the photo so it can't run into the H1. */}
+        <p className="sm:hidden px-4 pt-1.5 text-right text-xs text-stone-500">{HERO_CREDIT}</p>
 
         <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
           <div className="space-y-3 text-stone-600 leading-relaxed">

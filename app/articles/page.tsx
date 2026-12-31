@@ -21,6 +21,7 @@ const RESTAURANTS_CARD = {
   description:
     'Find restaurants, cafés, bakeries, ice cream shops and grab & go options. Filter by cuisine, dining style and location.',
   image: '/images/articles/zionsville-restaurants-hero.webp',
+  imagePosition: 'center top',
   hubOrder: 116,
 }
 
@@ -34,6 +35,7 @@ export default function ArticlesPage() {
     title: a.title,
     description: a.description ?? a.metaDescription,
     image: a.hero_image,
+    imagePosition: 'center',
     hubOrder: a.hubOrder ?? Number.MAX_SAFE_INTEGER,
   }))
   const after = cards.findIndex((c) => c.hubOrder > RESTAURANTS_CARD.hubOrder)
@@ -93,6 +95,7 @@ export default function ArticlesPage() {
                       fill
                       sizes="(min-width: 1024px) 352px, (min-width: 640px) 50vw, 100vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-300"
+                      style={{ objectPosition: card.imagePosition }}
                     />
                   </div>
                 )}

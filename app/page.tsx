@@ -119,7 +119,8 @@ const featuredGuides = [
       'Find restaurants, cafés, bakeries, ice cream shops and grab & go options. Filter by cuisine, dining style and location.',
     href: '/restaurants',
     image: '/images/articles/zionsville-restaurants-hero.webp',
-    imageAlt: 'A plate of spaghetti topped with meat sauce, grated cheese, and fresh herbs, with warm, softly blurred lights in the background.',
+    imageAlt: 'Dining area at Thai Eatery in Zionsville with brown booth seating, a marble-top table, hanging greenery, and a backlit bar.',
+    imagePosition: 'center top',
   },
   {
     title: 'Indoor Things to Do for Adults Near Zionsville and Indianapolis',
@@ -446,6 +447,7 @@ export default function HomePage() {
                       fill
                       sizes="(min-width: 1024px) 352px, (min-width: 640px) 50vw, 100vw"
                       className="object-cover group-hover:scale-105 transition-transform duration-300"
+                      style={{ objectPosition: guide.imagePosition ?? 'center' }}
                       quality={65}
                     />
                   </div>
