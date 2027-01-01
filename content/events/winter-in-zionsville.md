@@ -1,5 +1,5 @@
 ---
-title: "Winter Events in Zionsville"
+title: "Winter Activities"
 description: "Winter events in Zionsville from late December through March, with Winterfest, Valentine’s events, downtown shopping, concerts, and art exhibitions."
 metaTitle: "Winter in Zionsville 2026–2027: Winter Events"
 metaDescription: "Find winter events in Zionsville, from igloo rentals and luminary walks to Valentine’s events, downtown shopping, concerts, and art exhibitions."
@@ -16,16 +16,7 @@ featured: true
 pinned: true
 draft: false
 tags: [family, arts, indoor, outdoor]
-lastUpdated: "2026-12-29"
-faqs:
-  - q: "When are winter events held in Zionsville?"
-    a: "Winter events in Zionsville take place from late December through March. The Lincoln Lights display at Lincoln Park continues through February 14, 2027."
-  - q: "Are there free winter events in Zionsville?"
-    a: "Lincoln Lights, the luminary walks at Overley-Worman Park and Elm Street Green, and the First Day Bird Hike are free. Noon Year’s Eve and Fireside Nights require paid registration."
-  - q: "Are there winter events for kids in Zionsville?"
-    a: "Noon Year’s Eve at Zionsville Town Hall features a countdown to noon on December 31. The Indianapolis Symphony Orchestra presents The Big Note for children ages 3–7 on January 15."
-  - q: "What Valentine’s events take place in Zionsville?"
-    a: "Valentine’s events in Zionsville feature a couples painting workshop on February 10 and an evening luminary walk at Elm Street Green on February 14."
+lastUpdated: "2026-12-31"
 ---
 
 **Winterfest** continues in Zionsville after Christmas with igloo rentals at Lincoln Park, seasonal light displays, and luminary walks. From late December through March, the winter calendar also features Valentine’s events, downtown shopping, concerts, theater performances, art exhibitions, and painting workshops.
@@ -46,9 +37,13 @@ faqs:
 
 ## Winterfest Events
 
+<!-- ends: 2027-02-14 -->
+
 Zionsville Parks & Recreation’s annual Winterfest continues after Christmas with seasonal light displays, igloo rentals, luminary walks, a puzzle swap, and a New Year’s celebration for children.
 
 ### Lincoln Lights
+
+<!-- ends: 2027-02-14 -->
 
 **Through Sunday, February 14, 2027 · 5:30–11:59 p.m. · Lincoln Park, [100 W. Oak St.](https://maps.app.goo.gl/zKcxidf1e4uVR2UF7) · Free**
 
@@ -60,6 +55,8 @@ The trees and gazebo at Lincoln Park are illuminated each evening through Valent
 
 ### Luminary Walk at Overley-Worman Park
 
+<!-- ends: 2026-12-29 -->
+
 **Tuesday, December 29, 2026 · 6:00–7:30 p.m. · Overley-Worman Park, Shelter A, [6040 Godello Circle](https://maps.app.goo.gl/rNxMFEihmvvQfo9t8) · Free**
 
 Zionsville Parks & Recreation hosts an evening walk along a trail lined with luminaries at Overley-Worman Park. No registration is required.
@@ -69,6 +66,8 @@ Zionsville Parks & Recreation hosts an evening walk along a trail lined with lum
 [↑ Back to schedule](#schedule)
 
 ### Noon Year’s Eve
+
+<!-- ends: 2026-12-31 -->
 
 **Thursday, December 31, 2026 · 11:00 a.m.–1:00 p.m. · Zionsville Town Hall, [1100 W. Oak St.](https://maps.app.goo.gl/bWgSmaKtAMVRLCK29) · Ages 2 and older · Sold Out**
 
@@ -80,6 +79,8 @@ Children celebrate the new year with activities and a countdown to noon. Advance
 
 ### Winterfest Puzzle Competition
 
+<!-- ends: 2027-01-07 -->
+
 **Thursday, January 7, 2027 · 6:00–8:00 p.m. · [COhatch Zionsville](/businesses/cohatch), [75 N. Main St.](https://maps.app.goo.gl/pnRK3S54v94vnoQn8) · Ages 14 and older · Sold Out**
 
 Teams of up to four compete to complete a 500-piece jigsaw puzzle. Registration for all 10 team spots is full.
@@ -90,6 +91,8 @@ Teams of up to four compete to complete a 500-piece jigsaw puzzle. Registration 
 
 ### Zionsville Puzzle Swap
 
+<!-- ends: 2027-01-30 -->
+
 **Saturday, January 30, 2027 · 9:00–11:00 a.m. · Zionsville Town Hall, [1100 W. Oak St.](https://maps.app.goo.gl/yaDKuPDqKpRpmfrf6) · Free general admission**
 
 Participants can drop off gently used jigsaw puzzles at Zionsville Town Hall from January 4 to 27 and receive tickets to exchange for other puzzles on January 30. General admission is free, with a limited early-bird option available for $10.
@@ -99,6 +102,8 @@ Participants can drop off gently used jigsaw puzzles at Zionsville Town Hall fro
 [↑ Back to schedule](#schedule)
 
 ### Fireside Nights
+
+<!-- ends: 2027-02-13 -->
 
 **Friday and Saturday, February 5–6 and 12–13, 2027 · Sessions at 4, 5, 6, and 7 p.m. · Lincoln Park, [100 W. Oak St.](https://maps.app.goo.gl/FNxjRMtQ313cwUmL6)**
 
@@ -112,6 +117,8 @@ Rentals cost $35 for residents and $40 for nonresidents. Registration opens Janu
 
 ### Valentine Luminary Walk
 
+<!-- ends: 2027-02-14 -->
+
 **Sunday, February 14, 2027 · 6:00–7:30 p.m. · Elm Street Green, Lower Shelter, [165 N. Elm St.](https://maps.app.goo.gl/kvSwwKSMmJELEhFS8) · Free**
 
 Luminaries line the walking paths at Elm Street Green on Valentine’s evening. The event is open to all ages, and no registration is required.
@@ -122,7 +129,11 @@ Luminaries line the walking paths at Elm Street Green on Valentine’s evening. 
 
 ## Arts and Creative Workshops
 
+<!-- ends: 2027-02-20 -->
+
 ### First Come, First Hung Art Exhibition
+
+<!-- ends: 2027-02-20 -->
 
 **Saturday, January 23 – Saturday, February 20, 2027 · SullivanMunce Cultural Center, [225 W. Hawthorne St.](https://maps.app.goo.gl/fPXyn4DwpdV7DNq98)**
 
@@ -133,6 +144,8 @@ SullivanMunce Cultural Center’s 45th annual open art exhibition features origi
 [↑ Back to schedule](#schedule)
 
 ### Coffee and Canvas
+
+<!-- ends: 2027-01-26 -->
 
 **Tuesday, January 26, 2027 · 5:00–6:30 p.m. · Zionsville Nature Center · Ages 14 and older**
 
@@ -146,6 +159,8 @@ Registration is $20 for residents and $25 for nonresidents.
 
 ### Coffee and Canvas: Couples Painting
 
+<!-- ends: 2027-02-10 -->
+
 **Wednesday, February 10, 2027 · 5:30–7:00 p.m. · Zionsville Nature Center · Ages 14 and older**
 
 Couples create two complementary paintings inspired by love in nature during this Valentine’s-themed workshop hosted by Zionsville Parks & Recreation.
@@ -158,7 +173,11 @@ Registration is $40 per resident couple and $50 per nonresident couple.
 
 ## Concerts and Performing Arts
 
+<!-- ends: 2027-03-24 -->
+
 ### Zionsville Community High School Performances
+
+<!-- ends: 2027-03-24 -->
 
 The STAR Bank Performing Arts Center hosts student concerts and theater productions throughout the winter, with choral, band, and orchestra concerts scheduled for March.
 
@@ -176,6 +195,8 @@ The STAR Bank Performing Arts Center hosts student concerts and theater producti
 
 ### SFZ Concert Series: Haewon Yang
 
+<!-- ends: 2027-02-21 -->
+
 **Sunday, February 21, 2027 · 4:00 p.m. · St. Francis In-The-Fields Episcopal Church, [1525 Mulberry St.](https://maps.app.goo.gl/mCgkLvwyzUmukJaZ8)**
 
 Pianist Haewon Yang presents *Femmes de légende: A Celebration of Four Women Composers*, a solo recital of works by Florence Price, Clara Schumann, Mel Bonis, and Fanny Mendelssohn Hensel.
@@ -188,6 +209,8 @@ Most concerts in the series are free to the public, with suggested donations of 
 
 ### The Big Note: Indianapolis Symphony Orchestra
 
+<!-- ends: 2027-01-15 -->
+
 **Friday, January 15, 2027 · 11:00–11:30 a.m. · Hussey-Mayfield Memorial Public Library, Zionsville Branch, [250 N. 5th St.](https://maps.app.goo.gl/Z85WzJeNGRQU135N8) · Free · Ages 3–7**
 
 Indianapolis Symphony Orchestra musicians perform *The Big Note*, a musical story about a young boy searching through the orchestra for a note he heard at a concert. No registration is required.
@@ -198,7 +221,11 @@ Indianapolis Symphony Orchestra musicians perform *The Big Note*, a musical stor
 
 ## Downtown Shopping Events
 
+<!-- ends: 2027-03-11 -->
+
 ### Sip, Stroll & Shop: College Spirit
+
+<!-- ends: 2027-03-11 -->
 
 **Thursday, March 11, 2027 · 4:00–8:00 p.m. · [Downtown Zionsville](https://maps.app.goo.gl/KSYAVrP4pJHrcZXS7) · Free**
 
@@ -212,21 +239,29 @@ The event is organized by Main Street Zionsville.
 
 ## Nature Programs and Talks
 
+<!-- ends: 2027-02-04 -->
+
 ### First Day Bird Hike
 
-**Friday, January 1, 2027 · 10:30 a.m.–noon · Carpenter Nature Preserve · Free · Ages 12 and older**
+<!-- ends: 2027-01-01 -->
+
+**Friday, January 1, 2027 · 10:30 a.m.–noon · Carpenter Nature Preserve · Free · Ages 12 and older · Sold Out**
 
 Local birders lead a New Year’s Day hike at Carpenter Nature Preserve to observe winter birds.
 
-[Register for the hike](https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=30169).
+[View hike details](https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=30169).
 
 [↑ Back to schedule](#schedule)
 
 ### Birds and Brews: Mating Rituals
 
+<!-- ends: 2027-02-04 -->
+
 **Thursday, February 4, 2027 · 6:00–8:00 p.m. · COhatch Zionsville, [75 N. Main St.](https://maps.app.goo.gl/pnRK3S54v94vnoQn8) · Ages 21 and older**
 
 Zionsville Parks & Recreation hosts an evening discussion on wildlife courtship rituals, with drinks from Klooz Brews.
+
+Registration is $25 for residents and $35 for nonresidents. The first drink is included.
 
 [View program details](https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=30154).
 
@@ -234,7 +269,11 @@ Zionsville Parks & Recreation hosts an evening discussion on wildlife courtship 
 
 ## Community Events
 
+<!-- ends: 2027-02-26 -->
+
 ### Groundhog 7-Miler/5-Miler
+
+<!-- ends: 2027-02-07 -->
 
 **Sunday, February 7, 2027 · 1:00 p.m. · Zionsville Community High School, [1000 Mulberry St.](https://maps.app.goo.gl/UMqqh2HAWPfm54fz8) · Free**
 
@@ -246,7 +285,9 @@ Hosted by Indy Runners, the five- and seven-mile races start at Zionsville Commu
 
 ### ZEF Trivia Night
 
-**Friday, February 26, 2027**
+<!-- ends: 2027-02-26 -->
+
+**Friday, February 26, 2027 · Time TBD · Location TBD**
 
 Teams compete in the Zionsville Education Foundation’s fourth annual trivia night, a fundraiser supporting educational programs and grants for Zionsville Community Schools.
 

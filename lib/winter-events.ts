@@ -109,7 +109,7 @@ export const EVENTS: WinterEvent[] = [
     organizer: 'Zionsville Parks & Recreation',
     venue: 'Carpenter Nature Preserve',
     summary:
-      'Local birders lead a New Year\u2019s Day hike to observe winter birds at Carpenter Nature Preserve.',
+         'Sold out \u00b7 Local birders lead a New Year\u2019s Day hike to observe winter birds at Carpenter Nature Preserve.',
   },
   {
     name: 'Winterfest Puzzle Competition',
@@ -139,7 +139,7 @@ export const EVENTS: WinterEvent[] = [
     anchor: 'zionsville-community-high-school-performances',
     dates: ['2027-01-21'],
     types: ['Performances'],
-    admission: 'unknown',
+    admission: 'ticketed',
     time: '6:30 p.m.',
     venue: 'STAR Bank Performing Arts Center',
     summary:
@@ -197,7 +197,7 @@ export const EVENTS: WinterEvent[] = [
     anchor: 'birds-and-brews-mating-rituals',
     dates: ['2027-02-04'],
     types: ['Outdoors & Nature'],
-    admission: 'unknown',
+    admission: 'ticketed',
     time: '6:00\u20138:00 p.m.',
     organizer: 'Zionsville Parks & Recreation',
     venue: 'COhatch Zionsville',
@@ -235,6 +235,7 @@ export const EVENTS: WinterEvent[] = [
     dates: ['2027-02-06'],
     types: ['Performances'],
     admission: 'unknown',
+    time: 'Time TBD',
     venue: 'STAR Bank Performing Arts Center',
     organizer: 'Zionsville Show Choirs',
     summary:
@@ -295,6 +296,8 @@ export const EVENTS: WinterEvent[] = [
     dates: ['2027-02-26'],
     types: ['Community & Fundraisers'],
     admission: 'unknown',
+    time: 'Time TBD',
+    venue: 'Location TBD',
     organizer: 'Zionsville Education Foundation',
     summary:
       'Teams compete in a trivia fundraiser supporting educational grants for Zionsville Community Schools.',
@@ -344,7 +347,7 @@ export const EVENTS: WinterEvent[] = [
     anchor: 'zionsville-community-high-school-performances',
     dates: ['2027-03-24'],
     types: ['Performances'],
-    admission: 'unknown',
+    admission: 'ticketed',
     time: '7:00 p.m.',
     venue: 'STAR Bank Performing Arts Center',
     organizer: 'Zionsville Community High School',

@@ -3,6 +3,7 @@ import Image from 'next/image'
 import { eventHref, formatOccurrenceList, formatRunDates } from '@/lib/content'
 import type { WeekendItem } from '@/lib/weekend'
 import type { EventMeta } from '@/types'
+import BeehiivForm, { NEWSLETTER_HEADING, NEWSLETTER_DESCRIPTION } from '@/components/BeehiivForm'
 
 /** Listing rows shared by the This Weekend and Today pages. */
 
@@ -63,10 +64,24 @@ export function ItemList({ items }: { items: WeekendItem[] }) {
   )
 }
 
-/** The "Coming Up Next" section: featured events after the listed dates. */
-export function ComingUpList({ events }: { events: EventMeta[] }) {
-  if (events.length === 0) return null
+/** Newsletter sign-up under Coming Up Next on This Weekend and Today. */
+function NewsletterBox() {
   return (
+    <BeehiivForm
+      form="slim"
+      heading={NEWSLETTER_HEADING}
+      description={NEWSLETTER_DESCRIPTION}
+      className="mt-4 mb-10"
+    />
+  )
+}
+
+/** The "Coming Up Next" section: featured events after the listed dates,
+ *  followed by the newsletter sign-up. */
+export function ComingUpList({ events }: { events: EventMeta[] }) {
+  if (events.length === 0) return <NewsletterBox />
+  return (
+    <>
     <section className="mt-4 mb-10">
       <h2 className="font-display text-2xl text-stone-800 mb-4">Coming Up Next</h2>
       <ul className="divide-y divide-stone-100 border border-stone-200 rounded-lg bg-white overflow-hidden">
@@ -104,6 +119,8 @@ export function ComingUpList({ events }: { events: EventMeta[] }) {
         ))}
       </ul>
     </section>
+    <NewsletterBox />
+    </>
   )
 }
 

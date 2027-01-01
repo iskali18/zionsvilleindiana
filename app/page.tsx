@@ -497,7 +497,7 @@ export default function HomePage() {
                   className="group inline-block"
                 >
                   <h2 className="font-display text-3xl text-stone-900 group-hover:text-brick-600 transition-colors leading-tight mb-4">
-                    Winter Events in Zionsville
+                    Winter Activities
                   </h2>
                 </Link>
                 <p className="text-stone-700 leading-relaxed mb-6">
