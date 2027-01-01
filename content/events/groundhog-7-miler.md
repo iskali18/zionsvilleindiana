@@ -18,7 +18,7 @@ imageAlt: "Rear view of a group of runners in colorful athletic clothing and run
 featured: true
 draft: false
 tags: [race, free, outdoor]
-lastUpdated: "2026-12-22"
+lastUpdated: "2026-12-31"
 faqs:
   - q: "When is the Groundhog 7-Miler/5-Miler in 2027?"
     a: "The race takes place on Sunday, February 7, 2027, from 1–3 p.m. Both distances start and finish at Zionsville Community High School."
@@ -46,6 +46,8 @@ The Groundhog 7-Miler/5-Miler is a free annual winter run and walk in Zionsville
 - Participants on the 7-mile route must maintain a pace of 14 minutes per mile or faster.
 
 </div>
+
+<!-- SEASONAL_STRIP -->
 
 ## Event Details
 

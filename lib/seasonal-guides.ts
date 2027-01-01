@@ -131,7 +131,6 @@ export const SEASONAL_GUIDES: SeasonalGuide[] = [
     navLabel: 'Winter Events in Zionsville',
     title: 'Winter Events in Zionsville',
     season: 'winter',
-    pinned: true,
     blurb: 'Winterfest, Valentine\u2019s events, concerts, and more from late December through March.',
     from: '2026-12-21',
     to: '2027-03-24',
@@ -197,7 +196,7 @@ export function navGuides(today: Date): { label: string; href: string }[] {
 export const SEASON_LABELS: Record<Season, Record<StripKind, string>> = {
   fall: {
     listing: 'Planning the season?',
-    event: 'Explore fall in Zionsville',
+    event: 'Explore things to do this fall',
     schoolBreak: 'Looking for things to do this fall?',
   },
   holiday: {
@@ -207,19 +206,26 @@ export const SEASON_LABELS: Record<Season, Record<StripKind, string>> = {
   },
   winter: {
     listing: 'Planning the season?',
-    event: 'Explore winter in Zionsville',
+    event: 'Explore things to do this winter',
     schoolBreak: 'Looking for things to do this winter?',
   },
   spring: {
     listing: 'Planning the season?',
-    event: 'Explore spring in Zionsville',
+    event: 'Explore things to do this spring',
     schoolBreak: 'Looking for things to do this spring?',
   },
   summer: {
     listing: 'Planning the season?',
-    event: 'Explore summer in Zionsville',
+    event: 'Explore things to do this summer',
     schoolBreak: 'Making plans for summer?',
   },
+}
+
+/** Illustration at the left of the strip on event pages, by season. Marks the
+ *  strip as separate from the event's own details. A season with no image
+ *  shows the strip without one. */
+export const SEASON_IMAGES: Partial<Record<Season, string>> = {
+  winter: '/images/seasonal-strip-winter-cocoa-mug-240w.webp',
 }
 
 /** The label for a set of live guides. When guides from two seasons overlap,

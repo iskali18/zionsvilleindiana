@@ -22,7 +22,7 @@ imageAlt: "Seven ornate gold frames displaying colorful landscapes, a cardinal, 
 hero_position: "center 85%"
 featured: true
 tags: [art, family]
-lastUpdated: "2026-12-22"
+lastUpdated: "2026-12-31"
 faqs:
   - q: "When is First Come, First Hung 2027?"
     a: "The exhibition runs January 23 through February 20, 2027, at SullivanMunce Cultural Center during regular gallery hours. An opening reception takes place Saturday, January 23, from 10 a.m. to noon."
@@ -45,6 +45,8 @@ faqs:
 - Artists of all ages and skill levels can enter, and entry is free for artists ages 17 and younger.
 
 </div>
+
+<!-- SEASONAL_STRIP -->
 
 ## Event Details
 

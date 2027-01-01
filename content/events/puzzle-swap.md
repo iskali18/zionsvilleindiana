@@ -14,7 +14,7 @@ image: /images/events/puzzle-swap-zionsville.webp
 imageAlt: "Close-up overhead view of scattered colorful cardboard jigsaw puzzle pieces in shades of blue, orange, yellow, and green"
 featured: true
 tags: [family, indoor]
-lastUpdated: "2026-11-15"
+lastUpdated: "2026-12-31"
 faqs:
   - q: "When is the 2027 Zionsville Puzzle Swap?"
     a: "The Zionsville Puzzle Swap takes place Saturday, January 30, 2027, at Zionsville Town Hall. General admission runs from 9 to 11 a.m., with early-bird access from 8 to 8:45 a.m."
@@ -34,6 +34,8 @@ faqs:
 - More than 1,700 puzzles were exchanged during the 2026 event.
 
 </div>
+
+<!-- SEASONAL_STRIP -->
 
 ## Event Details
 

@@ -20,7 +20,7 @@ imageAlt: "Close-up of a wooden violin and a polished brass alto saxophone resti
 hero_position: "center 42%"
 featured: true
 tags: [music, indoor]
-lastUpdated: "2026-12-18"
+lastUpdated: "2026-12-31"
 faqs:
   - q: "When is the SFORZANDO Concert Series?"
     a: "The 2026–2027 SFORZANDO Concert Series continues with Sunday concerts at 4:00 p.m. on February 21 and April 25, 2027."
@@ -47,6 +47,8 @@ The 2026–2027 concert season continues through April with performances featuri
 - **Most concerts are free to the public.** Suggested donations are $15 per person or $30 per family.
 
 </div>
+
+<!-- SEASONAL_STRIP -->
 
 ## Event Overview
 

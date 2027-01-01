@@ -20,6 +20,9 @@ const API_KEY = process.env.GOOGLE_CALENDAR_API_KEY!
 const CALENDAR_ID = process.env.GOOGLE_CALENDAR_ID!
 const BASE = 'https://www.googleapis.com/calendar/v3'
 
+/** Links for entries that don't have one in the calendar itself. New entries
+ *  don't need a line here: put the link in the entry's description in Google
+ *  Calendar, on its own line, and the site picks it up (see linkFrom). */
 const OFFICIAL_URLS: Record<string, string> = {
   'stories in the park': 'https://www.zionsvillelions.com/',
   'pizza party friday at mulberry fields': 'https://www.facebook.com/events/1655763592306236',
@@ -37,6 +40,19 @@ const OFFICIAL_URLS: Record<string, string> = {
   'owl prowl at carpenter nature preserve': 'https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=30009',
   'fall campfire at carpenter nature preserve': 'https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=30150',
   'zchs fall musical': 'https://zionsvillepac.ludus.com/index.php?sections=events',
+  'first day bird hike': 'https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=30169',
+  'winterfest puzzle competition': 'https://www.zionsville-in.gov/742/Puzzle-Swap',
+  'the big note: indianapolis symphony orchestra': 'https://www.indianapolissymphony.org/event/teddy-bear-the-big-note-zionsville-library/',
+  'mr zionsville': 'https://zionsvillepac.ludus.com/',
+  'mr. zionsville': 'https://zionsvillepac.ludus.com/',
+  'coffee and canvas': 'https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=30167',
+  'one acts': 'https://zionsvillepac.ludus.com/',
+  'birds and brews: mating rituals': 'https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=30154',
+  'coffee and canvas: couples painting': 'https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=30168',
+  'valentine luminary walk': '/events/luminary-walks-elm-street-green',
+  'winter choral concert': 'https://zionsvillepac.ludus.com/',
+  'winter band concert': 'https://zionsvillepac.ludus.com/',
+  'winter orchestra concert': 'https://zionsvillepac.ludus.com/',
 }
 
 /** Calendar titles are typed by hand, so an apostrophe may arrive curly or
@@ -45,6 +61,52 @@ const OFFICIAL_URLS: Record<string, string> = {
  *  OFFICIAL_URLS use a straight apostrophe. */
 function titleKey(summary?: string): string {
   return (summary ?? '').trim().toLowerCase().replace(/[\u2018\u2019]/g, "'")
+}
+
+/** Google Calendar saves descriptions as HTML or plain text. Gives back plain
+ *  lines, with each link written out as its address. */
+function descriptionLines(description?: string): string[] {
+  return (description ?? '')
+    .replace(/<a\b[^>]*?href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/gi, (_, href: string, text: string) => {
+      const label = text.replace(/<[^>]*>/g, '').trim()
+      return !label || /^(https?:\/\/|www\.)/i.test(label) ? href : `${label} ${href}`
+    })
+    .replace(/<br\s*\/?>|<\/(p|div|li)>/gi, '\n')
+    .replace(/<[^>]*>/g, '')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .split('\n')
+    .map((line) => line.trim())
+    .filter(Boolean)
+}
+
+/** The first web address in an entry's description. */
+function linkFrom(description?: string): string | undefined {
+  const url = descriptionLines(description)
+    .join('\n')
+    .match(/https?:\/\/[^\s<>"]+/i)?.[0]
+    .replace(/[.,;:!?)\]]+$/, '')
+  if (!url) return undefined
+  // Google sometimes wraps pasted links in its own redirect address.
+  try {
+    const parsed = new URL(url)
+    if (/(^|\.)google\.com$/.test(parsed.hostname) && parsed.pathname === '/url') {
+      return parsed.searchParams.get('q') ?? url
+    }
+  } catch {
+    return undefined
+  }
+  return url
+}
+
+/** The description without web addresses, so a link pasted into the calendar
+ *  isn't also printed as text on the page. */
+function textFrom(description?: string): string | undefined {
+  const text = descriptionLines(description)
+    .map((line) => line.replace(/https?:\/\/[^\s<>"]+/gi, '').trim())
+    .filter((line) => /[a-z0-9]/i.test(line))
+    .join(' ')
+  return text || undefined
 }
 
 /** Fetches calendar entries between two ISO timestamps, one entry per
@@ -90,7 +152,7 @@ async function fetchCalendarEvents(
     return {
       id: item.id,
       title: item.summary ?? 'Untitled Event',
-      description: item.description ?? undefined,
+      description: textFrom(item.description),
       location: item.location ?? undefined,
       startDate: isAllDay ? item.start.date : item.start.dateTime,
       endDate: isAllDay ? item.end?.date : item.end?.dateTime,
@@ -112,7 +174,7 @@ async function fetchCalendarEvents(
         : undefined,
       isAllDay,
       htmlLink: item.htmlLink ?? '#',
-      officialUrl: OFFICIAL_URLS[titleKey(item.summary)] ?? undefined,
+      officialUrl: linkFrom(item.description) ?? OFFICIAL_URLS[titleKey(item.summary)],
     }
   })
 }

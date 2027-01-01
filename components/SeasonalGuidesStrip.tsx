@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { activeGuides, labelFor, type StripKind } from '@/lib/seasonal-guides'
+import { activeGuides, labelFor, SEASON_IMAGES, type StripKind } from '@/lib/seasonal-guides'
 
 interface Props {
   /** What kind of page this is. Picks the lead-in text for whichever season is
@@ -69,6 +69,41 @@ export default function SeasonalGuidesStrip({
             </span>
           ))}
         </p>
+      </div>
+    )
+  }
+
+  /* Event pages: one seasonal illustration on the left and the newsletter
+     form's gradient, so the strip reads as separate from the event details.
+     Computers: image, title and links in three columns, centered vertically.
+     Tablets: title above the links. Phones: everything stacked. The image is
+     decorative, so its alt text is empty. */
+  const image = kind === 'event' ? SEASON_IMAGES[guides[0].season] : undefined
+
+  if (image) {
+    // Two lines on computers and phones, e.g. "Explore things to do / this winter".
+    const [lineOne, lineTwo] = heading.split(/\s(?=this\s)/i)
+    return (
+      <div
+        className={`${className} bg-gradient-to-r from-[#fbf8f1] via-[#f7f5ec] to-village-100 border border-village-200 rounded-lg px-6 py-4 not-prose print:hidden`}
+      >
+        <div className="flex flex-col gap-x-8 gap-y-3 sm:flex-row sm:items-center">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={image}
+            alt=""
+            width={120}
+            height={96}
+            className="mx-auto block h-24 w-[120px] shrink-0 object-contain sm:mx-0"
+          />
+          <div className="flex min-w-0 flex-col gap-x-8 gap-y-2.5 lg:flex-row lg:items-center">
+            <p className="m-0 shrink-0 text-lg font-semibold leading-snug text-stone-800">
+              {lineOne}
+              {lineTwo && <> <span className="block sm:inline lg:block">{lineTwo}</span></>}
+            </p>
+            <p className="m-0 flex flex-col items-start gap-y-2.5 text-sm">{links}</p>
+          </div>
+        </div>
       </div>
     )
   }

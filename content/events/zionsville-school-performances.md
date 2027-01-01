@@ -15,12 +15,14 @@ cardPosition: 6
 cardBadge: "School Events"
 draft: false
 tags: [music, family, indoor]
-lastUpdated: "2026-12-29"
+lastUpdated: "2026-12-31"
 ---
 
 Students across Zionsville Community Schools perform in band, choir, and orchestra concerts, musicals, and plays throughout the school year. The schedule also features jazz ensembles, show choirs, and winter guard competitions.
 
 Some performance details are not yet available, and schedules may change. Check with the school or venue closer to the performance date to confirm times and admission requirements.
+
+<!-- SEASONAL_STRIP -->
 
 ## School Performance Schedule
 

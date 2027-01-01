@@ -19,7 +19,7 @@ imageAlt: "Exterior of Zionsville Community High School with the large Z emblem,
 photoCredit: "© ZionsvilleIndiana.com"
 featured: true
 tags: [civic, free, indoor]
-lastUpdated: "2026-12-15"
+lastUpdated: "2026-12-31"
 faqs:
   - q: "When is the 2027 ZCS State of the Schools?"
     a: "The 2027 ZCS State of the Schools is Wednesday, October 27, 2027. Doors open at 8:00 a.m. and the program begins at 8:30 a.m., running until about 9:30 a.m."
@@ -38,6 +38,8 @@ faqs:
 ---
 
 The 2027 ZCS State of the Schools presentation takes place on Wednesday, October 27, at The Cardinal Room at Golf Club of Indiana. Presented in partnership by the Zionsville Chamber of Commerce, Zionsville Community Schools, and the Zionsville Education Foundation, the free community event features updates from district leadership followed by a live Q&A.
+
+<!-- SEASONAL_STRIP -->
 
 ## Event Details
 

@@ -18,7 +18,7 @@ hero_position: "center 45%"
 mapEmbedUrl: "https://www.google.com/maps/d/embed?mid=1z0IVCRW4QJExI1aa_wvOZ1LwYXDkzNA&ehbc=2E312F"
 featured: true
 tags: [family, outdoor]
-lastUpdated: "2026-12-18"
+lastUpdated: "2026-12-31"
 faqs:
   - q: "When is Fireside Nights at Lincoln Park?"
     a: "Fireside Nights takes place February 5, 6, 12, and 13, 2027, with 45-minute igloo rentals starting at 4, 5, 6, and 7 p.m."
@@ -38,6 +38,8 @@ faqs:
 - Each rental lasts 45 minutes, with four reservation times available on each event date.
 
 </div>
+
+<!-- SEASONAL_STRIP -->
 
 ## Event Details
 
