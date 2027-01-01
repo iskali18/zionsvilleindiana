@@ -77,17 +77,15 @@ function Address({ l, className = '' }: { l: RestaurantLocation; className?: str
   )
 }
 
-/** Filters and results for /restaurants. Cuisine and Dining Style always show;
- *  Area opens under "More filters". Results are a plain list on phones and
+/** Filters and results for /restaurants. Cuisine, Dining Style and Area sit
+ *  in one row; on phones, Area has its own row below. Results are a plain list on phones and
  *  a table from the md breakpoint up. Only one of the two is ever displayed, so
  *  screen readers meet each location once. */
 export default function RestaurantDirectory() {
   const [selected, setSelected] = useState(NO_SELECTIONS)
-  const [showMore, setShowMore] = useState(false)
   const countRef = useRef<HTMLParagraphElement>(null)
 
   const rows = useMemo(() => filterLocations(selected), [selected])
-  const hiddenActive = MORE_FILTERS.filter((f) => selected[f.key].length > 0).length
   const filtering = Object.values(selected).some((values) => values.length > 0)
 
   const clear = () => {
@@ -120,34 +118,9 @@ export default function RestaurantDirectory() {
 
   return (
     <section aria-label="Restaurant directory" className="mt-5">
-      <div className="grid grid-cols-2 items-start gap-x-4 gap-y-3 md:grid-cols-[190px_190px]">
+      <div className="mb-3 grid grid-cols-2 items-start gap-x-4 gap-y-3 md:grid-cols-[190px_190px_230px]">
         {filterControls(PRIMARY_FILTERS)}
-      </div>
-
-      <button
-        type="button"
-        onClick={() => setShowMore((v) => !v)}
-        aria-expanded={showMore}
-        aria-controls="more-filters"
-        className="inline-flex min-h-[44px] items-center gap-1.5 text-sm font-medium text-brick-600 hover:text-brick-700"
-      >
-        More filters{hiddenActive > 0 && ` (${hiddenActive})`}
-        <svg
-          aria-hidden="true"
-          viewBox="0 0 16 16"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.75"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          className={`h-3.5 w-3.5 transition-transform ${showMore ? 'rotate-180' : ''}`}
-        >
-          <path d="M3.5 6 8 10.5 12.5 6" />
-        </svg>
-      </button>
-
-      <div id="more-filters" hidden={!showMore}>
-        <div className="grid grid-cols-1 pb-3 md:grid-cols-[190px]">{filterControls(MORE_FILTERS)}</div>
+        <div className="col-span-2 md:col-span-1">{filterControls(MORE_FILTERS)}</div>
       </div>
 
       <div className="flex flex-wrap items-center gap-x-4 text-sm text-stone-600">

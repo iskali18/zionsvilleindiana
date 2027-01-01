@@ -9,7 +9,7 @@ hubOrder: 110
 draft: false
 hero_image: /images/articles/indoor-things-to-do-kids-hero.webp
 hero_position: "center 25%"
-lastUpdated: "2026-12-06"
+lastUpdated: "2026-12-31"
 ctas:
   - label: See all Zionsville events
     href: /events
@@ -17,7 +17,7 @@ faqs:
   - q: "What are some indoor things to do with young kids near Zionsville?"
     a: "Options near Zionsville and Indianapolis include indoor playgrounds such as Build It Playground, Kids Empire, The Busy Bee Play Cafe, and Dig Dig for Kids; sensory play spaces such as Prana Play and We Rock the Spectrum; The Children’s Museum of Indianapolis; bowling at Pinheads; rides and go-karts at Malibu Jack’s; and classes in music, dance, art, gymnastics, cooking, and martial arts."
   - q: "Are there free indoor play places for kids near Zionsville?"
-    a: "Yes. The Hideout in Brownsburg and The Park at Traders Point in Whitestown are free indoor playgrounds. Hussey-Mayfield Memorial Public Library, Carmel Clay Public Library, Westfield Washington Public Library, Lebanon Public Library, and Brownsburg Public Library offer free children’s programs. The Carmel Clay History Museum offers free admission through 2026 and free storytimes, and its children’s play area costs $1 per child. At Hoosier Heights in Carmel, children 5 and under climb free."
+    a: "Yes. The Hideout in Brownsburg and The Park at Traders Point in Whitestown are free indoor playgrounds. Hussey-Mayfield Memorial Public Library, Carmel Clay Public Library, Westfield Washington Public Library, Lebanon Public Library, and Brownsburg Public Library offer free children’s programs. The Carmel Clay History Museum offers free storytimes, and its children’s play area costs $1 per child. At Hoosier Heights in Carmel, children 5 and under climb free."
   - q: "Which indoor play places near Zionsville have areas for babies and toddlers?"
     a: "The Busy Bee Play Cafe, Kids Empire, The Hideout, The Park at Traders Point, and the Monon Community Center all have separate areas for babies or toddlers, and Build It Playground has a soft-play area for babies under 1."
   - q: "Where can toddlers take classes near Zionsville?"
@@ -211,7 +211,7 @@ Playscape, a gallery exclusively for children 5 and under, has water and sand ta
 **Museum · Recommended ages 1–8**  
 **Location:** [211 1st St. SW, Carmel, IN 46032](https://maps.app.goo.gl/QF2SkHEyqH2sM6MX7)
 
-The third floor of the Carmel Clay History Museum is a children’s play area with history-themed playhouses, including a pioneer log cabin, a bank with cash registers and play money, and an ice cream shop modeled on Carmel’s original Dairy Queen. The area also has Lincoln Logs, train tracks, a child-size basketball goal, and storybooks, and historical exhibits fill the rest of the museum. Museum admission is free through 2026, and the museum hosts free storytimes. The children’s play area costs $1 per child for ages 1 and older, and children must be accompanied by an adult.
+The third floor of the Carmel Clay History Museum is a children’s play area with history-themed playhouses, including a pioneer log cabin, a bank with cash registers and play money, and an ice cream shop modeled on Carmel’s original Dairy Queen. The area also has Lincoln Logs, train tracks, a child-size basketball goal, and storybooks, and historical exhibits fill the rest of the museum. The museum hosts free storytimes. The children’s play area costs $1 per child for ages 1 and older, and children must be accompanied by an adult.
 
 [Visit Carmel Clay History Museum →](https://carmelclayhistory.org/)
 

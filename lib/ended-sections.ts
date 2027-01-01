@@ -14,8 +14,12 @@
  *  happen that year; the year is in the sentence. The custom text can't contain
  *  two hyphens in a row, since that would end the HTML comment.
  *
- *  The article and event pages revalidate every hour, so a box appears within
- *  an hour of the date passing, with no push needed. */
+ *  Event pages (Winter Activities, for example) use the same tags, but there
+ *  the whole section is left out once its date has passed (see
+ *  hideEndedSections).
+ *
+ *  The article and event pages revalidate every hour, so the change shows
+ *  within an hour of the date passing, with no push needed. */
 
 const MONTHS = [
   'January', 'February', 'March', 'April', 'May', 'June',
@@ -62,4 +66,35 @@ export function markEndedSections(html: string): string {
   const swap = (tag: string, iso: string, text?: string) =>
     iso < today ? endedBox(iso, text) : tag
   return html.replace(WRAPPED, swap).replace(BARE, swap)
+}
+
+/** A heading, an "ends" tag right under it, or a template marker such as
+ *  NEWSLETTER, which is never part of a section. */
+const PIECE = new RegExp(
+  String.raw`<h([1-6])\b[^>]*>[\s\S]*?<\/h\1>(?:\s*(?:<p>\s*)?` + TAG + `)?|<!-- [A-Z_]+ -->`,
+  'g'
+)
+
+/** For event pages: leaves out every section whose "ends" date has passed,
+ *  from its heading to the next heading of the same or a higher level. A tag
+ *  under an H2 covers its H3s too. */
+export function hideEndedSections(html: string): string {
+  const today = indianaTodayIso()
+  let out = ''
+  let from = 0
+  let hiding = 0 // heading level of the section being left out, or 0
+
+  for (const m of html.matchAll(PIECE)) {
+    const level = m[1] ? Number(m[1]) : 0
+    if (hiding) {
+      if (level > hiding) continue
+      from = m.index
+      hiding = 0
+    }
+    if (level && m[2] && m[2] < today) {
+      out += html.slice(from, m.index)
+      hiding = level
+    }
+  }
+  return hiding ? out : out + html.slice(from)
 }

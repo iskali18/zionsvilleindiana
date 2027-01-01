@@ -28,11 +28,11 @@ const faqs = [
   },
   {
     q: 'When is the Zionsville Farmers Market?',
-    a: 'The 2026 Zionsville Farmers Market season ran every Saturday from May 16 through September 26, 8:00–11:30 AM, at 340 S Main Street in the Village. The 2027 dates will be added here once they are announced.',
+    a: 'The Zionsville Farmers Market takes place on Saturday mornings from May through September at 340 S Main Street in the Village. 2027 dates: TBD.',
   },
   {
     q: 'When is the Zionsville Fall Festival?',
-    a: 'The 2026 Zionsville Fall Festival was held September 11–13 at Lions Park, 11053 Sycamore Street. The 2027 dates will be added here once they are announced.',
+    a: 'The Zionsville Fall Festival takes place in September at Lions Park, 11053 Sycamore Street. 2027 dates: TBD.',
   },
   {
     q: 'What is the Village in Zionsville?',

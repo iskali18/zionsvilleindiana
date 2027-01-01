@@ -1,42 +1,116 @@
 ---
 title: "Party in the Park"
-description: "Zionsville's free annual end-of-school-year celebration at Mulberry Fields Park, 2026: Thursday, May 28. Games, splash pad, food trucks, live DJ, the nature center, and Touch-a-Truck with Zionsville Fire and Police."
-metaTitle: "Party in the Park: Zionsville's End-of-School Celebration at Mulberry Fields"
-metaDescription: "Party in the Park is Zionsville's free annual end-of-school celebration at Mulberry Fields Park. 2026: Thursday, May 28, 3–6 PM. Splash pad, live DJ, food trucks, Touch-a-Truck, Nature Center."
+description: "A free end-of-school-year celebration at Mulberry Fields Park with a splash pad, live DJ, food trucks, and Touch-a-Truck."
+metaTitle: "Party in the Park 2027 | May 26 at Mulberry Fields Park"
+metaDescription: "Party in the Park is Wednesday, May 26, 2027, from 3–6 p.m. at Mulberry Fields Park in Zionsville, with a splash pad, live DJ, food trucks, and Touch-a-Truck."
 eventType: annual
-startDate: "2026-05-28"
-location: "Mulberry Fields Park, Zionsville"
-address: "9645 Whitestown Rd"
-externalUrl: "https://www.zionsville-in.gov/746/Party-in-the-Park"
-image: /images/events/zionsville-party-in-the-park.jpg
-imageAlt: "Children playing at Mulberry Fields Park splash pad during Zionsville's Party in the Park"
-featured: false
+startDate: "2027-05-26"
+endDate: "2027-05-26"
+startDateTime: "2027-05-26T15:00:00-04:00"
+endDateTime: "2027-05-26T18:00:00-04:00"
+location: "Mulberry Fields Park"
+address: "9645 Whitestown Road"
+externalUrl: "https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=29939"
+image: /images/events/party-in-the-park-zionsville.webp
+imageAlt: "Visitors walk past a row of colorful vendor tents and tables lining a concrete park pathway, with a red feather flag reading “Celebrating 40 Years” in the foreground and trees under a blue sky in the background."
+featured: true
+draft: false
 tags: [family, kids, outdoor, free, summer]
-lastUpdated: "2026-06-02"
+lastUpdated: "2027-01-01"
 faqs:
-  - q: "When is Party in the Park 2026?"
-    a: "Thursday, May 28, 2026 from 3:00 PM to 6:00 PM at Mulberry Fields Park."
-  - q: "Where is Party in the Park held?"
-    a: "Mulberry Fields Park in Zionsville, Indiana."
+  - q: "When is Party in the Park 2027?"
+    a: "Party in the Park is Wednesday, May 26, 2027, from 3:00 to 6:00 p.m. at Mulberry Fields Park."
   - q: "Is Party in the Park free?"
-    a: "Yes, attendance is free. Food trucks operate independently and accept their own payment."
-  - q: "Who hosts Party in the Park?"
-    a: "The event is hosted by Zionsville Parks and Recreation, the Zionsville Nature Center, and the Town of Zionsville."
-  - q: "What activities are at Party in the Park?"
-    a: "Games and activities, the Mulberry Fields splash pad, a live DJ, food trucks, a special appearance by the Zionsville Nature Center, and a Touch-a-Truck experience with the Zionsville Fire and Police Departments."
-  - q: "Should I bring swimsuits for the splash pad?"
-    a: "Yes — kids can cool off at the Mulberry Fields splash pad, so swimsuits, towels, and a change of clothes are recommended."
-  - q: "Is there parking at Mulberry Fields Park?"
-    a: "Yes, Mulberry Fields Park has its own parking lot. Arrive early for the closest spots. Overflow parking is available at neighboring Zionsville Middle School after school pickup hours only, which typically clears after 4:15 PM (school dismissal is at 3:45 PM, when the lot is extremely busy)."
+    a: "Yes. Admission is free, and no registration is required. Food trucks charge for food and drinks."
 ---
 
-<!-- Zone 1 — scannable quick facts -->
+Party in the Park is a free, end-of-school-year celebration at Mulberry Fields Park, organized by Zionsville Parks and Recreation. The event takes place on the last day of school, with games, a live DJ, food trucks, and the Mulberry Fields Splash Pad.
+
+<!-- SEASONAL_STRIP -->
+
+## Event Details
+
+| Detail | Information |
+| :--- | :--- |
+| **Date & Time** | Wednesday, May 26, 2027 · 3:00–6:00 p.m. |
+| **Location** | Mulberry Fields Park · [9645 Whitestown Road, Zionsville, IN 46077](https://maps.app.goo.gl/XToiwCx1f332A9R67) |
+| **Admission** | Free · Drop-in |
+
+## Activities
+
+- **Games and activities**
+- **Mulberry Fields Splash Pad**
+- **Live DJ**
+- **Zionsville Nature Center** special appearance
+- **Touch-a-Truck**, where children can see and climb on large vehicles
+- **Food trucks**, with food for purchase
+
+Swimsuits, towels, and a change of clothes are recommended for children using the splash pad.
+
+<div class="mt-6 mb-2 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-8">
+  <figure class="m-0">
+    <a href="/images/events/party-in-the-park-1.webp" target="_blank" rel="noopener noreferrer" class="block">
+      <div class="relative aspect-[4/3]">
+        <img src="/images/events/party-in-the-park-1.webp" alt="Families browse a row of vendor tents and tables along a concrete park pathway, with bicycles parked on the grass in the foreground and red feather flags for Uncle Bill’s Pet Centers rising near the crowd." loading="lazy" class="absolute inset-0 w-full h-full m-0 object-cover rounded-lg shadow-sm cursor-zoom-in" />
+      </div>
+    </a>
+    <figcaption class="text-sm text-stone-600 italic mt-2">Attendees gather around community and local business booths along the pathway.</figcaption>
+  </figure>
+  <figure class="m-0">
+    <a href="/images/events/party-in-the-park-2.webp" target="_blank" rel="noopener noreferrer" class="block">
+      <div class="relative aspect-[4/3]">
+        <img src="/images/events/party-in-the-park-2.webp" alt="Families and children walk through a parking lot to view large parked vehicles, including a white concrete mixer, yellow construction loaders, and a police SUV with two officers standing nearby." loading="lazy" class="absolute inset-0 w-full h-full m-0 object-cover rounded-lg shadow-sm cursor-zoom-in" />
+      </div>
+    </a>
+    <figcaption class="text-sm text-stone-600 italic mt-2">A touch-a-truck area lets kids get a closer look at heavy equipment and police vehicles.</figcaption>
+  </figure>
+  <figure class="m-0">
+    <a href="/images/events/party-in-the-park-3.webp" target="_blank" rel="noopener noreferrer" class="block">
+      <div class="relative aspect-[4/3]">
+        <img src="/images/events/party-in-the-park-3.webp" alt="Children play among colorful green, yellow, orange, and red spray features at a sunny park splash pad while parents watch from shaded benches nearby, and a boy on forearm crutches stands in the foreground." loading="lazy" class="absolute inset-0 w-full h-full m-0 object-cover rounded-lg shadow-sm cursor-zoom-in" />
+      </div>
+    </a>
+    <figcaption class="text-sm text-stone-600 italic mt-2">Families cool off at the splash pad.</figcaption>
+  </figure>
+  <figure class="m-0">
+    <a href="/images/events/party-in-the-park-4.webp" target="_blank" rel="noopener noreferrer" class="block">
+      <div class="relative aspect-[4/3]">
+        <img src="/images/events/party-in-the-park-4.webp" alt="Under the shade of a large sycamore tree, families line up at a red-and-white food cart near a white event tent and a parked red Chick-fil-A catering van, with a park pavilion visible in the background." loading="lazy" class="absolute inset-0 w-full h-full m-0 object-cover rounded-lg shadow-sm cursor-zoom-in" />
+      </div>
+    </a>
+    <figcaption class="text-sm text-stone-600 italic mt-2">Food vendors and event booths set up near the park shelters.</figcaption>
+  </figure>
+  <figure class="m-0">
+    <a href="/images/events/party-in-the-park-5.webp" target="_blank" rel="noopener noreferrer" class="block">
+      <div class="relative aspect-[4/3]">
+        <img src="/images/events/party-in-the-park-5.webp" alt="A bright pink Fundae’s ice cream truck, a black-and-white food trailer, and a red Chick-fil-A tent line up beside a park sidewalk as visitors wait to order and a family sits on the grass nearby." loading="lazy" class="absolute inset-0 w-full h-full m-0 object-cover rounded-lg shadow-sm cursor-zoom-in" />
+      </div>
+    </a>
+    <figcaption class="text-sm text-stone-600 italic mt-2">Ice cream and food trucks serve attendees along the sidewalk.</figcaption>
+  </figure>
+  <figure class="m-0">
+    <a href="/images/events/party-in-the-park-6.webp" target="_blank" rel="noopener noreferrer" class="block">
+      <div class="relative aspect-[4/3]">
+        <img src="/images/events/party-in-the-park-6.webp" alt="A dark green canopy tent displaying “Class of 2039” signs sits on a grassy park lawn beside a patterned picnic blanket, with additional vendor booths and visitors scattered beneath trees in the background." loading="lazy" class="absolute inset-0 w-full h-full m-0 object-cover rounded-lg shadow-sm cursor-zoom-in" />
+      </div>
+    </a>
+    <figcaption class="text-sm text-stone-600 italic mt-2">Community tents and lawn space fill out the grounds.</figcaption>
+  </figure>
+</div>
+
+<p class="text-sm text-stone-600 mt-2">© ZionsvilleIndiana.com</p>
+
+[Check for event updates →](https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=29939)
+
+<!-- NEWSLETTER -->
+
+## Parking
+
+Mulberry Fields Park has its own parking lot. Overflow parking is available in the church parking lot north of the park, across Whitestown Road. Parking at Zionsville Middle School is available only after school pickup ends, typically around 4:10 p.m.
 
 <div class="my-6 aspect-video w-full overflow-hidden rounded-lg border border-stone-200 shadow-sm bg-stone-100">
-  <!-- PASTE the Google MyMap embed URL into the src below when ready.
-       Google MyMaps → Share → Embed on my site → copy the src URL -->
   <iframe
-    src="https://www.google.com/maps/d/u/3/embed?mid=1brT4ZQmuRzIy1kwqcakTV8V_XJH49n4&ehbc=2E312F"
+    src="https://www.google.com/maps/d/embed?mid=1brT4ZQmuRzIy1kwqcakTV8V_XJH49n4&ehbc=2E312F"
     title="Party in the Park — parking and venue map"
     class="w-full h-full border-0"
     loading="lazy"
@@ -47,53 +121,6 @@ faqs:
   Use the map to find Mulberry Fields Park, event parking, overflow parking, and nearby food options.
 </p>
 
-<div class="my-6 text-center text-stone-700">
-  <p class="text-xs uppercase tracking-widest text-stone-500 mb-2">Highlights</p>
-  <p class="text-base sm:text-lg font-medium leading-relaxed">
-    Splash pad · Touch-a-Truck · Live DJ · Food trucks · Face painting
-  </p>
-  <p class="text-sm text-stone-500 mt-2">
-    Free admission · Bring swimsuit and towel for the splash pad
-  </p>
-</div>
-
-<!-- Zone 2 — full prose (depth + SEO) -->
-
-Party in the Park is Zionsville's free end-of-school-year celebration, held annually on the last day of school at Mulberry Fields Park. Hosted by Zionsville Parks and Recreation along with the Zionsville Nature Center and the Town of Zionsville, the event marks the kickoff to summer for local families with three hours of activities, food, and play.
-
-<figure class="my-8">
-  <img
-    src="/images/events/gallery/zionsville-mulberry-fields-park-event.webp"
-    alt="Families gathered at an event in Mulberry Fields Park in Zionsville, Indiana"
-    class="w-full h-auto rounded-lg shadow-sm block"
-    loading="lazy"
-  />
-  <figcaption class="text-sm text-stone-500 mt-2">
-    Families gather for an event in Mulberry Fields Park.
-  </figcaption>
-</figure>
-
-## What's planned for 2026
-
-The afternoon includes:
-
-- **Splash pad** opening for the season at Mulberry Fields
-- **Live DJ entertainment** by DJ Sound Solutions
-- **Face painting** by Indy Face Paint
-- **Touch-a-Truck** with vehicles from the Zionsville Police Department, Zionsville Fire Department, Zionsville Public Works, and Sheldy Materials
-- **Special guest appearance and autograph area** with Indy 500 Festival Princess Melanie Gutierrez
-- **Zionsville Nature Center** table with hands-on activities
-- **Park and PLAY** interactive play zone with games and activities
-- **Community partner booths** from Godley Family Orthodontics, Zionsville Parks Foundation, Zionsville Mathnasium, Hussey-Mayfield Memorial Public Library, Zionsville United Methodist Church, Uncle Bill's Pet Center, Magical Moments ABA, and the Zionsville Mom's Group
-
-**Food trucks scheduled to attend:**
-
-- Fundaes
-- Chick-fil-A
-- So Cheesy
-- Kona Ice
-- Ohana
-
 <figure class="my-8">
   <img
     src="/images/events/gallery/zionsville-mulberry-fields-park-aerial-view.webp"
@@ -102,23 +129,11 @@ The afternoon includes:
     loading="lazy"
   />
   <figcaption class="text-sm text-stone-500 mt-2">
-    Aerial view of Mulberry Fields Park showing on-site parking and nearby overflow parking. Overflow parking is available in the church parking lot north of Mulberry Fields Park, across Whitestown Road. Zionsville Middle School parking is available after school pickup ends, which is typically around 4:10 PM. <br />
+    Aerial view of Mulberry Fields Park showing on-site parking and nearby overflow parking. <br />
     © TomTom, © OpenStreetMap, and © Vexcel Imaging.
   </figcaption>
 </figure>
 
-## Plan your visit
-
-**When:** Thursday, May 28, 2026 (last day of school)  
-**Hours:** 3:00 PM – 6:00 PM  
-**Location:** Mulberry Fields Park, 9645 Whitestown Rd, Zionsville, IN 46077  
-**Admission:** Free  
-**Parking:** Mulberry Fields Park has its own parking lot. Overflow parking is available at neighboring Zionsville Middle School after school pickup hours only, which typically clears after 4:10 PM (school dismissal is at 3:45 PM, when the lot is extremely busy). Overflow parking is also available in the church parking lot north of Mulberry Fields Park, across Whitestown Parkway.
-
-Bring swimsuits, towels, and a change of clothes for kids who want to use the splash pad. Sunscreen and water bottles are recommended. Food trucks operate independently, so bring cash or cards if you plan to eat there.
-
-See the [Town of Zionsville Party in the Park page](https://www.zionsville-in.gov/746/Party-in-the-Park) for the event map layout and additional details.
-
 ## After the event
 
- **Amore Pizzeria** in Boone Village is a sit-down pizza option. For ice cream, [The Scoop](/businesses/the-scoop) on Main Street is open into the evening, and **Fundaes** on Whitestown Parkway is another option close to Mulberry Fields. [Greek's Pizzeria](/businesses/greeks-pizzeria) and [Zionsville Pizzeria](/businesses/zionsville-pizzeria) are additional dinner options on Main Street.
+For nearby restaurants, filter the [Zionsville restaurant directory](/restaurants) by area and select Oak Street Shops or Downtown.

@@ -231,7 +231,7 @@ export const EVENTS: WinterEvent[] = [
   },
   {
     name: 'ZSI @ Home',
-    href: 'https://fliphtml5.com/voctp/424587_HomeTour_TicketBook/3/',
+    href: 'https://zchoirs.com/',
     dates: ['2027-02-06'],
     types: ['Performances'],
     admission: 'unknown',
