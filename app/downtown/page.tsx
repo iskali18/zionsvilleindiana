@@ -229,10 +229,10 @@ export default function DowntownPage() {
         {/* Hero */}
         <div className="relative h-72 sm:h-96 bg-stone-900 overflow-hidden">
           <Image
-            src="/images/downtown/downtown-zionsville-main-street-sidewalk-christmas.webp"
+            src="/images/downtown/zionsville-indiana-main-street.webp"
             alt="Main Street in downtown Zionsville, Indiana"
             fill
-            className="object-cover object-[center_65%] opacity-90"
+            className="object-cover object-[center_55%] opacity-90"
             priority
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
@@ -276,7 +276,7 @@ export default function DowntownPage() {
                 className="group block bg-white border border-stone-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md hover:border-brick-300 transition-all"
               >
                 <div className="relative aspect-[3/2] bg-stone-200">
-                  <Image src="/images/events/ladies-night-zionsville-duo-boutique-parade-night.webp" alt="Downtown Zionsville shops on Main Street" fill className="object-cover object-top" sizes="(max-width: 640px) 100vw, 436px" />
+                  <Image src="/images/articles/shopping-main-street.webp" alt="Cars line both sides of brick-paved Main Street in downtown Zionsville beneath leafy green trees and a partly cloudy sky, with storefronts showing hanging signs for Southern Fancy Boutique, Vintage Charm, and Rush on Main." fill className="object-cover object-top" sizes="(max-width: 640px) 100vw, 436px" />
                 </div>
                 <div className="p-5">
                   <h3 className="font-display text-xl text-stone-900 group-hover:text-brick-600 transition-colors mb-2">Shopping</h3>

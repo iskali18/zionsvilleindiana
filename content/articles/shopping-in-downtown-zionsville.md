@@ -7,7 +7,7 @@ hubOrder: 30
 draft: false
 hero_image: /images/articles/shopping-hero.webp
 hero_position: "center 65%"
-lastUpdated: "2026-12-26"
+lastUpdated: "2027-01-02"
 faqs:
   - q: "Are downtown Zionsville shops open on Sundays?"
     a: "Some downtown shops are open on Sundays, but many independent boutiques are closed on Sundays and Mondays. Check individual business hours or Google listings before making a special trip."
@@ -39,9 +39,9 @@ This guide groups downtown Zionsville shops by category, including boutiques, ho
 ---
 
 <figure>
-  <img src="/images/articles/southern-fancy-zionsville.webp" alt="Southern Fancy Boutique window display in downtown Zionsville featuring women’s clothing, evergreen garland, blue and white ornaments, and an illuminated Christmas tree." class="rounded-lg shadow-sm" />
+  <img src="/images/articles/shopping-main-street.webp" alt="Cars line both sides of brick-paved Main Street in downtown Zionsville beneath leafy green trees and a partly cloudy sky, with storefronts showing hanging signs for Southern Fancy Boutique, Vintage Charm, and Rush on Main." class="rounded-lg shadow-sm" />
   <figcaption class="text-xs text-stone-500 italic mt-2">
-    Southern Fancy Boutique on Main Street showcases winter fashions and festive window decorations during the Christmas shopping season in Zionsville. <span class="not-italic">© ZionsvilleIndiana.com.</span>
+    Independent boutiques and shops line brick-paved Main Street in downtown Zionsville. <span class="not-italic">© ZionsvilleIndiana.com.</span>
   </figcaption>
 </figure>
 

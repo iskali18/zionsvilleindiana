@@ -151,9 +151,8 @@ export default function HomePage() {
         >
           <div className="absolute inset-0">
             <Image
-              /* src="/images/zionsville-indiana-main-street.webp"*/
-              src="/images/christmas-town-tree-zionsville.webp"
-              alt="Illuminated Christmas tree in downtown Zionsville, Indiana, with people gathered near storefronts decorated with holiday lights."
+              src="/images/zionsville-indiana-main-street.webp"
+              alt="Main Street in Zionsville, Indiana"
               fill
               className="object-cover object-[center_75%] opacity-45"
               priority
@@ -368,8 +367,8 @@ export default function HomePage() {
               >
                 <div className="relative aspect-[16/9] bg-stone-100">
                   <Image
-                    src="/images/events/ladies-night-zionsville-duo-boutique-parade-night.webp"
-                    alt="Shopping in downtown Zionsville"
+                    src="/images/articles/shopping-main-street.webp"
+                    alt="Cars line both sides of brick-paved Main Street in downtown Zionsville beneath leafy green trees and a partly cloudy sky, with storefronts showing hanging signs for Southern Fancy Boutique, Vintage Charm, and Rush on Main."
                     fill
                     sizes="(min-width: 1024px) 352px, (min-width: 640px) 50vw, 100vw"
                     className="object-cover object-top group-hover:scale-105 transition-transform duration-300"
