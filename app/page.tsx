@@ -118,8 +118,8 @@ const featuredGuides = [
     description:
       'Find restaurants, cafés, bakeries, ice cream shops and grab & go options. Filter by cuisine, dining style and location.',
     href: '/restaurants',
-    image: '/images/articles/zionsville-restaurants-hero.webp',
-    imageAlt: 'Dining area at Thai Eatery in Zionsville with brown booth seating, a marble-top table, hanging greenery, and a backlit bar.',
+    image: '/images/articles/restaurants-zionsville-pizza.webp',
+    imageAlt: 'Close-up overhead view of a blistered-crust pizza topped with tomato sauce, melted cheese, shredded cheese, halved cherry tomatoes, and fresh basil leaves on a dark pan, with a second pizza partially visible out of focus in the background.',
     imagePosition: 'center top',
   },
   {

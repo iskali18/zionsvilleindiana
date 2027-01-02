@@ -74,8 +74,8 @@ const itemListSchema = {
   })),
 }
 
-/** Credit for the hero photo. Update it when the photo changes. */
-const HERO_CREDIT = 'Thai Eatery, Michigan Road · © ZionsvilleIndiana.com'
+/** Credit for the hero photo. Leave it empty to show no credit. */
+const HERO_CREDIT: string = ''
 
 export default function RestaurantsPage() {
   return (
@@ -90,11 +90,11 @@ export default function RestaurantsPage() {
         {/* Same hero as the articles (components/ArticleLayout.tsx). */}
         <div className="relative h-72 sm:h-96 bg-stone-900 overflow-hidden">
           <Image
-            src="/images/articles/zionsville-restaurants-hero.webp"
-            alt="Dining area at Thai Eatery in Zionsville with brown booth seating, a marble-top table, hanging greenery, and a backlit bar."
+            src="/images/articles/restaurants-zionsville-pizza.webp"
+            alt="Close-up overhead view of a blistered-crust pizza topped with tomato sauce, melted cheese, shredded cheese, halved cherry tomatoes, and fresh basil leaves on a dark pan, with a second pizza partially visible out of focus in the background."
             fill
             className="object-cover opacity-90"
-            style={{ objectPosition: 'center 30%' }}
+            style={{ objectPosition: 'center 25%' }}
             priority
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
@@ -108,16 +108,20 @@ export default function RestaurantsPage() {
               Restaurants &amp; Dining in Zionsville
             </h1>
             {/* Desktop: credit sits on the photo, bottom right. */}
-            <p
-              className="hidden sm:block absolute bottom-2 right-3 text-white/60 text-xs"
-              style={{ textShadow: '0 1px 3px rgba(0,0,0,0.8)' }}
-            >
-              {HERO_CREDIT}
-            </p>
+            {HERO_CREDIT && (
+              <p
+                className="hidden sm:block absolute bottom-2 right-3 text-white/60 text-xs"
+                style={{ textShadow: '0 1px 3px rgba(0,0,0,0.8)' }}
+              >
+                {HERO_CREDIT}
+              </p>
+            )}
           </div>
         </div>
         {/* Mobile: credit goes below the photo so it can't run into the H1. */}
-        <p className="sm:hidden px-4 pt-1.5 text-right text-xs text-stone-500">{HERO_CREDIT}</p>
+        {HERO_CREDIT && (
+          <p className="sm:hidden px-4 pt-1.5 text-right text-xs text-stone-500">{HERO_CREDIT}</p>
+        )}
 
         <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
           <div className="space-y-3 text-stone-600 leading-relaxed">

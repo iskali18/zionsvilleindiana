@@ -20,7 +20,7 @@ const RESTAURANTS_CARD = {
   title: 'Restaurants & Dining in Zionsville',
   description:
     'Find restaurants, cafés, bakeries, ice cream shops and grab & go options. Filter by cuisine, dining style and location.',
-  image: '/images/articles/zionsville-restaurants-hero.webp',
+  image: '/images/articles/restaurants-zionsville-pizza.webp',
   imagePosition: 'center top',
   hubOrder: 116,
 }
