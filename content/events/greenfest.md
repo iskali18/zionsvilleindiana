@@ -11,9 +11,9 @@ endDateTime: "2027-04-24T12:00:00-04:00"
 location: "Heritage Trail Park"
 address: "4050 S. 875 E."
 externalUrl: "https://zionsvillein.myrec.com/info/activities/program_details.aspx?ProgramID=29938"
-image: /images/events/greenfest-zionsville.webp
-imageAlt: "Hands holding a young green seedling in a mound of soil in the sunlight."
-hero_position: "center 35%"
+image: /images/events/greenfest-zionsville-purple-coneflowers.webp
+imageAlt: "Pink-purple coneflowers blooming among grasses and white wildflowers in a sunny garden."
+hero_position: "center 65%"
 featured: true
 draft: false
 tags: [family, free, outdoor, spring]
