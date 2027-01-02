@@ -13,7 +13,7 @@ address: "1000 Mulberry St."
 organizer: "Indy Runners"
 organizerUrl: "https://indyrunners.org/groundhog-7-race/"
 externalUrl: "https://runsignup.com/Race/IN/Zionsville/Groundhog7miler5milerhostedbyIndyRunners"
-image: /images/events/groundhog-7-miler-race-hero.webp
+image: /images/events/groundhog-7-miler-race-zionsville.webp
 imageAlt: "Rear view of a group of runners in colorful athletic clothing and running shoes on a paved road."
 featured: true
 draft: false
